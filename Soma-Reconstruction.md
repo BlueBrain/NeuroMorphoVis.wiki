@@ -4,6 +4,6 @@ A demonstration of using the _Soma Reconstruction_ toolbox to reconstruct a thre
 
 <p align="center">
 <a href="https://www.youtube.com/watch?v=v02HogkFODU">
-	<img src="docs/artifacts/interface-images/soma-reconstruction.png">
+	<img src="https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/docs/artifacts/interface-images/soma-reconstruction.png">
 </a>
 </p>
