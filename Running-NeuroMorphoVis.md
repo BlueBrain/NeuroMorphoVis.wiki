@@ -28,6 +28,6 @@
 
 6. After loading the morphology, you can switch between the different toolboxes (or panels) to perform different operations on the morphology (analysis, visualization, rendering, meshing, etc...)  
 
-7. **NOTE:** By default, the output directory will be set to your home directory, but you can change it from the **Output Options**. 
+> **NOTE:** By default, the output directory will be set to your home directory, but you can change it from the **Output Options**. 
 
 ## Ubuntu 
