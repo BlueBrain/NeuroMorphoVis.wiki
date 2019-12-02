@@ -14,33 +14,21 @@ _NeuroMorphoVis_ can be downloaded as a binary archive bundled within Blender th
 A binary package of the current version (1.4) of _NeuroMorphoVis_ is shipped with Blender for the following platforms: Ubuntu, Red Hat, macOSX and Windows.
 
 #### Ubuntu 
-+ Blender 2.79
-+ Blender 2.80 
-+ Blender 2.81
++ Blender 2.79: Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip).
++ Blender 2.80: Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip).
++ Blender 2.81: Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip).
 
 #### macOSX 
-+ Blender 2.79
-+ Blender 2.80 
-+ Blender 2.81
++ Blender 2.79: Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip).
++ Blender 2.80: Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip). 
++ Blender 2.81: Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip).
 
 #### Windows 
-+ Blender 2.79
-+ Blender 2.80 
-+ Blender 2.81
++ Blender 2.79: Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip).
++ Blender 2.80: Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip). 
++ Blender 2.81: Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip).
 
-__Ubuntu__ Version 1.4 [Download](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip) 
-+ Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link]
-+ __Red Hat__
-+ __Mac OS__
-+ __Windows__
 
-Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip).
-
-+ __Red Hat__ Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip).
-
-+ __Mac OS__ Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-macOSX.dmg).
-
-+ __Windows__ Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-windows64.zip).
 
 ### Sample Morphologies 
 
