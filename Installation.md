@@ -1,7 +1,7 @@
 ## Download 
 
 _NeuroMorphoVis_ is mainly based on [Blender](https://www.blender.org/). Blender is a free software and can be downloaded from this [page](http://download.blender.org/release/). Blender is released under the GNU General Public License ([GPL](https://www.blender.org/about/license/), or “free software”).
-The current version is compatible with the following Blender versions:
+The current version of _NeuroMorphoVis_ is compatible with the following Blender versions:
 
 + [Blender 2.79](http://download.blender.org/release/Blender2.79/)
 + [Blender 2.80](http://download.blender.org/release/Blender2.80/)
