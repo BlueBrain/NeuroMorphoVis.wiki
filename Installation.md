@@ -1,4 +1,39 @@
-The current version of _NeuroMorphoVis_ is supported with the following versions of Blender: 2.79, 2.80 and 2.81.  
+## Download 
+
+_NeuroMorphoVis_ is mainly based on [Blender](https://www.blender.org/). Blender is a free software and can be downloaded from this [page](http://download.blender.org/release/). Blender is released under the GNU General Public License ([GPL](https://www.blender.org/about/license/), or “free software”).
+The current version is compatible with the following Blender versions:
+
++ [Blender 2.76](http://download.blender.org/release/Blender2.76/): 2.76a and 2.76b
++ [Blender 2.77](http://download.blender.org/release/Blender2.77/): 2.77 and 2.77a
++ [Blender 2.78](http://download.blender.org/release/Blender2.78/): 2.78, 2.78a, 2.78b and 2.78c
++ [Blender 2.79](http://download.blender.org/release/Blender2.79/): 2.79, 2.79a, 2.79b and 2.79c 
+
+_NeuroMorphoVis_ can be downloaded as a __binary archive bundled within Blender__ that can be easily extracted and used without installing any further dependencies. The optional dependencies are already shiped within this archive using [pip](https://pypi.org/project/pip/) on each respective operating system.    
+
+### Supported Platforms 
+
+A binary package of the current version of _NeuroMorphoVis_ __is shipped with Blender version 2.79__ for the followign platforms:
+
++ __Ubuntu__ Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip).
+
++ __Red Hat__ Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip).
+
++ __Mac OS__ Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-macOSX.dmg).
+
++ __Windows__ Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-windows64.zip).
+
+### Sample Morphologies 
+
+To test the software, a set of sample morphology files (in SWC and H5 formats) are available to download from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.0.0/sample-morphologies.zip).
+
+_NeuroMorphoVis_ is mainly based on Blender. Blender is a free software and can be downloaded from this page. Blender is released under the GNU General Public License (GPL, or “free software”). The current version is compatible with the following Blender versions:
+
+Blender 2.76: 2.76a and 2.76b
+Blender 2.77: 2.77 and 2.77a
+Blender 2.78: 2.78, 2.78a, 2.78b and 2.78c
+Blender 2.79: 2.79, 2.79a, 2.79b and 2.79c
+
+The current version of _NeuroMorphoVis_ is supported with the following versions of Blender: 2.79, 2.80 and 2.81. We recommend the users to use version 2.80 or higher.   
 
 
 
