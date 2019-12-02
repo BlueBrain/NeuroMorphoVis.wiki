@@ -5,7 +5,7 @@ The current version of _NeuroMorphoVis_ is compatible with the following Blender
 + [Blender 2.80](http://download.blender.org/release/Blender2.80/)
 + [Blender 2.81](http://download.blender.org/release/Blender2.81/)
 
-_NeuroMorphoVis_ can be downloaded as a binary archive bundled within Blender that can be easily extracted and used without installing any further dependencies. The optional dependencies are already shipped within this archive using [pip](https://pypi.org/project/pip/) on each respective operating system.    
+_NeuroMorphoVis_ can be downloaded as a **binary archive** bundled within Blender that can be easily extracted and used without installing any further dependencies. The optional dependencies are already shipped within this archive using [pip](https://pypi.org/project/pip/) on each respective operating system.   
 
 # Supported Platforms 
 
