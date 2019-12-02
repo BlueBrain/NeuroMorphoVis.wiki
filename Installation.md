@@ -11,7 +11,25 @@ _NeuroMorphoVis_ can be downloaded as a binary archive bundled within Blender th
 
 ### Supported Platforms 
 
-A binary package of the current version (1.4) of _NeuroMorphoVis_ is shipped with Blender for the following platforms:
+A binary package of the current version (1.4) of _NeuroMorphoVis_ is shipped with Blender for the following platforms: Ubuntu, Red Hat, macOSX and Windows.
+
+#### Ubuntu 
++ Blender 2.79
++ Blender 2.80 
++ Blender 2.81
+
+#### macOSX 
++ Blender 2.79
++ Blender 2.80 
++ Blender 2.81
+
+#### Windows 
++ Blender 2.79
++ Blender 2.80 
++ Blender 2.81
+
+
+ 
 
 + __Ubuntu__ Version 1.4 [Download](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.3.1/blender-neuromorphovis-linux-x86_64.zip) 
 + Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link]
