@@ -1,24 +1,27 @@
 ## Ubuntu & Red Hat 
 
 ## macOSX
-1. Open the directory 
+1. Open the directory where you downloaded and extracted your package.
 <p align="center">
 	<img src="images/installation/mac/install-mac-1.jpg" width=800>
 </p>
 
-1. Open the directory 
+2. Double click on the **Blender.app** file  
 <p align="center">
 	<img src="images/installation/mac/install-mac-2.jpg" width=800>
 </p>
 
+3. The user interface of Blender will pop up on your screen
 <p align="center">
 	<img src="images/installation/mac/install-mac-3.jpg" width=800>
 </p>
 
+4. Once you click the **N** key on your keyboard, NeuroMorphoVis addon will appear on the right side of Blender
 <p align="center">
 	<img src="images/installation/mac/install-mac-4.jpg" width=800>
 </p>
 
+5. Click on the **Morphology File dialogue** button to select an input morphology and then click on the **Load** button, et viola
 <p align="center">
 	<img src="images/installation/mac/install-mac-5.jpg" width=800>
 </p>
