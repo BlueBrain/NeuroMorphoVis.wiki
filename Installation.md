@@ -14,7 +14,7 @@ _NeuroMorphoVis_ can be downloaded as a binary archive bundled within Blender__ 
 A binary package of the current version of _NeuroMorphoVis_ __is shipped with Blender for the following platforms:
 
 + __Ubuntu__ 
-++ Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link]
++ Release [1.3.1](https://github.com/BlueBrain/NeuroMorphoVis/releases/tag/v1.0.0) is available from this [link]
 + __Red Hat__
 + __Mac OS__
 + __Windows__
