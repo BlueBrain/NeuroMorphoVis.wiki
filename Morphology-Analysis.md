@@ -430,6 +430,43 @@ WARNING: AUTO-GENERATED FILE FROM NEUROMORPHOVIS
 </p>
 
 <p align="center">
+<img src="images/modules/analysis/number-of-samples-per-arbor.png" width=500>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/samples-radii-range-per-arbor.png" width=500>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/number-of-terminal-tips-per-arbor.png" width=500>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/number-of-sections-per-arbor.png" width=500>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/maximum-branching-order-per-arbor.png" width=500>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/number-of-bifurcations-per-arbor.png" width=500>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/minimum-euclidean-distance-per-arbor.png" width=500>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/maximum-euclidean-distance-per-arbor.png" width=500>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/maximum-path-distance-per-arbor.png" width=500>
+</p>
+
+
+<p align="center">
 <img src="images/modules/analysis/sections-length-range-per-arbor.png" width=500>
 </p>
 
