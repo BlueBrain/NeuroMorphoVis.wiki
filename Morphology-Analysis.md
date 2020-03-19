@@ -430,20 +430,20 @@ WARNING: AUTO-GENERATED FILE FROM NEUROMORPHOVIS
 </p>
 
 <p align="center">
-<img src="images/modules/analysis/sections-length-range-per-arbor.png" width=500>
+<img src="images/modules/analysis/sections-surface-area-range-per-arbor.png" width=500>
 </p>
 
 <p align="center">
 <img src="images/modules/analysis/sections-volume-range-per-arbor.png" width=500>
 </p>
-     
-<p align="center">
-<img src="images/modules/analysis/segments-volume-range-per-arbor.png" width=500>
-</p>
 
 <p align="center">
 <img src="images/modules/analysis/segments-length-range-per-arbor.png" width=500>
 </p>
+
+<p align="center">
+<img src="images/modules/analysis/segments-surface-area-range-per-arbor.png" width=500>
+</p>     
 
 <p align="center">
 <img src="images/modules/analysis/segments-volume-range-per-arbor.png" width=500>
