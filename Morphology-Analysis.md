@@ -437,7 +437,17 @@ WARNING: AUTO-GENERATED FILE FROM NEUROMORPHOVIS
 <img src="images/modules/analysis/sections-volume-range-per-arbor.png" width=500>
 </p>
      
-      
+<p align="center">
+<img src="images/modules/analysis/segments-volume-range-per-arbor.png" width=500>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/segments-length-range-per-arbor.png" width=500>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/segments-volume-range-per-arbor.png" width=500>
+</p>      
 
 
 ## Configuration File 
