@@ -39,6 +39,8 @@ physics engine in Blender. This method takes few seconds to build the soma, but 
 	<img src="images/modules/soma/soma-soft-body.png" width=400>
 </p>
 
+The _SoftBody_ reconstruction method can build somata meshes based on (i) the three-dimensional points of the starting samples of the arbors connected to it, (ii) the two-dimensional profile points reported in the soma file or (iii) a mixture of all the points. Moreover the simulation has four principal parameters including the soft body Stiffness, the number of steps used to perform the simulation, the subdivisions of the initial sphere and a user-defined scale factor to adjust the initial radius of the ico-sphere used to reconstruct the soma shape. These parameters are shown below.  
+
 <p align="center">
 	<img src="images/modules/soma/soma-soft-body-simulation-parameters.png" width=400>
 </p>
