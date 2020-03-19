@@ -31,3 +31,49 @@ physics engine in Blender. This method takes few seconds to build the soma, but 
 </p>
 
 # Configuration File 
+
+
+```python
+# Reconstruct soma mesh only, 'yes/no'
+RECONSTRUCT_SOMA_MESH=no
+
+# Export soma .PLY mesh, 'yes/no'
+EXPORT_SOMA_MESH_PLY=no
+
+# Save soma .OBJ mesh, 'yes/no'
+EXPORT_SOMA_MESH_OBJ=no
+
+# Save soma .STL mesh, 'yes/no'
+EXPORT_SOMA_MESH_STL=no
+
+# Save soma .BLEND mesh, 'yes/no'
+EXPORT_SOMA_MESH_BLEND=no
+
+# Soma RGB color in the form of 'R_G_B'
+SOMA_COLOR=0.0_0.0_0.0
+
+# Shader, refer to the documentation to see all the shading modes and some examples 
+SHADER=flat
+
+# Render a static frame of the final reconstructed soma mesh only, 'yes/no'
+RENDER_SOMA_MESH=no
+
+# Render a sequence of frames reflecting the progressive reconstruction of the soma mesh, 'yes/no' 
+RENDER_SOMA_MESH_PROGRESSIVE=no
+
+# Render a 360 sequence of the final reconstructed soma mesh, 'yes/no'
+RENDER_SOMA_MESH_360=no
+
+# Frame resolution, only used if RENDER_TO_SCALE is set to no 
+FULL_VIEW_FRAME_RESOLUTION=4000
+
+# Close up view dimensions (in microns)
+CLOSE_UP_VIEW_DIMENSIONS=15
+
+# Camera view
+# Use ['front'] for the front view
+# Use ['side'] for the side view
+# Use ['top'] for the top view
+# Use ['all]' for rendering all the views.
+CAMERA_VIEW=front
+```
