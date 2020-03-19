@@ -31,11 +31,16 @@ This approach is extremely fast compared to the _SoftBody_ method and can be ext
 <img src="images/modules/soma/soma-meta-balls-1.0.png" width=200>
 </p>
 
+<p align="center">
+	<img src="images/modules/soma/soma-2.png" width=400>
+
 | Tables        | Are           | 
 | ------------- |:-------------:| 
 | col 3 is      | <img src="images/modules/soma/soma-meta-balls-0.125.png" width=200> | 
 | col 2 is      | <img src="images/modules/soma/soma-meta-balls-0.125.png" width=200>      | 
 | zebra stripes | <img src="images/modules/soma/soma-meta-balls-0.125.png" width=200>      | 
+
+</p>
 
 ### SoftBody 
 The _SoftBody_ method uses a physically-based approach to reconstruct an accurate shape of the soma using the 
