@@ -413,14 +413,17 @@ WARNING: AUTO-GENERATED FILE FROM NEUROMORPHOVIS
 
 ### Neuron Analysis Plots 
 
+Orthographic front projection of the neuron 
 <p align="center">
 <img src="images/modules/analysis/front.png" width=550>
 </p>
 
+Orthographic side projection of the neuron 
 <p align="center">
 <img src="images/modules/analysis/side.png" width=550>
 </p>
 
+Orthographic top projection of the neuron 
 <p align="center">
 <img src="images/modules/analysis/top.png" width=550>
 </p>
