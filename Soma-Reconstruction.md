@@ -25,9 +25,10 @@ This approach is extremely fast compared to the _SoftBody_ method and can be ext
 #### MetaBalls Resolution 
 <p align="center">
 <img src="images/modules/soma/soma-meta-balls-0.125.png" width=200>
-<img src="images/modules/soma/soma-meta-balls-0.125.png" width=200>
-<img src="images/modules/soma/soma-meta-balls-0.125.png" width=200>
-<img src="images/modules/soma/soma-meta-balls-0.125.png" width=200>
+<img src="images/modules/soma/soma-meta-balls-0.25.png" width=200>
+<img src="images/modules/soma/soma-meta-balls-0.5.png" width=200>
+<img src="images/modules/soma/soma-meta-balls-0.75.png" width=200>
+<img src="images/modules/soma/soma-meta-balls-1.0.png" width=200>
 </p>
 
 ### SoftBody 
