@@ -58,7 +58,7 @@ SOMA_STIFFNESS=0.05
 # Soma subdivision level, convenient range (3-7), default 4.
 SOMA_SUBDIVISION_LEVEL=5
 
-# The number of steps used for the soft-body simulation, convenient range (50-200), default 100.
+# The steps used for the soft body simulation, range (50-200), default 100.
 SOMA_SIMULATION_STEPS
 
 # Export soma .PLY mesh, 'yes/no'
