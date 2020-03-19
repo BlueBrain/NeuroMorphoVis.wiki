@@ -5,11 +5,11 @@
 ## GUI 
 
 <p align="center">
-	<img src="images/modules/analysis/analysis-1.png" width=600>
+	<img src="images/modules/analysis/analysis-1.png" width=400>
 </p>
 
 <p align="center">
-	<img src="images/modules/analysis/analysis-2.png" width=600>
+	<img src="images/modules/analysis/analysis-2.png" width=400>
 </p>
 
 ## Configuration File 
