@@ -1,5 +1,3 @@
-# Morphology Analysis
-
 ## Introduction 
 
 ## GUI 
