@@ -8,6 +8,10 @@
 	<img src="images/modules/analysis/analysis-1.png">
 </p>
 
+<p align="center">
+	<img src="images/modules/analysis/analysis-2.png">
+</p>
+
 ## Configuration File 
 
 ```python
