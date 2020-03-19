@@ -19,4 +19,7 @@ The _MetaBalls_ method is used to reconstruct a rough estimate of the soma shape
 This approach is extremely fast compared to the _SoftBody_ method and can be extremely useful for creating large scale circuits with thousands of neurons.
 
 ### SoftBody 
+The _SoftBody_ method uses a physically-based approach to reconstruct an accurate shape of the soma using the 
+physics engine in Blender. This method takes few seconds to build the soma, but it is much more accurate than that created using the _MetaBalls_ method. Note that this method does not preserve the final volume of the reconstructed soma shape. It only creates a highly realistic shape of the soma mainly for machine learning purposes.
+
 # Configuration File 
