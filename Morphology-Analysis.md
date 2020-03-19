@@ -24,6 +24,12 @@
 	<img src="images/modules/analysis/analysis-5.png" width=400>
 </p>
 
+<p align="center">
+	<img src="images/modules/analysis/arbor-length.png" width=200>
+      <img src="images/modules/analysis/arbor-surface-area.png" width=200>
+<img src="images/modules/analysis/arbor-volume.png" width=200>
+</p>
+
 ```python
 ********************************************************************************
 WARNING: AUTO-GENERATED FILE FROM NEUROMORPHOVIS 
