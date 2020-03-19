@@ -11,7 +11,9 @@
 	<img src="images/modules/soma/soma-2.png" width=400>
 </p>
 
-## Method
+## Soma Reconstruction Methods
+This module provides two approaches for reconstruction somata profiles: MetaBalls and SoftBody. 
+ 
 ### MetaBalls 
 
 ### SoftBody 
