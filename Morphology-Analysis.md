@@ -406,6 +406,11 @@ WARNING: AUTO-GENERATED FILE FROM NEUROMORPHOVIS
 	* Axon : 5.8450862906101655
  
 ```
+
+<p align="center">
+	<img src="images/modules/analysis/dendrogram.pdf" width=400>
+</p>
+
 ## Configuration File 
 
 ```python
