@@ -4,6 +4,8 @@
 
 ## GUI 
 
+### Analysis Panel 
+
 <p align="center">
 	<img src="images/modules/analysis/analysis-1.png" width=400>
 </p>
@@ -24,11 +26,7 @@
 	<img src="images/modules/analysis/analysis-5.png" width=400>
 </p>
 
-<p align="center">
-	<img src="images/modules/analysis/arbor-length.png" width=200>
-      <img src="images/modules/analysis/arbor-surface-area.png" width=200>
-<img src="images/modules/analysis/arbor-volume.png" width=200>
-</p>
+### Neuron Analysis Results 
 
 ```python
 ********************************************************************************
@@ -413,9 +411,14 @@ WARNING: AUTO-GENERATED FILE FROM NEUROMORPHOVIS
  
 ```
 
+### Neuron Analysis Plots 
+
 <p align="center">
-	<img src="images/modules/analysis/dendrogram.pdf" width=400>
+	<img src="images/modules/analysis/arbor-length.png" width=200>
+      <img src="images/modules/analysis/arbor-surface-area.png" width=200>
+<img src="images/modules/analysis/arbor-volume.png" width=200>
 </p>
+
 
 ## Configuration File 
 
