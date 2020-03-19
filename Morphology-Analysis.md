@@ -414,10 +414,17 @@ WARNING: AUTO-GENERATED FILE FROM NEUROMORPHOVIS
 ### Neuron Analysis Plots 
 
 <p align="center">
-	<img src="images/modules/analysis/arbor-length.png" width=400>
-      <img src="images/modules/analysis/arbor-surface-area.png" width=400>
-<img src="images/modules/analysis/arbor-volume.png" width=400>
+<img src="images/modules/analysis/arbor-length.png" width=600>
 </p>
+
+<p align="center">
+<img src="images/modules/analysis/arbor-surface-area.png" width=600>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/arbor-volume.png" width=600>
+</p>
+      
 
 
 ## Configuration File 
