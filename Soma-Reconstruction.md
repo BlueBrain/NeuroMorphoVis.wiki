@@ -31,23 +31,16 @@ This approach is extremely fast compared to the _SoftBody_ method and can be ext
 <img src="images/modules/soma/soma-meta-balls-1.0.png" width=200>
 </p>
 
-<p align="center">
-	<img src="images/modules/soma/soma-2.png" width=400>
-
-| Tables        | Are           | 
-| ------------- |:-------------:| 
-| col 3 is      | <img src="images/modules/soma/soma-meta-balls-0.125.png" width=200> | 
-| col 2 is      | <img src="images/modules/soma/soma-meta-balls-0.125.png" width=200>      | 
-| zebra stripes | <img src="images/modules/soma/soma-meta-balls-0.125.png" width=200>      | 
-
-</p>
-
 ### SoftBody 
 The _SoftBody_ method uses a physically-based approach to reconstruct an accurate shape of the soma using the 
 physics engine in Blender. This method takes few seconds to build the soma, but it is much more accurate than that created using the _MetaBalls_ method. Note that this method does not preserve the final volume of the reconstructed soma shape. It only creates a highly realistic shape of the soma mainly for machine learning purposes.
 
 <p align="center">
 	<img src="images/modules/soma/soma-soft-body.png" width=400>
+</p>
+
+<p align="center">
+	<img src="images/modules/soma/soma-soft-body-simulation-parameters.png" width=400>
 </p>
 
 # Configuration File 
