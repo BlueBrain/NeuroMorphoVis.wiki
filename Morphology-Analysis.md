@@ -424,6 +424,19 @@ WARNING: AUTO-GENERATED FILE FROM NEUROMORPHOVIS
 <p align="center">
 <img src="images/modules/analysis/arbor-volume.png" width=500>
 </p>
+
+<p align="center">
+<img src="images/modules/analysis/sections-length-range-per-arbor.png" width=500>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/sections-length-range-per-arbor.png" width=500>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/sections-volume-range-per-arbor.png" width=500>
+</p>
+     
       
 
 
