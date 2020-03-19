@@ -12,7 +12,7 @@
 </p>
 
 ## Soma Reconstruction Methods
-This module provides two methods for reconstruction somata profiles: _MetaBalls_ and _SoftBody_. 
+This module provides two methods for reconstruction somata profiles: *MetaBalls* and _SoftBody_. 
  
 ### MetaBalls 
 
