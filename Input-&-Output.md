@@ -1,6 +1,6 @@
 ## Function
 
-The _Input / Output_ panel of _NeuroMorphoVis_ allows users to import a morphology skeleton and set the output path where the different artifacts -- such as analysis files, images, meshes, repaired morphology skeletons and even performance statistics -- will be generated.   
+The _Input / Output_ panel of _NeuroMorphoVis_ allows users to import a morphology skeleton and set the output path where the different artifacts - such as analysis files, images, meshes, repaired morphology skeletons and even performance statistics - will be generated.   
 
 ## GUI 
 
