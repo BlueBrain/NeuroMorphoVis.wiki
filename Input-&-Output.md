@@ -2,7 +2,6 @@
 
 The _Input / Output_ panel of _NeuroMorphoVis_ allows users to import a morphology skeleton and set the output path where the different artifacts - such as analysis files, images, meshes, repaired morphology skeletons and even performance statistics - will be generated.   
 
-
 ## Input Data Options 
 The current version of _NeuroMorphoVis_ can read morphologies stored in the following file formats:
 
@@ -10,7 +9,7 @@ The current version of _NeuroMorphoVis_ can read morphologies stored in the foll
 
 + [H5](https://developer.humanbrainproject.eu/docs/projects/morphology-documentation/0.0.2/index.html) file format. This format is specific to the [Blue Brain Project (BPP)](https://bluebrain.epfl.ch/) and [Human Brain Project (HBP)](https://www.humanbrainproject.eu/en/), but the python bindings of [HDF5](https://www.h5py.org/) library must be installed to the system to load it.
 
-> Note: We are currently extending _NeuroMorphoVis_ to add support to read standrd [Neurolucida](https://www.mbfbioscience.com/neurolucida) ASCII morphologies that are directly generated from microscopic reconstruction software solutions.   
+> We are currently extending _NeuroMorphoVis_ to add support to read standrd [Neurolucida](https://www.mbfbioscience.com/neurolucida) ASCII morphologies that are directly generated from microscopic reconstruction software solutions.   
 
 ## GUI 
 
