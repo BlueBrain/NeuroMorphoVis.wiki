@@ -58,3 +58,33 @@ There are various packages that have been developed to analyze and visualize dif
 + Type Unified 
 + Scaled 
 + Fixed 
+
+## Soma 
++ Ignore 
++ Sphere 
++ MetaBalls 
++ SoftBody 
+
+## Branching Order (per type)
++ Build Axon 
++ Build Apical Dendrite 
++ Build Basal Dendrites 
+
+### Colors and Materials 
+
+### Morphology Rendering  
+
+## View 
++ Wide Shot
++ Mid Shot 
++ Close Up
+
+## Resolution 
++ Fixed Resolution 
+++ Frame Resolution
++ To Scale 
+++ Scale 
+
+ 
+ 
+Frame Scale 
