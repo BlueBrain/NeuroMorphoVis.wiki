@@ -49,7 +49,6 @@ The morphology reconstruction method can be set in the configuration file under 
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 ```
 
-
 ### Disconnected Sections
 ```python
 # Morphology reconstruction method
@@ -95,11 +94,45 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=dendrogram
 + Tapered Zigzag
 + Straight 
 
-### Original 
+### Original
+The morphology skeleton is drawn as loaded from the original file and no changes will be applied to it. 
+
+```python
+# Skeleton
+SKELETON=original
+```
+
 ### Tapered 
+Create tapered arbors where each arbor will be starting with the largest sample and terminating with the smallest sample. This mode is merely used for artistic purposes as the drawn morphology is modified from the original one. 
+
+```python
+# Skeleton
+SKELETON=tapered
+```
+
 ### Zigzag 
+Create a zigzagged skeleton (to simulate the way the neurons look under the microscope when the intracellular space if filled with some stain). This style is recommended to create meshes that can be used for machine learning applications.
+
+```python
+# Skeleton
+SKELETON=zigzag
+```
+
 ### Tapered Zigzag
+Create a skeleton with a tapered and zigzag style. Again, this option is only meant for artistic purposes as it changes the structure of the morphology. 
+
+```python
+# Skeleton
+SKELETON=tapered-zigzag
+```
+
 ### Straight
+Create a simplified morphology skeleton by drawing the first and last samples along each section and ignore the others.  
+
+```python
+# Skeleton
+SKELETON=straight
+```
 
 ## Branching Method
 + Angles 
