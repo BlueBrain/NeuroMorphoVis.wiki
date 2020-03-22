@@ -56,6 +56,12 @@ If None is selected, the sections of the morphology will not be resampled at all
 ### Adaptive Relaxed
 Use adaptive resampling to resample each section in the morphology and remove the unwanted samples while preserving the spatial features of the section. The new samples will not be touching each other, that is why it is called _relaxed_.
 
+### Adaptive Packed
+Use adaptive resampling to resample each section in the morphology and remove the unwanted samples while preserving the spatial features of the section. The new samples will overlap as if they pack the section to fill it entirely, and that is why it is called _packed_.
+
+### Fixed Step 
+Use fixed resampling step to resample the section. With high resampling steps, some of the spatial features of the sections could be gone.
+
 ## Arbor Quality 
 
 ## Radii 
