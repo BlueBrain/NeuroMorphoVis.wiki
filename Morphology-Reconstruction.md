@@ -95,14 +95,27 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=dendrogram
 + Tapered Zigzag
 + Straight 
 
+### Original 
+### Tapered 
+### Zigzag 
+### Tapered Zigzag
+### Straight
+
 ## Branching Method
 + Angles 
 + Radii 
+
+### Angles 
+### Radii 
 
 ## Arbors to Soma
 + Connect Connected 
 + All Connected 
 + All Disconnected 
+
+### Connect Connected 
+### All Connected 
+### All Disconnected 
 
 ## Resampling 
 + None
