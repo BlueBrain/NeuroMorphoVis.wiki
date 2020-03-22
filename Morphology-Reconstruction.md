@@ -60,7 +60,7 @@ Use adaptive resampling to resample each section in the morphology and remove th
 Use adaptive resampling to resample each section in the morphology and remove the unwanted samples while preserving the spatial features of the section. The new samples will overlap as if they pack the section to fill it entirely, and that is why it is called _packed_.
 
 ### Fixed Step 
-Use fixed resampling step to resample the section. With high resampling steps, some of the spatial features of the sections could be gone.
+Use fixed resampling step to resample the section. With high resampling steps, some of the spatial features of the sections could be gone. If this option is selected, the user can set the step value by the __Resampling Step__ slider which will appear following to selecting the Fixed Step option in the __Resampling__ menu.  
 
 ## Arbor Quality 
 
