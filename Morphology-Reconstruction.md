@@ -142,13 +142,23 @@ SKELETON=straight
 ### Radii 
 
 ## Arbors to Soma
+This option defines how the arbors of the morphology will be connected to the soma when drawin the morphology. 
 + Connect Connected 
 + All Connected 
 + All Disconnected 
 
+> Note: This option is only implemented in the GUI and cannot be set in the configuration file.  
+
 ### Connect Connected 
+The connected arbors will be extended to the origin of the soma. 
+
 ### All Connected 
+All the arbors of morphology will be extended to the origin of the soma.
+
 ### All Disconnected 
+All the arbors of the morphology will only be drawn starting from their the first sample of their initial segments. 
+
+
 
 ## Resampling 
 + None
