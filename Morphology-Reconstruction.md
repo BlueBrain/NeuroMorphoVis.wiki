@@ -28,6 +28,22 @@ There are various packages that have been developed to analyze and visualize dif
 + Samples 
 + Dendrogram  
 
+The morphology reconstruction method can be set in the configuration file under the ```MORPHOLOGY / SOMA SKELETON PARAMETERS``` as follows: 
+
+```python
+# Morphology reconstruction method
+# Use ['connected-sections'], where sections are connected together.
+# Use ['disconnected-segments'], where segments are disconnected connected from each other.
+# Use ['disconnected-sections'], where sections are disconnected from each other.
+# Use ['articulated-sections'], where sections are connected by spheres (or articulations).
+# Use ['samples'], to draw the skeleton as a set of sphere each representing a sample.    
+MORPHOLOGY_SKELETON_RESAMPLING=disconnected-sections
+```
+
+# Morphology reconstruction method
+
+MORPHOLOGY_RECONSTRUCTION_ALGORITHM=connected-sections-repaired
+
 ### Disconnected Sections
 
 ### Disconnected Segments 
