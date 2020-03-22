@@ -201,8 +201,15 @@ Background Color
 + top 
 
 ## Rendering Animation 
-+ 360 
-+ Progressive 
+
+NeuroMorphoVis has added support to render two types of movies: _360_ and _Progressive_ sequence. 
+
++ __360__
+The user can render a 360 movie to visualize the morphology from different views.
+
++ __Progressive__  
+The user can render a progressive animation showing the progressive reconstruction (or the growth) of the morphology. The resulting movie depends on the method used to reconstruct the morphology. 
+
 
 ## Morphology Export Options 
 
