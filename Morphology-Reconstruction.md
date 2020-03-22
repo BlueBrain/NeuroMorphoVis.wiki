@@ -30,7 +30,12 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
 + Samples 
 + Dendrogram  
 
-The method can be selected in GUI from the __Method__ drop down box under the reconstruction options. 
+The method can be selected in GUI from the __Method__ drop down list under the reconstruction options as shown below.
+
+<p align="center">
+  <img src="images/modules/morphology/reconstruction-drop-down.png" width=400>
+</p>
+
 
 The morphology reconstruction method can be set in the configuration file under the ```MORPHOLOGY / SOMA SKELETON PARAMETERS``` as follows: 
 
