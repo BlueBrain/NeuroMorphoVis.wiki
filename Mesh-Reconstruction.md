@@ -21,3 +21,9 @@ The current version of _NeuroMorphoVis_ supports four different meshing algorith
 ### Union Operator-based Meshing
 
 ### MetaBalls Meshing     
+
+## Colors and Materials 
+
+## Rendering Options 
+
+## Mesh Export Options 
