@@ -56,7 +56,7 @@ The resampling method can be set in the configuration file in the ```MORPHOLOGY 
 # Skeleton Resampling
 # Use ['none'] to ignore, this is the default option.
 # Use ['adaptive-relaxed'] to apply adaptive resampling with relaxed distancing.
-# Use ['adaptive-relaxed'] to apply adaptive resampling while packing each section in the morphology.
+# Use ['adaptive-packed'] to apply adaptive resampling while packing each section in the morphology.
 # Use ['fixed-step'] to resample the skeleton at a fixed sample step.    
 MORPHOLOGY_SKELETON_RESAMPLING=none
 ```
@@ -66,11 +66,7 @@ MORPHOLOGY_SKELETON_RESAMPLING=none
 If None is selected, the sections of the morphology will not be resampled at all and will be drawn as loaded from the morphology file.
 
 ```python
-# Skeleton resampling method
-# Use ['none'] to ignore, this is the default option.
-# Use ['adaptive-relaxed'] to apply adaptive resampling with relaxed distancing.
-# Use ['adaptive-relaxed'] to apply adaptive resampling while packing each section in the morphology.
-# Use ['fixed-step'] to resample the skeleton at a fixed sample step.    
+# Skeleton resampling method 
 MORPHOLOGY_SKELETON_RESAMPLING=none
 ``` 
 
