@@ -216,7 +216,7 @@ The user can render a 360 movie to visualize the morphology from different views
 
 
 ```python
-# Render a 360 sequence of the reconstructed morephology skeleton, 'yes/no'
+# Render a 360 of the morphology, default 'no'.
 # Use ['yes' or 'no']
 RENDER_NEURON_MORPHOLOGY_360=no
 ```
@@ -225,7 +225,7 @@ RENDER_NEURON_MORPHOLOGY_360=no
 The user can render a progressive animation showing the progressive reconstruction (or the growth) of the morphology.
 
 ```python
-# Render a sequence of frames reflecting the progressive reconstruction of the skeleton, 'yes/no' 
+# Render the progressive reconstruction of the skeleton, default 'no'. 
 # Use ['yes' or 'no']
 RENDER_NEURON_MORPHOLOGY_PROGRESSIVE=no
 ```
