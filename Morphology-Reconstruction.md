@@ -27,3 +27,29 @@ There are various packages that have been developed to analyze and visualize dif
 + Progressive 
 + Samples 
 + Dendrogram  
+
+## Skeleton Style 
++ Original 
++ Tapered 
++ Zigzag 
++ Tapered Zigzag
++ Straight 
+
+## Branching Method
++ Angles 
++ Radii 
+
+## Arbors to Soma
++ Connect Connected 
++ All Connected 
++ All Disconnected 
+
+## Resampling 
++ None
++ Adaptive Relaxed 
++ Adaptive Packed 
++ Fixed Step 
+
+## Arbor Quality 
+
+ 
