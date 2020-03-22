@@ -50,6 +50,18 @@ There are various packages that have been developed to analyze and visualize dif
 + Adaptive Packed 
 + Fixed Step 
 
+The resampling method can be set in the configuration file in the __MORPHOLOGY / SOMA SKELETON PARAMETERS__ as follows: 
+
+```python
+# Skeleton Resampling
+# Use ['none'] to ignore, this is the default option.
+# Use ['adaptive-relaxed'] to apply adaptive resampling with relaxed distancing.
+# Use ['adaptive-relaxed'] to apply adaptive resampling while packing each section in the morphology.
+# Use ['fixed-step'] to resample the skeleton at a fixed sample step.    
+MORPHOLOGY_SKELETON_RESAMPLING=none
+```
+
+
 ### None 
 If None is selected, the sections of the morphology will not be resampled at all and will be drawn as loaded from the morphology file. 
 
