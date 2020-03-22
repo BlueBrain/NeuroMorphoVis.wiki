@@ -9,11 +9,7 @@ Neuronal morphologies are reconstructed from imaging stacks obtained from differ
 
 The skeletal tree of a neuron is defined by the following components: a cell body (or soma), sample points, segments, sections, and branches. The soma, which is the root of the tree, is usually described by a point, a radius and a two-dimensional contour of its projection onto a plane or a three-dimensional one extracted from a series of parallel cross sections. Each sample represents a point in the morphology having a certain position and the radius of the corresponding cross section at this point. Two consecutive samples define a connected segment, whereas a section is identified by a series of non-bifurcating segments and a branch is defined by a linear concatenation of sections.  
 
-Neuronal branches are, in general, classified based on their types into 
- 
- + axons, 
- + apical dendrites and 
- + basal dendrites. 
+Neuronal branches are, in general, classified based on their types into __axons__, __apical dendrites__ and __basal dendrites__. 
  
 ### Important Note
 
