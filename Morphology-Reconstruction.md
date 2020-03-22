@@ -51,6 +51,7 @@ There are various packages that have been developed to analyze and visualize dif
 + Fixed Step 
 
 ### None 
+If None is selected, the sections of the morphology will not be resampled at all and will be drawn as loaded from the morphology file. 
 
 ## Arbor Quality 
 
