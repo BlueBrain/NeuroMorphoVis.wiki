@@ -139,7 +139,10 @@ SKELETON=straight
 + Radii 
 
 ### Angles 
+Make the branching based on the angles at branching points
+
 ### Radii 
+Make the branching based on the radii of the children at the branching points.
 
 ## Arbors to Soma
 This option defines how the arbors of the morphology will be connected to the soma when drawin the morphology. 
