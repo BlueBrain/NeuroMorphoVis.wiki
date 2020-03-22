@@ -52,4 +52,9 @@ There are various packages that have been developed to analyze and visualize dif
 
 ## Arbor Quality 
 
- 
+## Radii 
++ Original 
++ Unified 
++ Type Unified 
++ Scaled 
++ Fixed 
