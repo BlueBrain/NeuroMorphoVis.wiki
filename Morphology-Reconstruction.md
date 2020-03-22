@@ -299,8 +299,11 @@ RENDER_NEURON_MORPHOLOGY_PROGRESSIVE=no
 ```
 
 ## Morphology Export Options 
+Users can export the drawn morphology skeleton into multiple file formats including:
 
-+ Blender Format (.blend) 
-+ SWC (.swc)
-+ Segments (.segments)  
++ __SWC__ (or .swc)
+
++ __Blender Format__ (or .blend)
+
++ __Segments__ (or .segments)  
  
