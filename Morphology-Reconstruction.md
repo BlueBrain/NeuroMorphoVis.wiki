@@ -20,6 +20,8 @@ There are various packages that have been developed to analyze and visualize dif
 # Morphology Reconstruction Parameters 
 
 ## Morphology Reconstruction Method 
+_NeuroMorphoVis_ has support to sketch (or draw) morphologies using various methods including: 
+
 + Disconnected Sections
 + Disconnected Segments 
 + Connected Sections 
