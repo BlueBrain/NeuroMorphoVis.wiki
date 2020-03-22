@@ -24,7 +24,8 @@ Once a new morphology is loaded, the analysis module is invoked and all the anal
 	<img src="images/modules/analysis/analysis-5.png" width=400>
 </p>
 
-### Neuron Analysis Results 
+### Exporting Analysis Results 
+Users can export the analysis results into a text file that can be easily parsed by Python for user-specific tasks. An example is demonstrated below. Note that the results are reported for the whole morphology skeleton and on a per-arbor-basis as well. 
 
 ```python
 ********************************************************************************
