@@ -50,7 +50,7 @@ There are various packages that have been developed to analyze and visualize dif
 + Adaptive Packed 
 + Fixed Step 
 
-The resampling method can be set in the configuration file in the __MORPHOLOGY / SOMA SKELETON PARAMETERS__ as follows: 
+The resampling method can be set in the configuration file in the ```MORPHOLOGY / SOMA SKELETON PARAMETERS``` as follows: 
 
 ```python
 # Skeleton Resampling
