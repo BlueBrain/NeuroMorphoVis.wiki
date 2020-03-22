@@ -20,7 +20,7 @@ There are various packages that have been developed to analyze and visualize dif
 # Morphology Reconstruction Parameters 
 
 ## Morphology Reconstruction Method 
-_NeuroMorphoVis_ has support to draw morphologies using various methods including: 
+_NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies using various methods including: 
 
 + Disconnected Sections
 + Disconnected Segments 
@@ -29,6 +29,8 @@ _NeuroMorphoVis_ has support to draw morphologies using various methods includin
 + Progressive 
 + Samples 
 + Dendrogram  
+
+The method can be selected in GUI from the __Method__ drop down box under the reconstruction options. 
 
 The morphology reconstruction method can be set in the configuration file under the ```MORPHOLOGY / SOMA SKELETON PARAMETERS``` as follows: 
 
