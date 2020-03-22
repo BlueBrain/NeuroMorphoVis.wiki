@@ -11,6 +11,4 @@ The skeletal tree of a neuron is defined by the following components: a cell bod
 
 Neuronal branches are, in general, classified based on their types into __axons__, __apical dendrites__ and __basal dendrites__. 
  
-### Important Note
-
-Note that the three-dimensionap profile of the soma that is reconstructed in this skeleton -- if requested -- is based on the parameters set in the __Soma Toolbox panel__.
+> Note that the three-dimensional profile of the soma that is reconstructed in this skeleton -- if requested -- is based on the parameters set in the __Soma Toolbox panel__.
