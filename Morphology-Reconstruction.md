@@ -16,3 +16,12 @@ Neuronal branches are, in general, classified based on their types into __axons_
 ## Why this Toolbox?
 
 There are various packages that have been developed to analyze and visualize different formats of neuronal morphology skeletons. Free and open source packags are quite limited in their functionality and some of them require installing multiple software dependencies that might make them cumbersome and hard to use. Non-free or proprietary solutions might not be affordable in certain cases and they are only focused on morphology visualizatin. _NeuroMorphoVis_ close the gap and presents a free framework for advanced visualiztion of the morphologies, visual analysis, mesh generation of neuronal membranes and high quality rendering for scientific publications, all integrated in a single tool.  
+
+## Morphology Reconstruction Method 
++ Disconnected Sections
++ Disconnected Segments 
++ Connected Sections 
++ Articulated Sections
++ Progressive 
++ Samples 
++ Dendrogram  
