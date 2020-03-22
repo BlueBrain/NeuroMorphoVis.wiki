@@ -40,23 +40,44 @@ The morphology reconstruction method can be set in the configuration file under 
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 ```
 
-# Morphology reconstruction method
-
-MORPHOLOGY_RECONSTRUCTION_ALGORITHM=connected-sections-repaired
 
 ### Disconnected Sections
+```python
+# Morphology reconstruction method
+MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
+```
 
 ### Disconnected Segments 
+```python
+# Morphology reconstruction method
+MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
+```
 
 ### Connected Sections 
+```python
+# Morphology reconstruction method
+MORPHOLOGY_RECONSTRUCTION_ALGORITHM=connected-sections
+```
 
 ### Articulated Sections
+```python
+# Morphology reconstruction method
+MORPHOLOGY_RECONSTRUCTION_ALGORITHM=articulated-sections
+```
 
 ### Progressive 
 
 ### Samples 
+```python
+# Morphology reconstruction method
+MORPHOLOGY_RECONSTRUCTION_ALGORITHM=samples
+```
 
 ### Dendrogram  
+```python
+# Morphology reconstruction method
+MORPHOLOGY_RECONSTRUCTION_ALGORITHM=dendrogram
+```
 
 ## Skeleton Style 
 + Original 
