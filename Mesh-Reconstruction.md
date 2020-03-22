@@ -43,3 +43,25 @@ The STL file describes a raw, unstructured triangulated surface by the unit norm
 The exported file can be opened _only_ in Blender and can be used for rendereing purposes. 
  
 The exported meshes will be generated in the _meshes_ directory underneath the output directory that is set by the user in the Input / Output panel. If this path is not set, the user will get this error message __Output directory is not set, update it in the Input / Output Data panel__. In this case, the user must toggle the Input / Ouput panel and update the _Output Directory_ by replacing _Select Directory_ in the output options by an existing path on the file system. 
+
+```python
+# Export .PLY meshes
+# Use ['yes' or 'no']
+EXPORT_NEURON_MESH_PLY=no
+
+# Save .OBJ meshes
+# Use ['yes' or 'no']
+EXPORT_NEURON_MESH_OBJ=no
+
+# Save .STL meshes
+# Use ['yes' or 'no']
+EXPORT_NEURON_MESH_STL=no
+
+# Export mesh .BLEND file
+# Use ['yes' or 'no']
+EXPORT_NEURON_MESH_BLEND=no
+
+# Export each part (or component) of the mesh as a separate file for tagging
+# Use ['yes' or 'no']
+EXPORT_INDIVIDUALS=no
+```
