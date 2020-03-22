@@ -28,6 +28,20 @@ There are various packages that have been developed to analyze and visualize dif
 + Samples 
 + Dendrogram  
 
+### Disconnected Sections
+
+### Disconnected Segments 
+
+### Connected Sections 
+
+### Articulated Sections
+
+### Progressive 
+
+### Samples 
+
+### Dendrogram  
+
 ## Skeleton Style 
 + Original 
 + Tapered 
