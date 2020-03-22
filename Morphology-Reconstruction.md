@@ -81,10 +81,34 @@ There are various packages that have been developed to analyze and visualize dif
 
 ## Resolution 
 + Fixed Resolution 
-++ Frame Resolution
+Frame Resolution
 + To Scale 
-++ Scale 
-
- 
- 
 Frame Scale 
+
+## Image Format
++ PNG
++ TIFF
++ OpenEXR 
++ JPEG 
++ BMP 
+
+## Background 
++ Transparent Background 
+
+Background Color 
+
+## Render View 
++ Front 
++ Side 
++ top 
+
+## Rendering Animation 
++ 360 
++ Progressive 
+
+## Morphology Export Options 
+
++ Blender Format (.blend) 
++ SWC (.swc)
++ Segments (.segments)  
+ 
