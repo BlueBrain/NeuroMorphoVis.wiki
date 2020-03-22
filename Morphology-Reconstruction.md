@@ -200,16 +200,35 @@ Background Color
 + Side 
 + top 
 
+
+```python
+# Render a static frame of the reconstructed morphology
+# Use ['yes' or 'no']
+RENDER_NEURON_MORPHOLOGY=no
+```
+
 ## Rendering Animation 
 
-_NeuroMorphoVis_ has added support to render two types of movies: 360_ and _Progressive_ sequence. 
+_NeuroMorphoVis_ has added support to render two types of movies: 360_ and _Progressive_ sequences. 
 
 ### 360
 The user can render a 360 movie to visualize the morphology from different views.
 
-### __Progressive__  
-The user can render a progressive animation showing the progressive reconstruction (or the growth) of the morphology. The resulting movie depends on the method used to reconstruct the morphology. 
 
+```python
+# Render a 360 sequence of the reconstructed morephology skeleton, 'yes/no'
+# Use ['yes' or 'no']
+RENDER_NEURON_MORPHOLOGY_360=no
+```
+
+### __Progressive__  
+The user can render a progressive animation showing the progressive reconstruction (or the growth) of the morphology.
+
+```python
+# Render a sequence of frames reflecting the progressive reconstruction of the skeleton, 'yes/no' 
+# Use ['yes' or 'no']
+RENDER_NEURON_MORPHOLOGY_PROGRESSIVE=no
+```
 
 ## Morphology Export Options 
 
