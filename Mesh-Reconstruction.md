@@ -57,7 +57,7 @@ EXPORT_NEURON_MESH_OBJ=no
 # Use ['yes' or 'no']
 EXPORT_NEURON_MESH_STL=no
 
-# Export mesh .BLEND file
+# Export the mesh in a .BLEND file
 # Use ['yes' or 'no']
 EXPORT_NEURON_MESH_BLEND=no
 
