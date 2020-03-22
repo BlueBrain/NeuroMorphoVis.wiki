@@ -1,8 +1,8 @@
-## Introduction 
-
-## GUI 
+## Function
+_NeuroMorphoVis_ comes with an integrated module for analyzing morphology skeletons.  
 
 ### Analysis Panel 
+Once a new morphology is loaded, the analysis module is invoked and all the analysis kernels are performed. The analysis results are stored into a simplified structure that is mapped to show a fact sheet (per arbor) in the GUI of Blender.  
 
 <p align="center">
 	<img src="images/modules/analysis/analysis-1.png" width=400>
