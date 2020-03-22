@@ -63,16 +63,43 @@ MORPHOLOGY_SKELETON_RESAMPLING=none
 
 
 ### None 
-If None is selected, the sections of the morphology will not be resampled at all and will be drawn as loaded from the morphology file. 
+If None is selected, the sections of the morphology will not be resampled at all and will be drawn as loaded from the morphology file.
+
+```python
+# Skeleton resampling method
+# Use ['none'] to ignore, this is the default option.
+# Use ['adaptive-relaxed'] to apply adaptive resampling with relaxed distancing.
+# Use ['adaptive-relaxed'] to apply adaptive resampling while packing each section in the morphology.
+# Use ['fixed-step'] to resample the skeleton at a fixed sample step.    
+MORPHOLOGY_SKELETON_RESAMPLING=none
+``` 
 
 ### Adaptive Relaxed
 Use adaptive resampling to resample each section in the morphology and remove the unwanted samples while preserving the spatial features of the section. The new samples will not be touching each other, that is why it is called _relaxed_.
 
+```python  
+# Skeleton resampling method
+MORPHOLOGY_SKELETON_RESAMPLING=none
+```
+
 ### Adaptive Packed
 Use adaptive resampling to resample each section in the morphology and remove the unwanted samples while preserving the spatial features of the section. The new samples will overlap as if they pack the section to fill it entirely, and that is why it is called _packed_.
 
+```python 
+# Skeleton resampling method
+MORPHOLOGY_SKELETON_RESAMPLING=adaptive-packed
+```
+
 ### Fixed Step 
 Use fixed resampling step to resample the section. With high resampling steps, some of the spatial features of the sections could be gone. If this option is selected, the user can set the step value by the __Resampling Step__ slider which will appear following to selecting the Fixed Step option in the __Resampling__ menu.  
+
+```python
+# Skeleton resampling method   
+MORPHOLOGY_SKELETON_RESAMPLING=fixed-step
+
+# Resampling step
+MORPHOLOGY_RESAMPLING_SETP=1.0
+```
 
 ## Arbor Quality 
 
