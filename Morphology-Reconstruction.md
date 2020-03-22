@@ -53,6 +53,9 @@ There are various packages that have been developed to analyze and visualize dif
 ### None 
 If None is selected, the sections of the morphology will not be resampled at all and will be drawn as loaded from the morphology file. 
 
+### Adaptive Relaxed
+Use adaptive resampling to resample each section in the morphology and remove the unwanted samples while preserving the spatial features of the section. The new samples will not be touching each other, that is why it is called _relaxed_.
+
 ## Arbor Quality 
 
 ## Radii 
