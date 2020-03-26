@@ -21,7 +21,9 @@ _NeuroMorphoVis_ provides four major toolboxes that can be used for
 
 ## Downloading Package 
 
+
 ## Installation 
+The end users are recommended to download the archives from the links provided in the previous section. But if the users are willing to contribute and extend _NeuroMorphoVis_, we recommend to install it as described in this installation guide.
 
 # Modules 
 
