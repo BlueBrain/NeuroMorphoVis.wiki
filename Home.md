@@ -30,13 +30,13 @@ _NeuroMorphoVis_ is composed of several modules exposed to the users via differe
 
 The current version of _NeuroMorphoVis_ has the following panels:
 
-+ Input / Output
-+ Morphology Analysis
-+ Morphology Editing
-+ Soma Toolbox
-+ Morphology Toolbox
-+ Mesh Toolbox
-+ About  
++ Input / Output Panel
++ Morphology Analysis Panel
++ Morphology Editing Panel
++ Soma Reconstruction Panel
++ Morphology Reconstruction Panel
++ Mesh Reconstruction Panel
++ About Panel
 
 ## Input / Output Panel 
 
