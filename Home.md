@@ -26,7 +26,7 @@ _NeuroMorphoVis_ provides four major toolboxes that can be used for
 The end users are recommended to download the archives from the links provided in the previous section. But if the users are willing to contribute and extend _NeuroMorphoVis_, we recommend to install it as described in this installation guide.
 
 # Modules and Panels 
-_NeuroMorphoVis_ is composed of several modules exposed to the users via different panels under the _NeuroMorphoVis_ tab in Blender GUI.
+_NeuroMorphoVis_ is composed of several modules exposed to users via different panels under the _NeuroMorphoVis_ tab in Blender GUI.
 
 The current version of _NeuroMorphoVis_ has the following panels:
 
