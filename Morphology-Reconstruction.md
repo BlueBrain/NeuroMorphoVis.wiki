@@ -338,15 +338,30 @@ Scale the radii of all the samples in the morphology with a scale factor given b
 ### Ignore
 Ignore the soma object and do not display it when the morphology is drawn.
 
+<p align="center">
+  <img src="images/modules/morphology/no-soma.jpeg" width=800>
+</p>
+
 ### Sphere
 Draw the soma as a symbolic sphere ceneterd at the origin.
+
+<p align="center">
+  <img src="images/modules/morphology/soma-sphere.jpeg" width=800>
+</p>
 
 ### MetaBalls 
 Use the MetaBalls algotirhm to build a three-dimensional profile that approximates the soma shape.
 
+<p align="center">
+  <img src="images/modules/morphology/soma-meta-ball.jpeg" width=800>
+</p>
 
 ### SoftBody
 Use the soft body physics to simulate the growth of a soma profile using the physics engine of Blender. 
+
+<p align="center">
+  <img src="images/modules/morphology/soma-soft-body.jpeg" width=800>
+</p>
 
 ## Branching Order (per type)
 + Build Axon 
