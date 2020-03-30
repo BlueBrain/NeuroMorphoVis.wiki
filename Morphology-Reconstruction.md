@@ -412,16 +412,17 @@ We recommend using TIFF or OpenEXR for high quality scientific figures or post-p
 
 Background Color 
 
-## Render View 
+## Camera View 
+Users can render the following camera views of the morphology:
+
 + Front 
 + Side 
-+ top 
++ Top 
 
-
+This option can be set in the configuration file as follows:
 ```python
-# Render a static frame of the reconstructed morphology
-# Use ['yes' or 'no']
-RENDER_NEURON_MORPHOLOGY=no
+# Camera view
+CAMERA_VIEW=front=front
 ```
 
 ## Rendering Animation 
