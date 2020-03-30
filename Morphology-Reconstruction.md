@@ -397,7 +397,7 @@ Frame Resolution
 Frame Scale 
 
 <p align="center">
-  <img src="images/modules/morphology/rendering-scale-fators.jpeg" width=800>
+  <img src="images/modules/morphology/rendering-scale-factor.jpeg" width=800>
 </p>
 
 
@@ -427,7 +427,7 @@ Users can render the following camera views of the morphology:
 + Top 
 
 <p align="center">
-  <img src="images/modules/morphology/rendering-views.jpeg" width=800>
+  <img src="images/modules/morphology/rendering-views.jpeg" width=600>
 </p>
 
 This option can be set in the configuration file as follows:
