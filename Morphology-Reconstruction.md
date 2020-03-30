@@ -70,7 +70,7 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=connected-sections
 ### Articulated Sections
 
 <p align="center">
-  <img src="images/modules/morphology/articulated-sections.jpeg" width=400>
+  <img src="images/modules/morphology/articulated-sections.jpeg" width=800>
 </p>
 
 ```python
