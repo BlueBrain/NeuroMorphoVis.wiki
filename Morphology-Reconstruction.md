@@ -50,7 +50,7 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 ```
 
 ### Disconnected Sections
-The morphology skeleton is drawn as a list of sections, where each section is an independent object that is disconnected from the neighboring sections.  
+The morphology skeleton is drawn as a list of sections, where each section is an independent object that is disconnected from the neighboring sections. The section object is a polyline composed of the section samples.  
 
 <p align="center">
   <img src="images/modules/morphology/disconnected-sections.jpeg" width=800>
@@ -63,6 +63,7 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 ```
 
 ### Disconnected Segments 
+Each segment in the morphology is drawn as an independent object that is disconnected from the neighboring segments. The segment is a simplified polyline reconstructed from connecting two samples only along the section. This drawing scheme is very useful to visualize and debug the sampling of every section.  
 
 <p align="center">
   <img src="images/modules/morphology/disconnected-segments.jpeg" width=800>
