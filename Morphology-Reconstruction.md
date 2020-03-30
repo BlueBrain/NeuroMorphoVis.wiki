@@ -397,11 +397,15 @@ Frame Resolution
 Frame Scale 
 
 ## Image Format
-+ PNG
+Users can export the rendered images in the following file formats:
+
++ PNG (default)
 + TIFF
 + OpenEXR 
 + JPEG 
 + BMP 
+
+We recommend using TIFF or OpenEXR for high quality scientific figures or post-processing. For quick preview images, users are advised to use PNG, JPEG or BMP formats. 
 
 ## Background 
 + Transparent Background 
