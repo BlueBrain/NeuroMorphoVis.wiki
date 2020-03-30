@@ -396,6 +396,11 @@ Frame Resolution
 + To Scale 
 Frame Scale 
 
+<p align="center">
+  <img src="images/modules/morphology/rendering-scale-fators.jpeg" width=800>
+</p>
+
+
 ## Image Format
 Users can export the rendered images in the following file formats:
 
@@ -406,6 +411,8 @@ Users can export the rendered images in the following file formats:
 + BMP 
 
 We recommend using TIFF or OpenEXR for high quality scientific figures or post-processing. For quick preview images, users are advised to use PNG, JPEG or BMP formats. 
+
+> NOTE: This option is not implemented for the configuration file. By default, all the images rendered from running _NeuroMorphoVis_ in the background mode will be PNGs. 
 
 ## Background 
 + Transparent Background 
@@ -418,6 +425,10 @@ Users can render the following camera views of the morphology:
 + Front 
 + Side 
 + Top 
+
+<p align="center">
+  <img src="images/modules/morphology/rendering-views.jpeg" width=800>
+</p>
 
 This option can be set in the configuration file as follows:
 ```python
