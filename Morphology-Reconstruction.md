@@ -427,20 +427,27 @@ _NeuroMorphoVis_ has added support to render two types of movies: 360_ and _Prog
 ### 360
 The user can render a 360 movie to visualize the morphology from different views.
 
+<p align="center">
+  <img src="images/modules/morphology/360.gif" width=800>
+</p>
 
 ```python
 # Render a 360 of the morphology, default 'no'.
 # Use ['yes' or 'no']
-RENDER_NEURON_MORPHOLOGY_360=no
+RENDER_NEURON_MORPHOLOGY_360=yes
 ```
 
 ### __Progressive__  
 The user can render a progressive animation showing the progressive reconstruction (or the growth) of the morphology.
 
+<p align="center">
+  <img src="images/modules/morphology/progressive.gif" width=800>
+</p>
+
 ```python
 # Render the progressive reconstruction of the skeleton, default 'no'. 
 # Use ['yes' or 'no']
-RENDER_NEURON_MORPHOLOGY_PROGRESSIVE=no
+RENDER_NEURON_MORPHOLOGY_PROGRESSIVE=yes
 ```
 
 ## Morphology Export Options 
