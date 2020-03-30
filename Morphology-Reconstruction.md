@@ -103,10 +103,10 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=articulated-sections
   <img src="images/modules/morphology/progressive.gif" width=500>
 </p>
 
-> This mode is only allowed from the GUI. A progressive reconstruction sequence can be generated from the configuration file by setting the following rendering parameter:
+This mode is only allowed from the GUI. It cannot be set in the configuration file. Nevertheless, a progressive reconstruction sequence can be generated from the configuration file by setting the following rendering parameter to yes:
 ```python
-# Render a sequence of frames reflecting the progressive reconstruction of the skeleton, 'yes/no' 
-RENDER_NEURON_MORPHOLOGY_PROGRESSIVE=no 
+# Render a sequence of frames reflecting the progressive skeleton reconstruction 
+RENDER_NEURON_MORPHOLOGY_PROGRESSIVE=yes
 ```
 
 ### Samples 
