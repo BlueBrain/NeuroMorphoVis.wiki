@@ -237,7 +237,7 @@ All the arbors of the morphology will only be drawn starting from their the firs
 + Adaptive Packed 
 + Fixed Step 
 
-The resampling method can be set in the configuration file in the ```MORPHOLOGY / SOMA SKELETON PARAMETERS``` as follows: 
+The resampling method can be set in the configuration file in the ```MORPHOLOGY/SOMA SKELETON PARAMETERS``` as follows: 
 
 ```python
 # Skeleton Resampling
@@ -248,10 +248,14 @@ The resampling method can be set in the configuration file in the ```MORPHOLOGY 
 MORPHOLOGY_SKELETON_RESAMPLING=none
 ```
 
-
 ### None 
 If None is selected, the sections of the morphology will not be resampled at all and will be drawn as loaded from the morphology file.
 
+<p align="center">
+  <img src="images/modules/morphology/resampling-none.jpeg" width=800>
+</p>
+
+This option can be set in the configuration file as follows:
 ```python
 # Skeleton resampling method 
 MORPHOLOGY_SKELETON_RESAMPLING=none
@@ -260,6 +264,11 @@ MORPHOLOGY_SKELETON_RESAMPLING=none
 ### Adaptive Relaxed
 Use adaptive resampling to resample each section in the morphology and remove the unwanted samples while preserving the spatial features of the section. The new samples will not be touching each other, that is why it is called _relaxed_.
 
+<p align="center">
+  <img src="images/modules/morphology/resampling-adaptive-relaxed.jpeg" width=800>
+</p>
+
+This option can be set in the configuration file as follows:
 ```python  
 # Skeleton resampling method
 MORPHOLOGY_SKELETON_RESAMPLING=none
@@ -268,6 +277,11 @@ MORPHOLOGY_SKELETON_RESAMPLING=none
 ### Adaptive Packed
 Use adaptive resampling to resample each section in the morphology and remove the unwanted samples while preserving the spatial features of the section. The new samples will overlap as if they pack the section to fill it entirely, and that is why it is called _packed_.
 
+<p align="center">
+  <img src="images/modules/morphology/resampling-adaptive-packed.jpeg" width=800>
+</p>
+
+This option can be set in the configuration file as follows:
 ```python 
 # Skeleton resampling method
 MORPHOLOGY_SKELETON_RESAMPLING=adaptive-packed
@@ -276,6 +290,17 @@ MORPHOLOGY_SKELETON_RESAMPLING=adaptive-packed
 ### Fixed Step 
 Use fixed resampling step to resample the section. With high resampling steps, some of the spatial features of the sections could be gone. If this option is selected, the user can set the step value by the __Resampling Step__ slider which will appear following to selecting the Fixed Step option in the __Resampling__ menu.  
 
+Resampling the skeleton at a fixed step of 1.0 will result in 
+<p align="center">
+  <img src="images/modules/morphology/resampling-fixed-1.0.jpeg" width=800>
+</p>
+
+If we change the fixed step to 5.0, the result will be 
+<p align="center">
+  <img src="images/modules/morphology/resampling-fixed-5.0.jpeg" width=800>
+</p>
+
+This option can be set in the configuration file as follows:
 ```python
 # Skeleton resampling method   
 MORPHOLOGY_SKELETON_RESAMPLING=fixed-step
