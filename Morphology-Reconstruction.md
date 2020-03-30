@@ -54,12 +54,19 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 # Morphology reconstruction method
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 ```
+<p align="center">
+  <img src="images/modules/morphology/disconnected-sections.jpeg" width=800>
+</p>
+
 
 ### Disconnected Segments 
 ```python
 # Morphology reconstruction method
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 ```
+<p align="center">
+  <img src="images/modules/morphology/disconnected-segments.jpeg" width=800>
+</p>
 
 ### Connected Sections 
 ```python
@@ -85,6 +92,11 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=articulated-sections
 # Morphology reconstruction method
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=samples
 ```
+
+<p align="center">
+  <img src="images/modules/morphology/samples.jpeg" width=800>
+</p>
+
 
 ### Dendrogram  
 ```python
