@@ -334,9 +334,34 @@ MORPHOLOGY_RESAMPLING_SETP=1.0
 ### Morphology Rendering  
 
 ## View 
-+ Wide Shot
-+ Mid Shot 
-+ Close Up
+### Wide Shot
+<p align="center">
+  <img src="images/modules/morphology/rendering-wide-shot-all.jpeg" width=800>
+</p>
+
+<p align="center">
+  <img src="images/modules/morphology/rendering-wide-shot-part.jpeg" width=800>
+</p>
+
+### Mid Shot 
+
+<p align="center">
+  <img src="images/modules/morphology/rendering-mid-shot-1.jpeg" width=800>
+</p>
+
+<p align="center">
+  <img src="images/modules/morphology/rendering-mid-shot-2.jpeg" width=800>
+</p>
+
+<p align="center">
+  <img src="images/modules/morphology/rendering-mid-shot-3.jpeg" width=800>
+</p>
+
+### Close Up
+
+<p align="center">
+  <img src="images/modules/morphology/rendering-close-ups.jpeg" width=800>
+</p>
 
 ## Resolution 
 + Fixed Resolution 
