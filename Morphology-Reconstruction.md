@@ -50,6 +50,7 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 ```
 
 ### Disconnected Sections
+The morphology skeleton is drawn as a list of sections, where each section is an independent object that is disconnected from the neighboring sections.  
 
 <p align="center">
   <img src="images/modules/morphology/disconnected-sections.jpeg" width=800>
