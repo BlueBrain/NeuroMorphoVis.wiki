@@ -96,7 +96,7 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=articulated-sections
 
 ### Progressive 
 <p align="center">
-  <img src="images/modules/morphology/progressive.gif" width=400>
+  <img src="images/modules/morphology/progressive.gif" width=500>
 </p>
 
 ### Samples 
