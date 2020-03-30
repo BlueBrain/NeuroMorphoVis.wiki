@@ -334,6 +334,11 @@ MORPHOLOGY_RESAMPLING_SETP=1.0
 ### Morphology Rendering  
 
 ## View 
+Users can render the following view of the morphology:
++ Wide Shot
++ Mid Shot
++ Close Up
+
 ### Wide Shot
 <p align="center">
   <img src="images/modules/morphology/rendering-wide-shot-all.jpeg" width=800>
@@ -342,6 +347,12 @@ MORPHOLOGY_RESAMPLING_SETP=1.0
 <p align="center">
   <img src="images/modules/morphology/rendering-wide-shot-part.jpeg" width=800>
 </p>
+
+This option can be set in the configuration file as follows:
+```python 
+# Rendering view 
+RENDERING_VIEW=wide-shot
+```
 
 ### Mid Shot 
 
@@ -357,11 +368,27 @@ MORPHOLOGY_RESAMPLING_SETP=1.0
   <img src="images/modules/morphology/rendering-mid-shot-3.jpeg" width=800>
 </p>
 
+This option can be set in the configuration file as follows:
+```python 
+# Rendering view 
+RENDERING_VIEW=mid-shot
+```
+
 ### Close Up
 
 <p align="center">
   <img src="images/modules/morphology/rendering-close-ups.jpeg" width=800>
 </p>
+
+This option can be set in the configuration file as follows:
+```python 
+#vRendering view 
+RENDERING_VIEW=close-up
+
+# Close up view dimensions (in microns)
+CLOSE_UP_VIEW_DIMENSIONS=20
+```
+
 
 ## Resolution 
 + Fixed Resolution 
