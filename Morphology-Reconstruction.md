@@ -415,9 +415,9 @@ We recommend using TIFF or OpenEXR for high quality scientific figures or post-p
 > NOTE: This option is not implemented for the configuration file. By default, all the images rendered from running _NeuroMorphoVis_ in the background mode will be PNGs. 
 
 ## Background 
-+ Transparent Background 
+Users can select to render morphology images with transparent or opaque backgrounds. If the __Transparent Background__ checkbox is selected, the morphology will be rendered with a transparent background. Otherwise, the option __Background Color__ will appear to set the RGB color of the background.  
 
-Background Color 
+> NOTE: This option is only available from the GUI and cannot be set in the configuration file. 
 
 ## Camera View 
 Users can render the following camera views of the morphology:
