@@ -315,14 +315,38 @@ MORPHOLOGY_RESAMPLING_SETP=1.0
 + Original 
 + Unified 
 + Type Unified 
-+ Scaled 
-+ Fixed 
++ Scaled  
+
+### Original 
+The radii of samples of the drawn skeleton will be the same as those loaded from the original morphology file. 
+
+### Unified
+The radii of all the samples in the entire morphology are set to a unified value given by the user. If this option is selected, the slider __Fixed Radius Value__ will appear in the GUI to set the unified radius.
+
+### Type Unified
+The radii of all the samples in the different branches (axon, apical dendrite and basal dendrites) will be set to unified values specific to axon, apical dendrite and basal dendrites. 
+
+### Scaled
+Scale the radii of all the samples in the morphology with a scale factor given by the user.
 
 ## Soma 
 + Ignore 
 + Sphere 
 + MetaBalls 
 + SoftBody 
+
+### Ignore
+Ignore the soma object and do not display it when the morphology is drawn.
+
+### Sphere
+Draw the soma as a symbolic sphere ceneterd at the origin.
+
+### MetaBalls 
+Use the MetaBalls algotirhm to build a three-dimensional profile that approximates the soma shape.
+
+
+### SoftBody
+Use the soft body physics to simulate the growth of a soma profile using the physics engine of Blender. 
 
 ## Branching Order (per type)
 + Build Axon 
