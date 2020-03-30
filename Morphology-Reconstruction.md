@@ -76,7 +76,7 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 ### Connected Sections 
 
 <p align="center">
-  <img src="images/modules/morphology/connected-connected.jpeg" width=800>
+  <img src="images/modules/morphology/connected-sections.jpeg" width=800>
 </p>
 
 This mode can be set in the configuration file as follows:
