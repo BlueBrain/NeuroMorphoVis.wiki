@@ -50,25 +50,32 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 ```
 
 ### Disconnected Sections
-```python
-# Morphology reconstruction method
-MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
-```
+
 <p align="center">
   <img src="images/modules/morphology/disconnected-sections.jpeg" width=800>
 </p>
 
-
-### Disconnected Segments 
+This mode can be set in the configuration file as follows:
 ```python
 # Morphology reconstruction method
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 ```
+
+### Disconnected Segments 
+
 <p align="center">
   <img src="images/modules/morphology/disconnected-segments.jpeg" width=800>
 </p>
 
+This mode can be set in the configuration file as follows:
+```python
+# Morphology reconstruction method
+MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
+```
+
 ### Connected Sections 
+
+This mode can be set in the configuration file as follows:
 ```python
 # Morphology reconstruction method
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=connected-sections
@@ -80,6 +87,8 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=connected-sections
   <img src="images/modules/morphology/articulated-sections.jpeg" width=800>
 </p>
 
+This mode can be set in the configuration file as follows:
+
 ```python
 # Morphology reconstruction method
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=articulated-sections
@@ -88,14 +97,16 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=articulated-sections
 ### Progressive 
 
 ### Samples 
-```python
-# Morphology reconstruction method
-MORPHOLOGY_RECONSTRUCTION_ALGORITHM=samples
-```
 
 <p align="center">
   <img src="images/modules/morphology/samples.jpeg" width=800>
 </p>
+
+This mode can be set in the configuration file as follows:
+```python
+# Morphology reconstruction method
+MORPHOLOGY_RECONSTRUCTION_ALGORITHM=samples
+```
 
 
 ### Dendrogram  
