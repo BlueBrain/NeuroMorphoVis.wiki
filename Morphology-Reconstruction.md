@@ -140,6 +140,11 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=dendrogram
 ### Original
 The morphology skeleton is drawn as loaded from the original file and no changes will be applied to it. 
 
+<p align="center">
+  <img src="images/modules/morphology/skeleton-original.jpeg" width=800>
+</p>
+
+This option can be set in the configuration file as follows:
 ```python
 # Skeleton
 SKELETON=original
@@ -148,6 +153,11 @@ SKELETON=original
 ### Tapered 
 Create tapered arbors where each arbor will be starting with the largest sample and terminating with the smallest sample. This mode is merely used for artistic purposes as the drawn morphology is modified from the original one. 
 
+<p align="center">
+  <img src="images/modules/morphology/skeleton-tapered.jpeg" width=800>
+</p>
+
+This option can be set in the configuration file as follows:
 ```python
 # Skeleton
 SKELETON=tapered
@@ -156,6 +166,11 @@ SKELETON=tapered
 ### Zigzag 
 Create a zigzagged skeleton (to simulate the way the neurons look under the microscope when the intracellular space if filled with some stain). This style is recommended to create meshes that can be used for machine learning applications.
 
+<p align="center">
+  <img src="images/modules/morphology/skeleton-zigzag.jpeg" width=800>
+</p>
+
+This option can be set in the configuration file as follows:
 ```python
 # Skeleton
 SKELETON=zigzag
@@ -164,6 +179,11 @@ SKELETON=zigzag
 ### Tapered Zigzag
 Create a skeleton with a tapered and zigzag style. Again, this option is only meant for artistic purposes as it changes the structure of the morphology. 
 
+<p align="center">
+  <img src="images/modules/morphology/skeleton-tapered-zigzag.jpeg" width=800>
+</p>
+
+This option can be set in the configuration file as follows:
 ```python
 # Skeleton
 SKELETON=tapered-zigzag
@@ -172,6 +192,11 @@ SKELETON=tapered-zigzag
 ### Straight
 Create a simplified morphology skeleton by drawing the first and last samples along each section and ignore the others.  
 
+<p align="center">
+  <img src="images/modules/morphology/skeleton-stright.jpeg" width=800>
+</p>
+
+This option can be set in the configuration file as follows:
 ```python
 # Skeleton
 SKELETON=straight
