@@ -18,7 +18,7 @@ When the user clicks on this tab, the following panels will appear.
 	<img src="images/modules/panels/input-panel-open.png" width="400">
 </p> 
 
-In the current version of _NeuroMorphoVis_, this panel contains seven sections or tabs:
+In the current version of _NeuroMorphoVis_, this panel contains seven sections:
 
 + __Input / Output__ 
 + __Morphology Analysis__
