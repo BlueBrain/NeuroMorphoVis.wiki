@@ -14,15 +14,14 @@ When all the meshing parameters are set, a neuronal mesh can be reconstructed by
   <img src="images/modules/panels/mesh-panel-open.png" width=400>
 </p>
 
-
-## Reconstruction Methods
+# Reconstruction Methods
 The current version of _NeuroMorphoVis_ supports four different meshing algorithms: 
 1. Piecewise Watertight Meshing
 2. Skinning-based Meshing 
 3. Union-operator-based Meshing 
 4. MetaBalls Meshing   
 
-### Piecewise Watertight Meshing
+## Piecewise Watertight Meshing
 The piecewise wateright meshing is proposed by [Abdellah et al, 2017](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1788-4). This method reconstructs a single mesh object that is composed of a set of watertight meshes, each corresponding to an individual component in the original morphology skeleton. For example, breadth-first traversal is used to connect and construct primary sections along each arbor in the form of tubes. These tubes are converted into watertight meshes that by definition have non-manifold edges or vertices. The grouping of the reconstructed meshes results in the final mesh object that is not watertight per se, but rather piecewise-watertight.  
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Piecewise-Watertight-Meshing).
 
@@ -30,16 +29,13 @@ Further details about this meshing technique is available in this [page](https:/
   <img src="images/modules/meshes/mesh-piecewise-watertight.jpeg" width=800>
 </p>
 
-
 This technique can be set in the configuration file as follows:
 ```python
 # Meshing technique
 MESHING_TECHNIQUE=piecewise-watertight
 ```
 
-
-### Skinning-based Meshing
-
+## Skinning-based Meshing
 
 <p align="center">
   <img src="images/modules/meshes/mesh-skin.jpeg" width=800>
@@ -57,7 +53,7 @@ This technique can be set in the configuration file as follows:
 MESHING_TECHNIQUE=skinning
 ```
 
-### Union Operator-based Meshing
+## Union Operator-based Meshing
 
 The union-operaator-based meshing is similar to the piecewise watertight meshing technique. This approach uses union operators to merge the different meshes into a single object without being intersecting.  
 
@@ -65,7 +61,6 @@ The following rendering shows a comparison between two meshes reconstructed with
 <p align="center">
   <img src="images/modules/meshes/mesh-union-comparison.jpeg" width=800>
 </p> 
-
 
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Union-based-Meshing).
 
@@ -75,7 +70,7 @@ This technique can be set in the configuration file as follows:
 MESHING_TECHNIQUE=union
 ```
 
-### MetaBalls Meshing 
+## MetaBalls Meshing 
 <p align="center">
   <img src="images/modules/meshes/mesh-meta-ball.jpeg" width=800>
 </p>
@@ -88,18 +83,51 @@ This technique can be set in the configuration file as follows:
 MESHING_TECHNIQUE=meta-balls
 ```
 
-## Colors and Materials 
+# Colors and Materials Options 
+Users can assign different shaders or materials to the mesh. All available shaders in _NeuroMorphoVis_ are demonstrated in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Colors-&-Materials).
 
-## Rendering Options 
+Depending on the meshing technique, users can either assign different colors to the different components (soma, axon, apical dendrite, basal dendrites and spines) of the mesh or use a homogeneous color to be applied to the entire mesh. This option is available only for the __Piecewise Watertight__, __Skinning__ or __Union__ meshing techniques.
+
+<p align="center">
+  <img src="images/modules/meshes/colors.png" width=400>
+</p>
+
+This color options can be set in the configuration file as follows:
+```python 
+# Soma RGB color in the form of normalized 'R_G_B' tuple
+SOMA_COLOR='1.0_1.0_0.0'
+
+# Axon RGB color in the form of normalized 'R_G_B' tuple
+AXON_COLOR='0.0_0.0_1.0'
+
+# Basal dendrites RGB color in the form of normalized 'R_G_B' tuple
+BASAL_DENDRITES_COLOR='1.0_0.0_0.0'
+
+# Apical dendrite RGB color in the form of normalized 'R_G_B' tuple
+APICAL_DENDRITE_COLOR='0.0_1.0_0.0'
+
+# Spines RGB color in the form of normalized 'R_G_B' tuple
+SPINES_COLOR='1.0_1.0_0.5'
+```
+
+If the __MetaBalls__ technique is selected, users can only assign a single color to the entire mesh from the __Membrane Color__ field.
+
+In this case, this unique color can be set in the configuration file from the ```SOMA_COLOR``` as follows:
+```python 
+# Soma RGB color in the form of normalized 'R_G_B' tuple
+SOMA_COLOR='1.0_1.0_0.0'
+```
+
+# Rendering Options 
 
 ## Rendering View
-
-To understand the difference between the different shots in general, you can refer to this [artlcie](https://www.bhphotovideo.com/explora/video/tips-and-solutions/filmmaking-101-camera-shot-types). 
 
 Similar to rendering morphologies, users can render the following view of the mesh:
 + Wide Shot
 + Mid Shot
 + Close Up
+
+To understand the difference between the different shots in general, you can refer to this [artlcie](https://www.bhphotovideo.com/explora/video/tips-and-solutions/filmmaking-101-camera-shot-types). 
 
 ### Wide Shot
 
@@ -145,7 +173,7 @@ RENDERING_VIEW=close-up
 CLOSE_UP_VIEW_DIMENSIONS=20
 ```
 
-#### Rendering Resolution
+### Rendering Resolution
 _NeuroMorphoVis_ has support to set the resolution of the rendered images either to a _fixed_ resolution or based on the _dimensions of the morphology skeleton_. The later option is mandatory for images required for scientific articles or publications. It allows users to render images _to scale_ and overlay a scale bar on the top of the image. 
 
 + __Fixed__ The resolution of the image is normally defined by two parameters (width and height) in pixels, however, NeuroMorphoVis forces the users to define the resolution of the image using a single parameter to avoid rendering a distorted image.  
