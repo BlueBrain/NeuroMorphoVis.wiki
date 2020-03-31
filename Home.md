@@ -50,8 +50,8 @@ Users can easily configure and use _NeuroMorphoVis_ via editable configuration f
 ### Gallery 
 
 <p align="center">
-	<img src="images/renderings/dancing-neuron.jpeg" width=400>
-	<img src="images/renderings/scary-neuron.jpeg" width=400>
+	<img src="images/renderings/dancing-neuron.jpeg" width=350>
+	<img src="images/renderings/scary-neuron.jpeg" width=350>
 </p>
 
 <p align="center">
@@ -67,8 +67,8 @@ Users can easily configure and use _NeuroMorphoVis_ via editable configuration f
 </p>
 
 <p align="center">	
-	<img src="images/renderings/fluorescent-neuron.jpeg" width=400>	
-	<img src="images/renderings/golgi-staining-neuron.jpeg" width=400>	
+	<img src="images/renderings/fluorescent-neuron.jpeg" width=350>	
+	<img src="images/renderings/golgi-staining-neuron.jpeg" width=350>	
 </p>
 
 
