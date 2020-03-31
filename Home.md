@@ -25,29 +25,25 @@ _NeuroMorphoVis_ provides four major toolboxes that can be used for
 ## Installation 
 The end users are recommended to download the archives from the links provided in the previous section. But if the users are willing to contribute and extend _NeuroMorphoVis_, we recommend to install it as described in this installation guide.
 
-# Modules and Panels 
-_NeuroMorphoVis_ is composed of several modules exposed to users via different panels under the _NeuroMorphoVis_ tab in Blender GUI.
+# Interfaces
 
-The current version of _NeuroMorphoVis_ has the following panels:
+_NeuroMorphoVis_ is primarily designed as a plug-in in [Blender](https://www.blender.org/). It comes with a user-friendly GUI and a rich set of command line options. Moreover, the tool is configurable via input configuration files making it possible to link it to web interface or using it on massively parallel visualization clusters for batch production. 
 
-+ Input / Output Panel
-+ Morphology Analysis Panel
-+ Morphology Editing Panel
-+ Soma Reconstruction Panel
-+ Morphology Reconstruction Panel
-+ Mesh Reconstruction Panel
-+ About Panel
+The tool is also extensible via its powerful python API that can be imported in Blender console and text browser. 
 
-## Input / Output Panel 
+## GUI
 
-## Morphology Analysis Panel 
+To make it accessible to end users with minimal programming knowledge or even with no programming experience at all, the core functionality of _NeuroMorphoVis_ is exposed to users via a friendly graphical user interface that would allow them to navigate and adjust the parameters of the different toolboxes seamlessly. A detailed guide to use NeuroMorphoVis from its GUI is available in this [user guide](docs/user/modules/gui/gui.md).
 
-## Morphology Repair Panel 
+<figure align="center">
+<img src="docs/artifacts/interface-images/interface.png">
+<figcaption>A screen shot of a neuronal morphology skeleton reconstructed by  NeuroMorphoVis and sketched in the 3D view port of Blender. Note that the neurites are tagged with different colors (green for apical dendrite, red for basal dendrites and blue for the axon) and the soma (in orange) is reconstructed as a realistic three-dimensional profile not as a sphere.</figcaption>
+</figure>
 
-## Soma Reconstruction Panel 
+## Command Line Options
 
-## Morphology Reconstruction Panel 
+_NeuroMorphoVis_ has a rich command line interface that would make it easy to connect it to a web interface or use it to accomplish multiple tasks in an automated way. A list of all the command line options and their description are available in this [user guide](docs/user/modules/cli/cli.md).
 
-## Mesh Reconstruction Panel 
+## Configuration Files 
 
-## About Panel 
+Users can easily configure and use _NeuroMorphoVis_ via editable configuration files. Instructions to write and use configurations files are available in this [user guide](docs/user/modules/configurations/configurations.md).
