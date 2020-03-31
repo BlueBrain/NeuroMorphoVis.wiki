@@ -186,7 +186,7 @@ EXPORT_INDIVIDUALS=no
 
 ## References 
 
-1. __Abdellah et al__. "Generating High Fidelity Surface Meshes of Neocortical Neurons using Skin Modifiers." EGUK Computer Graphics and Visual Computing Proceedings (2019).
+1. __Abdellah et al__. "Generating high fidelity surface meshes of neocortical neurons using skin modifiers." EGUK Computer Graphics and Visual Computing Proceedings (2019).
 
 1. __Abdellah et al.__ "NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology skeletons reconstructed from microscopy stacks." Bioinformatics 34.13 (2018): i574-i582.
 
