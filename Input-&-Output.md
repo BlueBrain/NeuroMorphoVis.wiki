@@ -19,6 +19,15 @@ The current version of _NeuroMorphoVis_ can read morphologies stored in the foll
 
 ## GUI 
 
+## User Interface 
+<p align="center">
+  <img src="images/modules/panels/io-panel.png" width=800>
+</p>
+
+<p align="center">
+  <img src="images/modules/panels/input-panel-open.png" width=400>
+</p>
+
 
 
 Once a morphology is loaded for a given input file, the output path is set by default to the following path under your home directory `$HOME/neuromorphovis-output` as shown below.
