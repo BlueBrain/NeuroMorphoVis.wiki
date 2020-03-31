@@ -47,7 +47,7 @@ _NeuroMorphoVis_ has a rich command line interface that would make it easy to co
 
 Users can easily configure and use _NeuroMorphoVis_ via editable configuration files. Instructions to write and use configurations files are available in this [user guide](docs/user/modules/configurations/configurations.md).
 
-### Gallery 
+# Gallery 
 
 <p align="center">
 	<img src="images/renderings/dancing-neuron.jpeg" width=350>
@@ -55,15 +55,15 @@ Users can easily configure and use _NeuroMorphoVis_ via editable configuration f
 </p>
 
 <p align="center">
-	<img src="images/renderings/bumpy-shading.png" width=804>
+	<img src="images/renderings/bumpy-shading.png" width=704>
 </p>
 
 <p align="center">
-	<img src="images/renderings/somata-ncc.jpeg" width=804>
+	<img src="images/renderings/somata-ncc.jpeg" width=704>
 </p>
 
 <p align="center">
-	<img src="images/renderings/neuron-group.jpeg" width=804>
+	<img src="images/renderings/neuron-group.jpeg" width=704>
 </p>
 
 <p align="center">	
