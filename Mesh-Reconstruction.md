@@ -115,7 +115,7 @@ RENDERING_VIEW=mid-shot
 ### Close Up
 This option can be set in the configuration file as follows:
 ```python 
-#vRendering view 
+# Rendering view 
 RENDERING_VIEW=close-up
 
 # Close up view dimensions (in microns)
