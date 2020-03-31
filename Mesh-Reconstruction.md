@@ -192,6 +192,7 @@ _NeuroMorphoVis_ can render __360__ sequences for the reconstructed meshes.
   <img src="images/modules/meshes/360.gif" width=800>
 </p>
 
+This option can be set in the configuration file as follows:
 ```python
 # Render a 360 sequence of the mesh, default 'no'.
 # Use ['yes' or 'no']
@@ -218,6 +219,7 @@ The exported meshes will be generated in the _meshes_ directory underneath the o
 
 > __Note__ If this path is not set, the user will get this error message __Output directory is not set, update it in the Input / Output Data panel__. In this case, the user must toggle the Input / Ouput panel and update the _Output Directory_ by replacing _Select Directory_ in the output options by an existing path on the file system. 
 
+These options can be set in the configuration file as follows:
 ```python
 # Export .PLY meshes
 # Use ['yes' or 'no']
