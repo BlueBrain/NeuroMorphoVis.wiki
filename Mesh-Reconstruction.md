@@ -92,13 +92,19 @@ MESHING_TECHNIQUE=meta-balls
 
 ## Rendering Options 
 
-## View 
+## Rendering View
+
+To understand the difference between the different shots in general, you can refer to this [artlcie](https://www.bhphotovideo.com/explora/video/tips-and-solutions/filmmaking-101-camera-shot-types). 
+
 Similar to rendering morphologies, users can render the following view of the mesh:
 + Wide Shot
 + Mid Shot
 + Close Up
 
 ### Wide Shot
+
+The spatial extent of a wide shot image spans that of the entire morphology, even if we limit the branching order to certain level. To render a wide shot view of the mesh, the option _Wide Shot_ must be selected before clicking on any rendering button.
+
 This option can be set in the configuration file as follows:
 ```python 
 # Rendering view 
@@ -106,6 +112,9 @@ RENDERING_VIEW=wide-shot
 ```
 
 ### Mid Shot
+
+The spatial extent of a mid shot image is limited to the bounding box of _only_ the arbors reconstructed at a specific branching order. To render a mid shot view of the mesh, the option _Mid Shot_ must be selected before clicking on any rendering button. 
+
 This option can be set in the configuration file as follows:
 ```python 
 # Rendering view 
@@ -113,6 +122,8 @@ RENDERING_VIEW=mid-shot
 ```
 
 ### Close Up
+If you select to render a closeup view of the mesh by clicking on the _Close Up_ button, then you can set the size of the closeup shot in the _Close Up Size_ field.
+
 This option can be set in the configuration file as follows:
 ```python 
 # Rendering view 
@@ -122,11 +133,12 @@ RENDERING_VIEW=close-up
 CLOSE_UP_VIEW_DIMENSIONS=20
 ```
 
-## Resolution 
-+ Fixed Resolution 
-Frame Resolution
-+ To Scale 
-Frame Scale 
+#### Rendering Resolution
+_NeuroMorphoVis_ has support to set the resolution of the rendered images either to a _fixed_ resolution or based on the _dimensions of the morphology skeleton_. The later option is mandatory for images required for scientific articles or publications. It allows users to render images _to scale_ and overlay a scale bar on the top of the image. 
+
++ __Fixed__ The resolution of the image is normally defined by two parameters (width and height) in pixels, however, NeuroMorphoVis forces the users to define the resolution of the image using a single parameter to avoid rendering a distorted image.  
+ 
++ __To Scale__ Before rendering the reconstructed mesh into an image, the three-dimensional bounding box (width, height and depth) of the mesh is automatically computed and the resolution of the image is defined based on _1) the bounding box of the mesh_ and _2) the rendering view_. For example if the bounding box of the mesh is 100 x 200 x 300 and a front view is rendered, then the resolution of the image will be set automatically set to 100 x 200. If the side view of the mesh is rendered, then the resolution of the image will be set to 200 x 300 and finally if the top view is rendered, then the resolution of the image will be set to 300 x 100. If the user wants to render an image to scale, then option _To Scale_ must be selected. In this case, each pixel will correspond in the image to 1 micron, and the resolution of the image is limited to the dimensions of the morphology. To render higher resolution images, however to scale, we have addedd support to scale the resolution of the image using a scale factor that is defined by the user. When the user select the _To Scale_ option, the _Scale Factor_ slider appears below to give the user the control to select the most approriate scale factor that fits the objective ultimate objectives of the image. By default, the scale factor is set to 1. Note that increasing the scale factor will make the rendering process taking longer _O(NXM)_. A convenient range for the scale factor is 3-5.    
 
 <p align="center">
   <img src="images/modules/morphology/rendering-scale-factor.jpeg" width=800>
