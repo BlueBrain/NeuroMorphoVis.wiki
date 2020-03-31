@@ -171,3 +171,13 @@ EXPORT_NEURON_MESH_BLEND=no
 # Use ['yes' or 'no']
 EXPORT_INDIVIDUALS=no
 ```
+
+## References 
+
+1. __Abdellah et al__. "Generating High Fidelity Surface Meshes of Neocortical Neurons using Skin Modifiers." EGUK Computer Graphics and Visual Computing Proceedings (2019).
+
+1. __Abdellah et al.__ "NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology skeletons reconstructed from microscopy stacks." Bioinformatics 34.13 (2018): i574-i582.
+
+2. __Abdellah et al.__ "Reconstruction and visualization of large-scale volumetric models of neocortical circuits for physically-plausible in silico optical studies." BMC bioinformatics 18.10 (2017): 402.
+
+3. __Lasserre et al.__ "A neuron membrane mesh representation for visualization of electrophysiological simulations." IEEE Transactions on Visualization and Computer Graphics 18.2 (2012): 214-227.
