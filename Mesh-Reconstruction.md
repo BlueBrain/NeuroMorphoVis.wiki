@@ -33,10 +33,14 @@ Further details about this meshing technique is available in this [page](https:/
 
 ### Skinning-based Meshing
 
+
 <p align="center">
-  <img src="images/modules/meshes/mesh-union-comparison.jpeg" width=800>
+  <img src="images/modules/meshes/mesh-skin.jpeg" width=800>
 </p>
 
+<p align="center">
+  <img src="images/modules/meshes/mesh-skin-comparison.jpeg" width=800>
+</p>
 
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Skin-Modifier-Meshing).
 
