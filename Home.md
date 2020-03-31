@@ -72,12 +72,12 @@ Users can easily configure and use _NeuroMorphoVis_ via editable configuration f
 </p>
 
 
-## Known Bugs or Feature Requests
+# Known Bugs or Feature Requests
 
 Please refer to the [github issue tracker](https://github.com/BlueBrain/NeuroMorphoVis/issues?utf8=%E2%9C%93&q=) for fixed and open bugs, and also to report new bugs and to request new features that you need in your research.
 
 
-## Publication & Citation 
+# Publication & Citation 
 
 If you use _NeuroMorphoVis_ for your research, media design or other purposes, please cite our paper [NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology skeletons reconstructed from microscopy stacks](https://academic.oup.com/bioinformatics/article/34/13/i574/5045775) using the following entry:
 
@@ -129,13 +129,13 @@ The applications of _NeuroMorhoVis_ are deomnstrated in the thesis [In silico Br
 }
 ```
 
-## Acknowledgement
+# Acknowledgement
 _NeuroMorphoVis_ is developed by the Visualization team at the [Blue Brain Project](https://bluebrain.epfl.ch/page-52063.html), [Ecole Polytechnique Federale de Lausanne (EPFL)](https://www.epfl.ch/) as part of [Marwan Abdellah's](http://marwan-abdellah.com/) [PhD (In silico Brain Imaging: Physically-plausible Methods for Visualizing Neocortical Microcircuitry)](https://infoscience.epfl.ch/record/232444?ln=en). Financial support was provided by competitive research funding from [King Abdullah University of Science and Technology (KAUST)](https://www.kaust.edu.sa/en).
 
-## License 
+# License 
 _NeuroMorphoVis_ is available to download and use under the GNU General Public License ([GPL](https://www.gnu.org/licenses/gpl.html), or “free software”).
 
-## Attributions 
+# Attributions 
 
 * [Blender](https://www.blender.org/) (C) is copyright to Blender Foundation. The Blender Foundation is a non-profit organization responsible for the development of Blender. Blender is released under the GNU Public License, as Free Software, and therefore can be distributed by anyone freely. 
 
@@ -145,7 +145,7 @@ _NeuroMorphoVis_ is available to download and use under the GNU General Public L
 
 * The H5 morphology samples are available with permissions from the [Blue Brain Project](https://bluebrain.epfl.ch/page-52063.html), [Ecole Polytechnique Federale de Lausanne (EPFL)](https://www.epfl.ch/). 
 
-## Contact
+# Contact
 
 For more information on NeuroMorphoVis, comments or suggestions, please contact:
 
