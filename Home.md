@@ -46,3 +46,125 @@ _NeuroMorphoVis_ has a rich command line interface that would make it easy to co
 ## Configuration Files 
 
 Users can easily configure and use _NeuroMorphoVis_ via editable configuration files. Instructions to write and use configurations files are available in this [user guide](docs/user/modules/configurations/configurations.md).
+
+### Gallery 
+
+<p align="center">
+	<img src="images/renderings/dancing-neuron.jpeg" width=400>
+	<img src="images/renderings/scary-neuron.jpeg" width=400>
+</p>
+
+<p align="center">
+	<img src="images/renderings/bumpy-shading.png" width=804>
+</p>
+
+<p align="center">
+	<img src="images/renderings/somata-ncc.jpeg" width=804>
+</p>
+
+<p align="center">
+	<img src="images/renderings/neuron-group.jpeg" width=804>
+</p>
+
+<p align="center">	
+	<img src="images/renderings/fluorescent-neuron.jpeg" width=400>	
+	<img src="images/renderings/golgi-staining-neuron.jpeg" width=400>	
+</p>
+
+
+## Known Bugs or Feature Requests
+
+Please refer to the [github issue tracker](https://github.com/BlueBrain/NeuroMorphoVis/issues?utf8=%E2%9C%93&q=) for fixed and open bugs, and also to report new bugs and to request new features that you need in your research.
+
+
+## Publication & Citation 
+
+If you use _NeuroMorphoVis_ for your research, media design or other purposes, please cite our paper [NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology skeletons reconstructed from microscopy stacks](https://academic.oup.com/bioinformatics/article/34/13/i574/5045775) using the following entry:
+
+```
+@article{abdellah2018neuromorphovis,
+  title={NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology 
+  skeletons reconstructed from microscopy stacks},
+  author={Abdellah, Marwan and Hernando, Juan and Eilemann, Stefan and Lapere, Samuel and Antille, 
+  Nicolas and Markram, Henry and Sch{\"u}rmann, Felix},
+  journal={Bioinformatics},
+  volume={34},
+  number={13},
+  pages={i574--i582},
+  year={2018},
+  publisher={Oxford University Press}
+}
+```
+
+The supplementary material of this paper is also available in this [document](docs/artifacts/papers/abdellah-et-al-2018-supplementary.pdf).
+
+The core algorithms of the soma and mesh reconstruction modules are described in this paper [Reconstruction and visualization of large-scale volumetric models of neocortical circuits for physically-plausible in silico optical studies](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1788-4)
+
+```
+@article{abdellah2017reconstruction,
+  title={Reconstruction and visualization of large-scale volumetric models of neocortical circuits 
+  for physically-plausible in silico optical studies},
+  author={Abdellah, Marwan and Hernando, Juan and Antille, Nicolas and Eilemann, Stefan and 
+  Markram, Henry and Sch{\"u}rmann, Felix},
+  journal={BMC bioinformatics},
+  volume={18},
+  number={10},
+  pages={402},
+  year={2017},
+  publisher={BioMed Central}
+}
+```
+
+The applications of _NeuroMorhoVis_ are deomnstrated in the thesis [In silico Brain Imaging: Physically-plausible Methods for Visualizing Neocortical Microcircuitry](https://infoscience.epfl.ch/record/232444?ln=en)
+
+```
+@phdthesis{abdellah2017insilico:232444,
+  title = {In Silico Brain Imaging Physically-plausible Methods for Visualizing 
+  Neocortical Microcircuitry},
+  author = {Abdellah, Marwan},
+  publisher = {EPFL},
+  address = {Lausanne},
+  pages = {400},
+  year = {2017}
+}
+```
+
+## Acknowledgement
+_NeuroMorphoVis_ is developed by the Visualization team at the [Blue Brain Project](https://bluebrain.epfl.ch/page-52063.html), [Ecole Polytechnique Federale de Lausanne (EPFL)](https://www.epfl.ch/) as part of [Marwan Abdellah's](http://marwan-abdellah.com/) [PhD (In silico Brain Imaging: Physically-plausible Methods for Visualizing Neocortical Microcircuitry)](https://infoscience.epfl.ch/record/232444?ln=en). Financial support was provided by competitive research funding from [King Abdullah University of Science and Technology (KAUST)](https://www.kaust.edu.sa/en).
+
+## License 
+_NeuroMorphoVis_ is available to download and use under the GNU General Public License ([GPL](https://www.gnu.org/licenses/gpl.html), or “free software”).
+
+## Attributions 
+
+* [Blender](https://www.blender.org/) (C) is copyright to Blender Foundation. The Blender Foundation is a non-profit organization responsible for the development of Blender. Blender is released under the GNU Public License, as Free Software, and therefore can be distributed by anyone freely. 
+
+* [Slurm](slurm.schedmd.com), is a free and open-source job scheduler for Linux and Unix-like kernels, used by many of the world's supercomputers and computer clusters. Slurm is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation.
+
+* The SWC morphology samples are available from [NeuroMorpho.Org](http://neuromorpho.org/). NeuroMorpho.Org is a centrally curated inventory or repository of digitally reconstructed neurons associated with peer-reviewed publications.
+
+* The H5 morphology samples are available with permissions from the [Blue Brain Project](https://bluebrain.epfl.ch/page-52063.html), [Ecole Polytechnique Federale de Lausanne (EPFL)](https://www.epfl.ch/). 
+
+## Contact
+
+For more information on NeuroMorphoVis, comments or suggestions, please contact:
+
+__Marwan Abdellah__  
+Scientific Visualiation Engineer  
+Blue Brain Project  
+[marwan.abdellah@epfl.ch](marwan.abdellah@epfl.ch) 
+ 
+__Felix Schürmann__  
+Co-director of the Blue Brain Project    
+[felix.schuermann@epfl.ch](samuel.lapere@epfl.ch) 
+
+Should you have any questions concerning press enquiriries, please contact:
+
+__Kate Mullins__  
+Communications  
+Blue Brain Project  
+[kate.mullins@epfl.ch](kate.mullins@epfl.ch)
+
+<p align="center">
+	<img src="images/logos/epfl-logo.jpg" width=200>
+</p>
