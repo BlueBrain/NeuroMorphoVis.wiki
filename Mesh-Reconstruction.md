@@ -186,14 +186,14 @@ _NeuroMorphoVis_ has support to set the resolution of the rendered images either
 
 ## Rendering Animation 
 
-_NeuroMorphoVis_ has added support to render 360_ sequences for the reconstructed meshes. 
+_NeuroMorphoVis_ can render __360__ sequences for the reconstructed meshes. 
 
 <p align="center">
   <img src="images/modules/meshes/360.gif" width=800>
 </p>
 
 ```python
-# Render a 360 of the morphology, default 'no'.
+# Render a 360 sequence of the mesh, default 'no'.
 # Use ['yes' or 'no']
 RENDER_NEURON_MORPHOLOGY_360=yes
 ```
@@ -214,7 +214,9 @@ The STL file describes a raw, unstructured triangulated surface by the unit norm
 + __Blender Format (.blend)__ 
 The exported file can be opened _only_ in Blender and can be used for rendereing purposes. 
  
-The exported meshes will be generated in the _meshes_ directory underneath the output directory that is set by the user in the Input / Output panel. If this path is not set, the user will get this error message __Output directory is not set, update it in the Input / Output Data panel__. In this case, the user must toggle the Input / Ouput panel and update the _Output Directory_ by replacing _Select Directory_ in the output options by an existing path on the file system. 
+The exported meshes will be generated in the _meshes_ directory underneath the output directory that is set by the user in the Input / Output panel. 
+
+> __Note__ If this path is not set, the user will get this error message __Output directory is not set, update it in the Input / Output Data panel__. In this case, the user must toggle the Input / Ouput panel and update the _Output Directory_ by replacing _Select Directory_ in the output options by an existing path on the file system. 
 
 ```python
 # Export .PLY meshes
