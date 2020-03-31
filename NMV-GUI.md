@@ -39,19 +39,26 @@ After selecting the input morphology as shown in the previous section, the users
 	<img src="images/gui-all-panels-closed.jpg" width="800">
 </p> 
 
+
+### Input / Output 
+
+<p align="center">
+	<img src="images/modules/panels/io-panel.png" width="800">
+</p> 
+
 ### Morphology Analysis 
 
 The _Morphology Analysis_ toolbox can be loaded by clicking on the _Morphology Analysis_ tab. This [guide](morphology-analysis.md) explains how to use this toolbox to analyze the morphology skeleton.      
 
 <p align="center">
-	<img src="images/gui-morphology-analysis-panel-open.png" width="800">
+	<img src="images/modules/panels/analysis-panel.png" width="800">
 </p> 
 
 ### Morphology Editing 
 The _Morphology Editing_ toolbox can be loaded by clicking on the _Morphology Editing_ tab. his [guide](morphology-editing.md) explains how to use this toolbox to analyze the morphology skeleton.      
 
 <p align="center">
-	<img src="images/morphology-editing-panel.png" width="800">
+	<img src="images/modules/panels/editing-panel.png" width="800">
 </p> 
 
 ### Soma Reconstruction 
@@ -59,7 +66,7 @@ The _Morphology Editing_ toolbox can be loaded by clicking on the _Morphology Ed
 The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Soma Toolbox_ tab. This [guide](soma-reconstruction.md) explains how to use this toolbox to create three-dimensional profiles of the somata on a physically-plausible basis using Hooke's law and mass-spring models.
   
 <p align="center">
-	<img src="images/gui-soma-toolbox-open.jpg" width="800">
+	<img src="images/modules/panels/soma-panel.png" width="800">
 </p> 
 
 ### Morphology Reconstruction 
@@ -67,7 +74,7 @@ The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Soma Toolbox
 The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Morphology Toolbox_ tab. This [guide](morphology-reconstruction.md) explains how to use this toolbox to create and sketch three-dimensional models of the morphology.
 
 <p align="center">
-	<img src="images/gui-morphology-reconstruction-toolbox-open.png" width="800">
+	<img src="images/modules/panels/morphology-panel.png" width="800">
 </p> 
 
 ### Mesh Reconstruction  
@@ -75,8 +82,12 @@ The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Morphology T
 The _Mesh Reconstruction_ toolbox can be loaded by clicking on the _Mesh Toolbox_ tab. This [guide](mesh-reconstruction.md) explains how to use this toolbox to create polygonal mesh models of the neuron from its morphology skeleton.
 
 <p align="center">
-	<img src="images/gui-mesh-reconstruction-panel.jpg" width="800">
+	<img src="images/modules/panels/mesh-panel.png" width="800">
 </p> 
 
 ### About 
 If you would like to update _NeuroMorphoVis_, you can open this tab and clock on the __Update__ button, which will pull the latest version of the tool and restarts your Blender application. 
+
+<p align="center">
+	<img src="images/modules/panels/about-panel.png" width="800">
+</p> 
