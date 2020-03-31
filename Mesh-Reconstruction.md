@@ -26,6 +26,50 @@ The current version of _NeuroMorphoVis_ supports four different meshing algorith
 
 ## Rendering Options 
 
+## View 
+Similar to rendering morphologies, users can render the following view of the mesh:
++ Wide Shot
++ Mid Shot
++ Close Up
+
+### Wide Shot
+
+This option can be set in the configuration file as follows:
+```python 
+# Rendering view 
+RENDERING_VIEW=wide-shot
+```
+
+### Mid Shot 
+
+This option can be set in the configuration file as follows:
+```python 
+# Rendering view 
+RENDERING_VIEW=mid-shot
+```
+
+### Close Up
+
+This option can be set in the configuration file as follows:
+```python 
+#vRendering view 
+RENDERING_VIEW=close-up
+
+# Close up view dimensions (in microns)
+CLOSE_UP_VIEW_DIMENSIONS=20
+```
+
+
+## Resolution 
++ Fixed Resolution 
+Frame Resolution
++ To Scale 
+Frame Scale 
+
+<p align="center">
+  <img src="images/modules/morphology/rendering-scale-factor.jpeg" width=800>
+</p>
+
 ## Mesh Export Options 
 Users can exploit the native support of Blender to export meshes into different file formats. But since we assumed that end users might not have any Blender experience, we have added explicit support to allow them exporitng the reconstructed meshes into the following common file formats:
 
