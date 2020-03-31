@@ -144,6 +144,20 @@ _NeuroMorphoVis_ has support to set the resolution of the rendered images either
   <img src="images/modules/morphology/rendering-scale-factor.jpeg" width=800>
 </p>
 
+## Rendering Animation 
+
+_NeuroMorphoVis_ has added support to render 360_ sequences for the reconstructed meshes. 
+
+<p align="center">
+  <img src="images/modules/meshes/360.gif" width=800>
+</p>
+
+```python
+# Render a 360 of the morphology, default 'no'.
+# Use ['yes' or 'no']
+RENDER_NEURON_MORPHOLOGY_360=yes
+```
+
 ## Mesh Export Options 
 Users can exploit the native support of Blender to export meshes into different file formats. But since we assumed that end users might not have any Blender experience, we have added explicit support to allow them exporitng the reconstructed meshes into the following common file formats:
 
