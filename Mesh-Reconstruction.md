@@ -26,15 +26,36 @@ The current version of _NeuroMorphoVis_ supports four different meshing algorith
 The piecewise wateright meshing is proposed by [Abdellah et al, 2017](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1788-4). This method reconstructs a single mesh object that is composed of a set of watertight meshes, each corresponding to an individual component in the original morphology skeleton. For example, breadth-first traversal is used to connect and construct primary sections along each arbor in the form of tubes. These tubes are converted into watertight meshes that by definition have non-manifold edges or vertices. The grouping of the reconstructed meshes results in the final mesh object that is not watertight per se, but rather piecewise-watertight.  
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Piecewise-Watertight-Meshing).
 
+<p align="center">
+  <img src="images/modules/meshes/mesh-piecewise-watertight.jpeg" width=600>
+</p>
+
+
 ### Skinning-based Meshing
+
+<p align="center">
+  <img src="images/modules/meshes/mesh-union-comparison.jpeg" width=800>
+</p>
+
+
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Skin-Modifier-Meshing).
 
+
+
 ### Union Operator-based Meshing
+
+<p align="center">
+  <img src="images/modules/meshes/mesh-meta-ball.jpeg" width=600>
+</p>
 The union-operaator-based meshing is similar to the piecewise watertight meshing technique. This approach uses union operators to merge the different meshes into a single object without being intersecting.  
 
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Union-based-Meshing).
 
-### MetaBalls Meshing     
+### MetaBalls Meshing 
+
+<p align="center">
+  <img src="images/modules/meshes/mesh-union-comparison.jpeg" width=800>
+</p> 
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/MetaBalls-Meshing).
 
 ## Colors and Materials 
