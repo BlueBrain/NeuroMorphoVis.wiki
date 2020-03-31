@@ -31,6 +31,13 @@ Further details about this meshing technique is available in this [page](https:/
 </p>
 
 
+This technique can be set in the configuration file as follows:
+```python
+# Meshing technique
+MESHING_TECHNIQUE=piecewise-watertight
+```
+
+
 ### Skinning-based Meshing
 
 
@@ -44,7 +51,11 @@ Further details about this meshing technique is available in this [page](https:/
 
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Skin-Modifier-Meshing).
 
-
+This technique can be set in the configuration file as follows:
+```python
+# Meshing technique
+MESHING_TECHNIQUE=skinning
+```
 
 ### Union Operator-based Meshing
 
@@ -58,12 +69,24 @@ The following rendering shows a comparison between two meshes reconstructed with
 
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Union-based-Meshing).
 
+This technique can be set in the configuration file as follows:
+```python
+# Meshing technique
+MESHING_TECHNIQUE=union
+```
+
 ### MetaBalls Meshing 
 <p align="center">
   <img src="images/modules/meshes/mesh-meta-ball.jpeg" width=800>
 </p>
 
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/MetaBalls-Meshing).
+
+This technique can be set in the configuration file as follows:
+```python
+# Meshing technique
+MESHING_TECHNIQUE=meta-balls
+```
 
 ## Colors and Materials 
 
