@@ -7,6 +7,17 @@ The current version of NeuroMorphoVis implements the __piecewise-watertight mesh
 ## Panel Description 
 When all the meshing parameters are set, a neuronal mesh can be reconstructed by clicking on the button __Reconstruct Mesh__. Once the mesh is reconstructed, it will appear in the principal three-dimensional view port of Blender. The mesh can be then rendered to image by clicking on the different views buttons: __Front__, __Side__, or __Top__. We can also render a 360 movie of the reconstructed mesh by clicking on the __360__ button. Finally, the mesh can be exported to different file formats such as __.obj__, __.ply__, __.stl__ and __.blend__ meshes. 
 
+
+## User Interface 
+<p align="center">
+  <img src="images/modules/panels/mesh-panel.png" width=800>
+</p>
+
+<p align="center">
+  <img src="images/modules/panels/mesh-panel-open.png" width=400>
+</p>
+
+
 ## Reconstruction Methods
 The current version of _NeuroMorphoVis_ supports four different meshing algorithms: 
 1. Piecewise watertight meshing, as described by Abdellah et al., 2017. 
@@ -58,7 +69,6 @@ RENDERING_VIEW=close-up
 # Close up view dimensions (in microns)
 CLOSE_UP_VIEW_DIMENSIONS=20
 ```
-
 
 ## Resolution 
 + Fixed Resolution 
