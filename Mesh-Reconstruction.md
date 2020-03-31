@@ -105,6 +105,10 @@ Similar to rendering morphologies, users can render the following view of the me
 
 The spatial extent of a wide shot image spans that of the entire morphology, even if we limit the branching order to certain level. To render a wide shot view of the mesh, the option _Wide Shot_ must be selected before clicking on any rendering button.
 
+<p align="center">
+  <img src="images/modules/meshes/mesh-wide-shot.jpeg" width=800>
+</p>
+
 This option can be set in the configuration file as follows:
 ```python 
 # Rendering view 
@@ -115,6 +119,10 @@ RENDERING_VIEW=wide-shot
 
 The spatial extent of a mid shot image is limited to the bounding box of _only_ the arbors reconstructed at a specific branching order. To render a mid shot view of the mesh, the option _Mid Shot_ must be selected before clicking on any rendering button. 
 
+<p align="center">
+  <img src="images/modules/meshes/mesh-mid-shot.jpeg" width=800>
+</p>
+
 This option can be set in the configuration file as follows:
 ```python 
 # Rendering view 
@@ -123,6 +131,10 @@ RENDERING_VIEW=mid-shot
 
 ### Close Up
 If you select to render a closeup view of the mesh by clicking on the _Close Up_ button, then you can set the size of the closeup shot in the _Close Up Size_ field.
+
+<p align="center">
+  <img src="images/modules/meshes/mesh-close-ups.jpeg" width=800>
+</p>
 
 This option can be set in the configuration file as follows:
 ```python 
