@@ -27,7 +27,7 @@ The piecewise wateright meshing is proposed by [Abdellah et al, 2017](https://bm
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Piecewise-Watertight-Meshing).
 
 <p align="center">
-  <img src="images/modules/meshes/mesh-piecewise-watertight.jpeg" width=600>
+  <img src="images/modules/meshes/mesh-piecewise-watertight.jpeg" width=800>
 </p>
 
 
@@ -44,18 +44,21 @@ Further details about this meshing technique is available in this [page](https:/
 
 ### Union Operator-based Meshing
 
-<p align="center">
-  <img src="images/modules/meshes/mesh-meta-ball.jpeg" width=600>
-</p>
 The union-operaator-based meshing is similar to the piecewise watertight meshing technique. This approach uses union operators to merge the different meshes into a single object without being intersecting.  
+
+The following rendering shows a comparison between two meshes reconstructed with the piecewise-watertight and union-operator techniques. Notice how the overlapping between the different sections in the first technique is resolved by the applying the union operators to each two connected components in the mesh produced by the piecewise watertight meshing.  
+<p align="center">
+  <img src="images/modules/meshes/mesh-union-comparison.jpeg" width=800>
+</p> 
+
 
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Union-based-Meshing).
 
 ### MetaBalls Meshing 
-
 <p align="center">
-  <img src="images/modules/meshes/mesh-union-comparison.jpeg" width=800>
-</p> 
+  <img src="images/modules/meshes/mesh-meta-ball.jpeg" width=800>
+</p>
+
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/MetaBalls-Meshing).
 
 ## Colors and Materials 
