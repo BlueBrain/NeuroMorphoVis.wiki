@@ -137,8 +137,8 @@ Normally, the extent of the reconstructed soma mesh cannot exceed 20-30 microns.
 
  This option can be set in the configuration file as follows:
 ```python
-# Close up view dimensions (in microns)
-# 	Acceptable range [20 - 100] microns
+## Close up view dimensions (in microns)
+# Acceptable range [20 - 100] microns
 CLOSE_UP_VIEW_DIMENSIONS=25
 ```
 
@@ -187,10 +187,10 @@ If the __Soft Body__ technique is used to build the soma, users can render the p
 This option can be set in the configuration file as follows:
 ```python
 # Render a sequence showing progressive soma reconstruction, by default 'no'.
-RENDER_SOMA_MESH_PROGRESSIVE=no
+RENDER_SOMA_MESH_PROGRESSIVE=yes
 ```
 
-> __Note__ This option is only valid if the ```SOMA_RECONSTRUCTION_METHOD = soft-body```, otherwise it will be ignored.   
+> __Note__ This option is only valid if the ```SOMA_RECONSTRUCTION_METHOD=soft-body```, otherwise it will be ignored.   
 
 # Exporting a Soma Mesh
 
@@ -209,12 +209,20 @@ The STL file describes a raw, unstructured triangulated surface by the unit norm
 + __Blender Format (.blend)__ 
 The exported file can be opened _only_ in Blender and can be used for rendereing purposes. 
 
-### Notes
+This export options can be set in the configuration file as follows:
+```python
+# Export soma .PLY mesh, by default 'no'.
+EXPORT_SOMA_MESH_PLY=yes
 
-+ If the __Output Directory__ is not set, the user will get the following error: __Output Directory is not set, update it in the Input / Output Data panel__.
+# Save soma .OBJ mesh, by default 'no'.
+EXPORT_SOMA_MESH_OBJ=yes
 
-+ If the __Output Directory__ is not valid (wrong directory), the user will get the following error: __Output Directory is not valid, update it in the Input / Output Data panel__. 
+# Save soma .STL mesh, by default 'no'.
+EXPORT_SOMA_MESH_STL=yes
 
+# Save soma .BLEND mesh, by default 'no'.
+EXPORT_SOMA_MESH_BLEND=yes
+```
 
 ## References 
 
