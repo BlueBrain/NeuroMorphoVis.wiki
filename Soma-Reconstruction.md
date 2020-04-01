@@ -138,6 +138,7 @@ Normally, the extent of the reconstructed soma mesh cannot exceed 20-30 microns.
  This option can be set in the configuration file as follows:
 ```python
 # Close up view dimensions (in microns)
+# 	Acceptable range [20 - 100] microns
 CLOSE_UP_VIEW_DIMENSIONS=25
 ```
 
@@ -156,11 +157,11 @@ This button renders the top view of the soma.
 
 This option can be set in the configuration file as follows:
 ```python
-# Camera view
-# 	Use 'front' to render the front view (default).
-# 	Use 'side' to render the side view.
-# 	Use 'top' to render the top view. 
-#	Use 'all' to render all the views. 
+## Camera view
+# Use [front] to render the front view (default).
+# Use [side] to render the side view.
+# Use [top] to render the top view. 
+# Use [all] to render all the views. 
 CAMERA_VIEW=front
 ```
 
