@@ -2,9 +2,10 @@
 
 ## Prerequisites
 
-To run the installation script, the following tool(s) must be installed on your system: 
+To run the installation script, the following tools must be installed on your system: 
 
 + [Git](https://git-scm.com/) 
++ [Python 3](https://www.python.org/download/releases/3.0/)
 
 ## Installation Procedure 
 
