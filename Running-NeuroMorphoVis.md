@@ -1,5 +1,5 @@
 ## Ubuntu & Red Hat 
-
+TBD
 ## macOSX
 1. Open the directory where you downloaded and extracted your package.
 <p align="center">
@@ -33,4 +33,3 @@
 
 > **NOTE:** By default, the output directory will be set to your home directory, but you can change it from the **Output Options**. 
 
-## Ubuntu 

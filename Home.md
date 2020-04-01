@@ -29,7 +29,7 @@ _NeuroMorphoVis_ can be downloaded as a __binary archive bundled within Blender_
 
 ## Downloading Package 
 
-_NeuroMorphoVis_ packages are available for Ubuntu, RedHat, macOSX and Windows from the [__releases__](https://github.com/BlueBrain/NeuroMorphoVis/releases) page.  
+_NeuroMorphoVis_ packages are available for Ubuntu, RedHat, macOSX and Windows from the [__releases__](https://github.com/BlueBrain/NeuroMorphoVis/releases) page. After downloading the package, users can load NeuroMorphoVis into Blender as explained in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Running-NeuroMorphoVis).   
 
 ## Installation 
 _NeuroMorphoVis_ can be installed to a user-specified directory from a Unix (Linux or macOSX) terminal. Installation procedures are available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Installation).   
