@@ -30,7 +30,7 @@ In the current version of _NeuroMorphoVis_, this panel contains seven sections:
 
 By default, the _Input / Output_ panel is open while the rest of the panel are closed. This action is intended to avoid any distraction or negative impressions given to the user. Each panel has already several parameters that can be configured to control certain aspects. Therefore, it is advisable to open __only__ the panel the user is interested in and close the rest of the panels to avoid any distraction.
 
-Before switching to any other panel, users must specify in the _Input / Output_ panel the __input morphology__ and the __output directories__ where the different artifacts will be generated. This [guide](input-output.md) explains how to use the _Input / Output_ panel to select a specific morphology either from file by its full path or from a BBP circuit using its GID.
+Before switching to any other panel, users must specify in the _Input / Output_ panel the __input morphology__ and the __output directories__ where the different artifacts will be generated. This [guide](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Input-&-Output) explains how to use the _Input / Output_ panel to select a specific morphology either from file by its full path or from a BBP circuit using its GID.
 
 # Using the Toolboxes      
 After selecting the input morphology as shown in the previous section, the users can navigate to any of the toolboxes by clicking on their respective panels to process the morphology according to their specific purposes. It is highly recommended to close the _Input / Output_ panel before moving to the other panels. 
@@ -47,7 +47,7 @@ After selecting the input morphology as shown in the previous section, the users
 
 ## Morphology Analysis 
 
-The _Morphology Analysis_ toolbox can be loaded by clicking on the _Morphology Analysis_ tab. This [guide](morphology-analysis.md) explains how to use this toolbox to analyze the morphology skeleton.      
+The _Morphology Analysis_ toolbox can be loaded by clicking on the _Morphology Analysis_ tab. This [guide](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Analysis) explains how to use this toolbox to analyze the morphology skeleton.      
 
 <p align="center">
 	<img src="images/modules/panels/analysis-panel.png" width="800">
@@ -58,7 +58,7 @@ The _Morphology Analysis_ toolbox can be loaded by clicking on the _Morphology A
 </p> 
 
 ## Morphology Editing 
-The _Morphology Editing_ toolbox can be loaded by clicking on the _Morphology Editing_ tab. his [guide](morphology-editing.md) explains how to use this toolbox to analyze the morphology skeleton.      
+The _Morphology Editing_ toolbox can be loaded by clicking on the _Morphology Editing_ tab. his [guide](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Editing) explains how to use this toolbox to analyze the morphology skeleton.      
 
 <p align="center">
 	<img src="images/modules/panels/editing-panel.png" width="800">
@@ -70,7 +70,7 @@ The _Morphology Editing_ toolbox can be loaded by clicking on the _Morphology Ed
 
 ## Soma Reconstruction 
 
-The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Soma Toolbox_ tab. This [guide](soma-reconstruction.md) explains how to use this toolbox to create three-dimensional profiles of the somata on a physically-plausible basis using Hooke's law and mass-spring models.
+The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Soma Toolbox_ tab. This [guide](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Soma-Reconstruction) explains how to use this toolbox to create three-dimensional profiles of the somata on a physically-plausible basis using Hooke's law and mass-spring models.
   
 <p align="center">
 	<img src="images/modules/panels/soma-panel.png" width="800">
@@ -82,7 +82,7 @@ The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Soma Toolbox
 
 ## Morphology Reconstruction 
 
-The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Morphology Toolbox_ tab. This [guide](morphology-reconstruction.md) explains how to use this toolbox to create and sketch three-dimensional models of the morphology.
+The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Morphology Toolbox_ tab. This [guide](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Reconstruction) explains how to use this toolbox to create and sketch three-dimensional models of the morphology.
 
 <p align="center">
 	<img src="images/modules/panels/morphology-panel.png" width="800">
@@ -94,7 +94,7 @@ The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Morphology T
 
 ## Mesh Reconstruction  
 
-The _Mesh Reconstruction_ toolbox can be loaded by clicking on the _Mesh Toolbox_ tab. This [guide](mesh-reconstruction.md) explains how to use this toolbox to create polygonal mesh models of the neuron from its morphology skeleton.
+The _Mesh Reconstruction_ toolbox can be loaded by clicking on the _Mesh Toolbox_ tab. This [guide](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Mesh-Reconstruction) explains how to use this toolbox to create polygonal mesh models of the neuron from its morphology skeleton.
 
 <p align="center">
 	<img src="images/modules/panels/mesh-panel.png" width="800">
