@@ -17,11 +17,10 @@ We extended the Blender-based implementation and integrated this module into _Ne
   <img src="images/modules/panels/soma-panel-open.png" width=400>
 </p>
 
-
-## Soma Reconstruction Methods
+# Soma Reconstruction Methods
 This module provides two methods for reconstruction somata profiles: __MetaBalls__ and __SoftBody__. 
  
-### MetaBalls 
+## MetaBalls 
 The _MetaBalls_ method is used to reconstruct a rough estimate of the soma shape in real-time.
 This approach is extremely fast compared to the _SoftBody_ method and can be extremely useful for creating large scale circuits with thousands of neurons.
 
@@ -29,7 +28,7 @@ This approach is extremely fast compared to the _SoftBody_ method and can be ext
 	<img src="images/modules/soma/soma-meta-balls.png" width=400>
 </p>
 
-#### MetaBalls Resolution 
+### MetaBalls Resolution 
 <p align="center">
 <img src="images/modules/soma/soma-meta-balls-0.125.png" width=200>
 <img src="images/modules/soma/soma-meta-balls-0.25.png" width=200>
@@ -38,7 +37,7 @@ This approach is extremely fast compared to the _SoftBody_ method and can be ext
 <img src="images/modules/soma/soma-meta-balls-1.0.png" width=200>
 </p>
 
-### SoftBody 
+## SoftBody 
 The _SoftBody_ method uses a physically-based approach to reconstruct an accurate shape of the soma using the 
 physics engine in Blender. This method takes few seconds to build the soma, but it is much more accurate than that created using the _MetaBalls_ method. Note that this method does not preserve the final volume of the reconstructed soma shape. It only creates a highly realistic shape of the soma mainly for machine learning purposes.
 
@@ -108,3 +107,37 @@ CLOSE_UP_VIEW_DIMENSIONS=15
 # Use ['all]' for rendering all the views.
 CAMERA_VIEW=front
 ```
+
+# Exporting the Soma Mesh
+
+Finally, the users can export the reconstructed surface mesh of the soma. The users can exploit the native support of Blender to export meshes into different file formats. But since we assumed that end users might not have any Blender experience, we have addedd four buttons to export the reconstructed soma meshes into the following common file formats:
+
++ __Wavefront (.obj)__ 
+The OBJ file format is a simple data-format that represents 3D geometry alone — namely, the position of each vertex, the UV position of each texture coordinate vertex, vertex normals, and the faces that make each polygon defined as a list of vertices, and texture vertices. Further details about this file format can be found [here](https://en.wikipedia.org/wiki/PLY_(file_format)).
+
++ __Stanford (.ply)__ 
+PLY is a file format known as the Polygon File Format or the Stanford Triangle Format. It was principally designed to store three-dimensional data from 3D scanners. The data storage format supports a relatively simple description of a single object as a list of nominally flat polygons. A variety of properties can be stored, including: color and transparency, surface normals, texture coordinates and data confidence values. The format permits one to have different properties for the front and back of a polygon.
+Further details about this file format can be found [here](https://en.wikipedia.org/wiki/STL_(file_format)). 
+
++ __Stereolithography CAD (.stl)__ 
+The STL file describes a raw, unstructured triangulated surface by the unit normal and vertices (ordered by the right-hand rule) of the triangles using a three-dimensional Cartesian coordinate system. Further details about this file format can be found [here](https://en.wikipedia.org/wiki/STL_(file_format)). 
+
++ __Blender Format (.blend)__ 
+The exported file can be opened _only_ in Blender and can be used for rendereing purposes. 
+
+### Notes
+
++ If the __Output Directory__ is not set, the user will get the following error: __Output Directory is not set, update it in the Input / Output Data panel__.
+
++ If the __Output Directory__ is not valid (wrong directory), the user will get the following error: __Output Directory is not valid, update it in the Input / Output Data panel__. 
+
+
+## References 
+
+1. __Abdellah, Marwan, et al.__ "NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology skeletons reconstructed from microscopy stacks." Bioinformatics 34.13 (2018): i574-i582.
+
+2. __Abdellah, Marwan, et al.__ "Reconstruction and visualization of large-scale volumetric models of neocortical circuits for physically-plausible in silico optical studies." BMC bioinformatics 18.10 (2017): 402.
+
+3. __Brito, Juan, et al.__ "Neuronize: a tool for building realistic neuronal cell morphologies." Frontiers in neuroanatomy 7 (2013): 15.
+
+4. __Lasserre, Sebastien, et al.__ "A neuron membrane mesh representation for visualization of electrophysiological simulations." IEEE Transactions on Visualization and Computer Graphics 18.2 (2012): 214-227.
