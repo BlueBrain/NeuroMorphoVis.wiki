@@ -111,16 +111,16 @@ CAMERA_VIEW=front
 # Rendering a Soma Mesh
 ## Rendering Still Image
 
-After setting all the rendering parameters as shown in the previous steps, the users can render an image of the morphology using any of the following buttons:
+After setting all the rendering parameters, users can render a still image of the reconstructed soma using any of the following buttons:
 
 + __Front__
-This button renders the front view of the reconstructed morphology.
+This button renders the front view of the soma.
 
 + __Side__
-This button render the side view of the reconstructed morphology.
+This button render the side view of the soma.
 
 + __Top__ 
-This button renders the top view of the reconstructed morphology.
+This button renders the top view of the soma.
 
 <p align="center">
   <img src="images/soma-rendering-images-views.png" width=300>
@@ -128,7 +128,7 @@ This button renders the top view of the reconstructed morphology.
 
 ## Rendering Animations 
 
-The users can render animations to visualize the dynamics of the reconstructed soma mesh and analyze it from all the views. _NeuroMorphoVis_ supports two types of animations: __360__ and __progressive reconstruction__ sequences. 
+Users can also render animated sequences of the reconstructed soma mesh and analyze it from all the views. _NeuroMorphoVis_ supports two types of animations: __360__ and __progressive__ sequences. 
 
 <p align="center">
   <img src="images/soma-rendering-movies.png" width=300>
@@ -142,15 +142,10 @@ The users can render a __360__ sequence of the reconstructed soma mesh to verify
   <img src="images/soma-360.gif" width=300>
 </p>
 
-##### Notes
-
-+ If the __Output Directory__ is not set, the user will get the following error: __Output Directory is not set, update it in the Input / Output Data panel__.
-
-+ If the __Output Directory__ is not valid (wrong directory), the user will get the following error: __Output Directory is not valid, update it in the Input / Output Data panel__.  
 
 ### Progressive Reconstruction Sequences
 
-The users can render the progressive reconstruction of the soma mesh to analyze the deformation and extrusion processes that occur to an initial ico sphere to yield the reconstructed soma mesh. This animation is created by clicking on the __Progressive__ button shown above. The sequence (a set of frames ordered from 00000.png to 00100.png) will be generated in a directory with the same name of the morphology in the __sequences__ folder under the __Output Directory__ that must be set in the __Input / Output__ panel. For example, if the morphology file name is ```C031097B-I4.CNG.swc``` or ```C031097B-I4.CNG.h5```, then the output directory will be named ```C031097B-I4.CNG_soma_mesh_progressive```. After compositing the frames, this progressive reconstruction movie is created.
+If the __Soft Body__ technique is used to build the soma, users can render the progressive reconstruction of the soma mesh to analyze the deformation and extrusion processes that occur to an initial ico sphere to yield the reconstructed soma mesh. This animation is created by clicking on the __Progressive__ button shown above. The sequence (a set of frames ordered from 00000.png to 00100.png) will be generated in a directory with the same name of the morphology in the __sequences__ folder under the __Output Directory__ that must be set in the __Input / Output__ panel. For example, if the morphology file name is ```C031097B-I4.CNG.swc``` or ```C031097B-I4.CNG.h5```, then the output directory will be named ```C031097B-I4.CNG_soma_mesh_progressive```. After compositing the frames, this progressive reconstruction movie is created.
 
 <p align="center">
   <img src="images/soma-progressive.gif" width=300>
