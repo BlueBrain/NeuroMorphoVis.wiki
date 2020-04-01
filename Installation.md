@@ -41,6 +41,22 @@ cd VALID_DIRECTORY/blender-neuromorphovis
 ./blender
 ``` 
 
+7. From the __Edit__ panel, open __Preferences__.
+<p align="center">
+	<img src="images/installation/script/preferences.png" width=400>
+</p>
+
+8. Go to the __Add-ons__ panel and load _NeuroMorphoVis_ from the list by checking the box: __3D View: NeuroMorphoVis__.
+<p align="center">
+	<img src="images/installation/script/add-ons.png" width=600>
+</p>
+
+9. Once loaded, click __N__. _NeuroMorphoVis_ panel will appear on the right side of Blender (in Blender 2.8). In Blender 2.79 oe earlier, this panel will appear on the left side of Blender. 
+<p align="center">
+	<img src="images/installation/script/loading.png" width=350>
+</p>
+
+
 ## Sample Morphologies 
 
 To test the software, a set of sample morphology files (in SWC and H5 formats) are available to download from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.0.0/sample-morphologies.zip). Other SWC morphologies are available from [NeuroMorpho.org](http://neuromorpho.org/).
