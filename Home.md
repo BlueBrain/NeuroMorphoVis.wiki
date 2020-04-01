@@ -18,11 +18,22 @@
 
 # Package Details 
 
+_NeuroMorphoVis_ is mainly based on [Blender](https://www.blender.org/). Blender is a free software and can be downloaded from this [page](http://download.blender.org/release/). Blender is released under the GNU General Public License ([GPL](https://www.blender.org/about/license/), or “free software”).
+The current version is compatible with the following Blender versions:
+
++ [Blender 2.79](http://download.blender.org/release/Blender2.79/)
++ [Blender 2.80](http://download.blender.org/release/Blender2.80/)
++ [Blender 2.81](http://download.blender.org/release/Blender2.81/)
+
+_NeuroMorphoVis_ can be downloaded as a __binary archive bundled within Blender__ that can be easily extracted and used [out-of-the-box](https://en.wikipedia.org/wiki/Out_of_the_box_(feature)). The optional dependencies are already shiped within this archive using [pip](https://pypi.org/project/pip/) on each respective platform. This package (released for every minor version of the software) is recommended for __Windows users__ or those who cannot use the [__Terminal__](https://en.wikipedia.org/wiki/Unix_shell). Otherwise, users can just download an installation script that will automatically install everything to a user-specified directory.  
+
 ## Downloading Package 
 
+_NeuroMorphoVis_ packages are available for Ubuntu, RedHat, macOSX and Windows from the [__releases__](https://github.com/BlueBrain/NeuroMorphoVis/releases) page.  
 
 ## Installation 
-The end users are recommended to download the archives from the links provided in the previous section. But if the users are willing to contribute and extend _NeuroMorphoVis_, we recommend to install it as described in this installation guide.
+_NeuroMorphoVis_ can be installed to a user-specified directory from a Unix (Linux or macOSX) terminal. Installation procedures are available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Installation).   
+
 
 # Interfaces
 
@@ -35,7 +46,7 @@ The tool is also extensible via its powerful python API that can be imported in 
 To make it accessible to end users with minimal programming knowledge or even with no programming experience at all, the core functionality of _NeuroMorphoVis_ is exposed to users via a friendly graphical user interface that would allow them to navigate and adjust the parameters of the different toolboxes seamlessly. A detailed guide to use NeuroMorphoVis from its GUI is available in this [user guide](docs/user/modules/gui/gui.md).
 
 <figure align="center">
-<img src="docs/artifacts/interface-images/interface.png">
+<img src="images/modules/panels/interface-2.8.jpeg" width=800>
 <figcaption>A screen shot of a neuronal morphology skeleton reconstructed by  NeuroMorphoVis and sketched in the 3D view port of Blender. Note that the neurites are tagged with different colors (green for apical dendrite, red for basal dendrites and blue for the axon) and the soma (in orange) is reconstructed as a realistic three-dimensional profile not as a sphere.</figcaption>
 </figure>
 
