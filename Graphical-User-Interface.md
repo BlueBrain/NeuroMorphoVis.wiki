@@ -39,11 +39,14 @@ After selecting the input morphology as shown in the previous section, the users
 	<img src="images/gui-all-panels-closed.jpg" width="800">
 </p> 
 
-
 ### Input / Output 
 
 <p align="center">
 	<img src="images/modules/panels/io-panel.png" width="800">
+</p> 
+
+<p align="center">
+	<img src="images/modules/panels/input-panel-open.png" width="350">
 </p> 
 
 ### Morphology Analysis 
@@ -54,11 +57,19 @@ The _Morphology Analysis_ toolbox can be loaded by clicking on the _Morphology A
 	<img src="images/modules/panels/analysis-panel.png" width="800">
 </p> 
 
+<p align="center">
+	<img src="images/modules/panels/analysis-panel-open.png" width="350">
+</p> 
+
 ### Morphology Editing 
 The _Morphology Editing_ toolbox can be loaded by clicking on the _Morphology Editing_ tab. his [guide](morphology-editing.md) explains how to use this toolbox to analyze the morphology skeleton.      
 
 <p align="center">
 	<img src="images/modules/panels/editing-panel.png" width="800">
+</p> 
+
+<p align="center">
+	<img src="images/modules/panels/editing-panel-open.png" width="350">
 </p> 
 
 ### Soma Reconstruction 
@@ -69,12 +80,20 @@ The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Soma Toolbox
 	<img src="images/modules/panels/soma-panel.png" width="800">
 </p> 
 
+<p align="center">
+	<img src="images/modules/panels/soma-panel-open.png" width="350">
+</p> 
+
 ### Morphology Reconstruction 
 
 The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Morphology Toolbox_ tab. This [guide](morphology-reconstruction.md) explains how to use this toolbox to create and sketch three-dimensional models of the morphology.
 
 <p align="center">
 	<img src="images/modules/panels/morphology-panel.png" width="800">
+</p> 
+
+<p align="center">
+	<img src="images/modules/panels/morphology-panel-open.png" width="350">
 </p> 
 
 ### Mesh Reconstruction  
@@ -85,9 +104,17 @@ The _Mesh Reconstruction_ toolbox can be loaded by clicking on the _Mesh Toolbox
 	<img src="images/modules/panels/mesh-panel.png" width="800">
 </p> 
 
+<p align="center">
+	<img src="images/modules/panels/mesh-panel-open.png" width="350">
+</p> 
+
 ### About 
-If you would like to update _NeuroMorphoVis_, you can open this tab and clock on the __Update__ button, which will pull the latest version of the tool and restarts your Blender application. 
+If you would like to update _NeuroMorphoVis_, you can open this tab and clock on the __Update__ button, which will pull the latest version of the tool and restarts your Blender application. Note that [Git](https://git-scm.com/) must be installed on the system to successfully pull the latest release from the repository.  
 
 <p align="center">
 	<img src="images/modules/panels/about-panel.png" width="800">
+</p> 
+
+<p align="center">
+	<img src="images/modules/panels/about-panel-open.png" width="350">
 </p> 
