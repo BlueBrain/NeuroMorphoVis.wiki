@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-To run the installation script, the following tools must be installed on your system: 
+To run the installation script, the following tool(s) must be installed on your system: 
 
 + [Git](https://git-scm.com/) 
 
@@ -66,7 +66,7 @@ cd VALID_DIRECTORY/blender-neuromorphovis
 	<img src="images/installation/script/add-ons.png" width=600>
 </p>
 
-8. Once loaded without errors, close the __Pereferences__ panel. 
+8. Once loaded without errors, close the __Blender Pereferences__ window. 
 
 9. If you click __N__, _NeuroMorphoVis_ panel will appear on the right side of Blender (in Blender 2.8). In Blender 2.79 or earlier, this panel will appear on the left side of Blender. 
 <p align="center">
