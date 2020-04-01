@@ -35,10 +35,6 @@ Before switching to any other panel, users must specify in the _Input / Output_ 
 ## Using the Toolboxes      
 After selecting the input morphology as shown in the previous section, the users can navigate to any of the toolboxes by clicking on their respective panels to process the morphology according to their specific purposes. It is highly recommended to close the _Input / Output_ panel before moving to the other panels. 
 
-<p align="center">
-	<img src="images/gui-all-panels-closed.jpg" width="800">
-</p> 
-
 ### Input / Output 
 
 <p align="center">
