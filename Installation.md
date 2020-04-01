@@ -20,13 +20,13 @@ _NeuroMorphoVis_ can be installed on __Linux__ and __macOSX__ as follows:
 > curl https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/setup.py
 >```
 
-2. Change access permissions of the setup.py script as follows 
+2. Change access permissions of the ```setup.py``` script to be able to execute it as follows 
 
 ```bash
 chmod +x setup.py 
 ```
 
-3. Run the setup.py script and provide a valida or existing directory where the artifacts will be downloaded and installed. 
+3. Run the ```setup.py``` script and provide a valida or existing directory where the artifacts will be downloaded and installed. 
 ```bash
 ./setup.py --prefix=VALID_DIRECTORY --verbose 
 ```
