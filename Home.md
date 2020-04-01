@@ -145,6 +145,12 @@ _NeuroMorphoVis_ is available to download and use under the GNU General Public L
 
 * The H5 morphology samples are available with permissions from the [Blue Brain Project](https://bluebrain.epfl.ch/page-52063.html), [Ecole Polytechnique Federale de Lausanne (EPFL)](https://www.epfl.ch/). 
 
+* The analysis plots are created based on [Matplotlib](https://matplotlib.org/) and [Seaborn](https://seaborn.pydata.org/). Matplotlib is a comprehensive library for creating static, animated, and interactive visualizations in Python and Seaborn is a Python data visualization library based on matplotlib. It provides a high-level interface for drawing attractive and informative statistical graphics. Matplotlib only uses BSD compatible code, and its license is based on the [PSF](https://python.org/psf/license) license. Seaborn uses BSD license.
+
+* The analysis distributions are gathered into a single PDF using [PyPDF2](http://mstamy2.github.io/PyPDF2/). PyPDF2 is a pure-python PDF library capable of splitting, merging together, cropping, and transforming the pages of PDF files. PyPDF2 uses the [BSD License](https://github.com/mstamy2/PyPDF2/blob/master/LICENSE).
+
+ 
+
 # Contact
 
 For more information on NeuroMorphoVis, comments or suggestions, please contact:
