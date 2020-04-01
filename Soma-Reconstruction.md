@@ -157,10 +157,10 @@ This button renders the top view of the soma.
 This option can be set in the configuration file as follows:
 ```python
 # Camera view
-# 	* front - to render the front view (default)
-# 	* side - to render the side view 
-# 	* top - to render the top view 
-# 	* all - to render all the views 
+# 	Use 'front' to render the front view (default)
+# 	Use 'side' to render the side view 
+# 	Use 'top' to render the top view 
+#	Use 'all' to render all the views 
 CAMERA_VIEW=front
 ```
 
