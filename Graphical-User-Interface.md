@@ -1,11 +1,11 @@
-## Rationale 
+# Rationale 
 To make it accessible to scientists with minimal programming knowledge or even with no programming experience at all, the core functionality of _NeuroMorphoVis_ is exposed to users via friendly graphical user interface to allow them to navigate and adjust the parameters of the different toolboxes. This page provides a detailed guide to use _NeuroMorphoVis_ from its GUI. 
 
 <p align="center">
 	<img src="images/modules/panels/nmv-gui.png" width="800">
 </p>
 
-## Landing 
+# Landing 
 After loading it from the [Add-ons](https://docs.blender.org/manual/fi/dev/editors/preferences/addons.html?highlight=addons) manager of Blender, _NeuroMorphoVis_ should appear as a new tab on the left side of Blender 2.7X and on the right side in Blender 2.8X. In Blender 2.8X, you can show/hide this tab by clicking on the __N__ key.
 
 <p align="center">
@@ -32,10 +32,10 @@ By default, the _Input / Output_ panel is open while the rest of the panel are c
 
 Before switching to any other panel, users must specify in the _Input / Output_ panel the __input morphology__ and the __output directories__ where the different artifacts will be generated. This [guide](input-output.md) explains how to use the _Input / Output_ panel to select a specific morphology either from file by its full path or from a BBP circuit using its GID.
 
-## Using the Toolboxes      
+# Using the Toolboxes      
 After selecting the input morphology as shown in the previous section, the users can navigate to any of the toolboxes by clicking on their respective panels to process the morphology according to their specific purposes. It is highly recommended to close the _Input / Output_ panel before moving to the other panels. 
 
-### Input / Output 
+## Input / Output 
 
 <p align="center">
 	<img src="images/modules/panels/io-panel.png" width="800">
@@ -45,7 +45,7 @@ After selecting the input morphology as shown in the previous section, the users
 	<img src="images/modules/panels/input-panel-open.png" width="350">
 </p> 
 
-### Morphology Analysis 
+## Morphology Analysis 
 
 The _Morphology Analysis_ toolbox can be loaded by clicking on the _Morphology Analysis_ tab. This [guide](morphology-analysis.md) explains how to use this toolbox to analyze the morphology skeleton.      
 
@@ -57,7 +57,7 @@ The _Morphology Analysis_ toolbox can be loaded by clicking on the _Morphology A
 	<img src="images/modules/panels/analysis-panel-open.png" width="350">
 </p> 
 
-### Morphology Editing 
+## Morphology Editing 
 The _Morphology Editing_ toolbox can be loaded by clicking on the _Morphology Editing_ tab. his [guide](morphology-editing.md) explains how to use this toolbox to analyze the morphology skeleton.      
 
 <p align="center">
@@ -68,7 +68,7 @@ The _Morphology Editing_ toolbox can be loaded by clicking on the _Morphology Ed
 	<img src="images/modules/panels/editing-panel-open.png" width="350">
 </p> 
 
-### Soma Reconstruction 
+## Soma Reconstruction 
 
 The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Soma Toolbox_ tab. This [guide](soma-reconstruction.md) explains how to use this toolbox to create three-dimensional profiles of the somata on a physically-plausible basis using Hooke's law and mass-spring models.
   
@@ -80,7 +80,7 @@ The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Soma Toolbox
 	<img src="images/modules/panels/soma-panel-open.png" width="350">
 </p> 
 
-### Morphology Reconstruction 
+## Morphology Reconstruction 
 
 The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Morphology Toolbox_ tab. This [guide](morphology-reconstruction.md) explains how to use this toolbox to create and sketch three-dimensional models of the morphology.
 
@@ -92,7 +92,7 @@ The _Soma Reconstruction_ toolbox can be loaded by clicking on the _Morphology T
 	<img src="images/modules/panels/morphology-panel-open.png" width="350">
 </p> 
 
-### Mesh Reconstruction  
+## Mesh Reconstruction  
 
 The _Mesh Reconstruction_ toolbox can be loaded by clicking on the _Mesh Toolbox_ tab. This [guide](mesh-reconstruction.md) explains how to use this toolbox to create polygonal mesh models of the neuron from its morphology skeleton.
 
@@ -104,7 +104,7 @@ The _Mesh Reconstruction_ toolbox can be loaded by clicking on the _Mesh Toolbox
 	<img src="images/modules/panels/mesh-panel-open.png" width="350">
 </p> 
 
-### About 
+## About 
 If you would like to update _NeuroMorphoVis_, you can open this tab and clock on the __Update__ button, which will pull the latest version of the tool and restarts your Blender application. Note that [Git](https://git-scm.com/) must be installed on the system to successfully pull the latest release from the repository.  
 
 <p align="center">
