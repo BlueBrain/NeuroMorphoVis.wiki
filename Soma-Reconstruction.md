@@ -157,10 +157,10 @@ This button renders the top view of the soma.
 This option can be set in the configuration file as follows:
 ```python
 # Camera view
-# 	Use 'front' to render the front view (default)
-# 	Use 'side' to render the side view 
-# 	Use 'top' to render the top view 
-#	Use 'all' to render all the views 
+# 	Use 'front' to render the front view (default).
+# 	Use 'side' to render the side view.
+# 	Use 'top' to render the top view. 
+#	Use 'all' to render all the views. 
 CAMERA_VIEW=front
 ```
 
@@ -168,26 +168,28 @@ CAMERA_VIEW=front
 
 Users can also render animated sequences of the reconstructed soma mesh and analyze it from all the views. _NeuroMorphoVis_ supports two types of animations: __360__ and __progressive__ sequences. 
 
-<p align="center">
-  <img src="images/soma-rendering-movies.png" width=300>
-</p>
-
 ### 360 Sequences
 
 The users can render a __360__ sequence of the reconstructed soma mesh to verify its structure from all the views. This animation is created by clicking on the __360__ button shown above. The sequence (a set of frames ordered from 00000.png to 00360.png) will be generated in a directory with the same name of the morphology in the __sequences__ folder under the __Output Directory__ that must be set in the __Input / Output__ panel. For example, if the morphology file name is ```C031097B-I4.CNG.swc``` or ```C031097B-I4.CNG.h5```, then the output directory will be named ```C031097B-I4.CNG_soma_mesh_360```. After compositing the frames, this 360 movie is created. 
 
-<p align="center">
-  <img src="images/soma-360.gif" width=300>
-</p>
+This option can be set in the configuration file as follows:
+```python
+# Render a 360 sequence of the reconstructed soma mesh, by default 'no'. 
+RENDER_SOMA_MESH_360=yes
+```
 
 
 ### Progressive Reconstruction Sequences
 
 If the __Soft Body__ technique is used to build the soma, users can render the progressive reconstruction of the soma mesh to analyze the deformation and extrusion processes that occur to an initial ico sphere to yield the reconstructed soma mesh. This animation is created by clicking on the __Progressive__ button shown above. The sequence (a set of frames ordered from 00000.png to 00100.png) will be generated in a directory with the same name of the morphology in the __sequences__ folder under the __Output Directory__ that must be set in the __Input / Output__ panel. For example, if the morphology file name is ```C031097B-I4.CNG.swc``` or ```C031097B-I4.CNG.h5```, then the output directory will be named ```C031097B-I4.CNG_soma_mesh_progressive```. After compositing the frames, this progressive reconstruction movie is created.
 
-<p align="center">
-  <img src="images/soma-progressive.gif" width=300>
-</p>
+This option can be set in the configuration file as follows:
+```python
+# Render a sequence showing progressive soma reconstruction, by default 'no'.
+RENDER_SOMA_MESH_PROGRESSIVE=no
+```
+
+> __Note__ This option is only valid if the ```SOMA_RECONSTRUCTION_METHOD = soft-body```, otherwise it will be ignored.   
 
 # Exporting a Soma Mesh
 
