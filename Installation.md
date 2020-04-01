@@ -1,44 +1,42 @@
 # Installation
 
-_NeuroMorphoVis_ is mainly based on [Blender](https://www.blender.org/). Blender is a free software and can be downloaded from this [page](http://download.blender.org/release/). Blender is released under the GNU General Public License ([GPL](https://www.blender.org/about/license/), or “free software”).
-The current version of _NeuroMorphoVis_ is compatible with the following Blender versions:
-
-+ [Blender 2.79](http://download.blender.org/release/Blender2.79/)
-+ [Blender 2.80](http://download.blender.org/release/Blender2.80/)
-+ [Blender 2.81](http://download.blender.org/release/Blender2.81/)
-
-_NeuroMorphoVis_ can be downloaded as a **binary archive** bundled within Blender that can be easily extracted and used without installing any further dependencies. The optional dependencies are already shipped within this archive using [pip](https://pypi.org/project/pip/) on each respective operating system.   
-
-# Supported Platforms 
-The current version of _NeuroMorphoVis_ (1.4) is supported for Blender 2.78, 2.79, 2.80 and 2.81, but we recommend using __at least__ Blender 2.80. The add-on has been tested on the following platforms:
-
-* Ubuntu
-* Red Hat
-* macOSX 
-* Windows 10
-
-
+_NeuroMorphoVis_ can be installed on __Linux__ and __macOSX__ as follows:
 
 1. Download the [setup.py](https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/setup.py) script. 
 
 2. This script can be downloaded from the browser by clicking on the link and then __Save link as...__  
 
+<p align="center">
+	<img src="images/installation/script/save-as.png" width=400>
+</p>
 
-2. Change access permissions of the setup.py script as follows 
+> On __Linux__, this script can be downloaded from the terminal as follows 
+>```bash
+> wget https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/setup.py
+>```
+
+> On __macOSX__, this script can be downloaded from the terminal as follows
+>```bash
+> curl https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/setup.py
+>```
+
+3. Change access permissions of the setup.py script as follows 
 
 ```bash
 chmod +x setup.py 
 ```
-3. Run the setup.py script and provide a valida directory where the artifacts will be installed. 
+
+4. Run the setup.py script and provide a valida or existing directory where the artifacts will be downloaded and installed. 
 ```bash
 ./setup.py --prefix=VALID_DIRECTORY --verbose 
 ```
-Once done, change directory to this ```VALID_DIRECTORY``` as follows 
+
+5. Once done, change directory to this ```VALID_DIRECTORY``` as follows 
 ```bash
-cd SOME_DIRECTORY/blender-neuromorphovis 
+cd VALID_DIRECTORY/blender-neuromorphovis 
 ```
 
-4. Run Blender from the terminal 
+6. Run Blender from the terminal 
 ```bash
 ./blender
 ``` 
