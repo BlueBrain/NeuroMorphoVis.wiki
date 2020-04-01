@@ -28,7 +28,14 @@ chmod +x setup.py
 
 3. Run the ```setup.py``` script and provide a valida or existing directory where the artifacts will be downloaded and installed. 
 ```bash
-./setup.py --prefix=VALID_DIRECTORY --verbose 
+./setup.py --prefix=VALID_DIRECTORY  --verbose
+```
+
+Users can select the version of Blender using the ```--blender-version``` option. 
+
+```sh
+--blender-version BLENDER_VERSION
+                    Blender version. 2.79, 2.80, or 2.81. By default it is 2.80.
 ```
 
 4. Once done, change directory to this ```VALID_DIRECTORY``` as follows 
