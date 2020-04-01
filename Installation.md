@@ -22,7 +22,7 @@ The current version of _NeuroMorphoVis_ (1.4) is supported for Blender 2.78, 2.7
 1. Download the [setup.py](https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/setup.py) script. 
 2. Change access permissions of the setup.py script as follows 
 
-```bash
+```js
 chmod +x setup.py 
 ```
 3. Run the setup.py script and provide a valida directory where the artifacts will be installed. 
