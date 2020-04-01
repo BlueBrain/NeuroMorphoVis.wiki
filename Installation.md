@@ -1,5 +1,13 @@
 # Installation
 
+## Prerequisites
+
+To run the installation script, the following tools must be installed on your system: 
+
++ [Git](https://git-scm.com/) 
+
+## Installation Procedure 
+
 _NeuroMorphoVis_ can be installed on __Linux__ and __macOSX__ as follows:
 
 1. Download the [setup.py](https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/setup.py) script. 
@@ -60,7 +68,7 @@ cd VALID_DIRECTORY/blender-neuromorphovis
 
 8. Once loaded without errors, close the __Pereferences__ panel. 
 
-9. If you click __N__, _NeuroMorphoVis_ panel will appear on the right side of Blender (in Blender 2.8). In Blender 2.79 oe earlier, this panel will appear on the left side of Blender. 
+9. If you click __N__, _NeuroMorphoVis_ panel will appear on the right side of Blender (in Blender 2.8). In Blender 2.79 or earlier, this panel will appear on the left side of Blender. 
 <p align="center">
 	<img src="images/installation/script/loading.png" width=350>
 </p>
@@ -68,6 +76,6 @@ cd VALID_DIRECTORY/blender-neuromorphovis
 
 ## Sample Morphologies 
 
-To test the software, a set of sample morphology files (in SWC and H5 formats) are available to download from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.0.0/sample-morphologies.zip). Other SWC morphologies are available from [NeuroMorpho.org](http://neuromorpho.org/).
+To test the package, a set of sample morphology files (in SWC and H5 formats) are available to download from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.0.0/sample-morphologies.zip). Other SWC morphologies are available from [NeuroMorpho.org](http://neuromorpho.org/).
 
 > __Note__ NeuroMorphoVis is mainly used to visuailze __neuronal morphologies__. Although it can be used to visualize astrocytes, the results might be incomplete.  
