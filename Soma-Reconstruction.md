@@ -108,7 +108,39 @@ CLOSE_UP_VIEW_DIMENSIONS=15
 CAMERA_VIEW=front
 ```
 
-# Rendering a Soma Mesh
+# Rendering Soma
+
+Rendering the soma mesh requires some work to setup the lighting and camera and locate them properly in the scene. _NeuroMorphoVis_ automates the process with a single click.
+
+Users can set the following option in the configuration file to render a still image of the reconstructed soma
+```python
+# Render a static frame of the final reconstructed soma mesh only.
+# Use ['yes' or 'no'], by default 'no'.
+RENDER_SOMA_MESH=yes
+```
+
+## Rendering Options
+
+### Frame Resolution 
+
+This parameter defines the resolution of the rendered image of the soma mesh. This image have the same resolution in width and height and that's why the __Frame Resolution__ slider has only a single value.  
+
+This option can be set in the configuration file as follows:
+```python
+# The resolution of close up images or somata images.
+CLOSE_UP_FRAME_RESOLUTION=1024
+```
+
+### View Dimensions 
+
+Normally, the extent of the reconstructed soma mesh cannot exceed 20-30 microns. However, users can control the dimensions of the view in case a close up on a given part of the soma mesh is wanted. 
+
+ This option can be set in the configuration file as follows:
+```python
+# Close up view dimensions (in microns)
+CLOSE_UP_VIEW_DIMENSIONS=25
+```
+
 ## Rendering Still Image
 
 After setting all the rendering parameters, users can render a still image of the reconstructed soma using any of the following buttons:
@@ -122,9 +154,15 @@ This button render the side view of the soma.
 + __Top__ 
 This button renders the top view of the soma.
 
-<p align="center">
-  <img src="images/soma-rendering-images-views.png" width=300>
-</p>
+This option can be set in the configuration file as follows:
+```python
+# Camera view
+# 	* front - to render the front view (default)
+# 	* side - to render the side view 
+# 	* top - to render the top view 
+# 	* all - to render all the views 
+CAMERA_VIEW=front
+```
 
 ## Rendering Animations 
 
