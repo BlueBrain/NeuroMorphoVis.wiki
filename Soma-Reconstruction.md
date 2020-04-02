@@ -51,7 +51,9 @@ SOMA_RECONSTRUCTION_METHOD=meta-balls
 
 ### MetaBalls Resolution 
 
-The resolution of the meta ball object defines the quality of the reconstructed soma mesh. The less this value is the better the final mesh is. 
+The resolution of the meta ball object defines the quality of the reconstructed soma mesh. The less this value is the better the final mesh. Acceptable range for this parameters is 0.05 - 2.0, however using lower values than 0.2 reconstructs the soma in several seconds. 
+
+The following images show a comparison between three somata reconstructed with 0.1, 0.5 and 0.9 resolutions.
 
 <center>
 
@@ -61,10 +63,14 @@ The resolution of the meta ball object defines the quality of the reconstructed 
 
 </center>
 
+> __Range__: 0.05 - 2.0
+
+> __Default Value__: 0.2
+
 This option can be adjusted in the configuration file as follows:
 ```python
 ## MetaBall resolution 
-# Acceptable range (0.1 - 2.0), by default 0.2.
+# Acceptable range (0.05 - 2.0), by default 0.2.
 SOMA_META_BALL_RESOLUTION=0.2
 ```
 
