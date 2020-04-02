@@ -162,6 +162,26 @@ This option can be set in the configuration file as follows:
 SOMA_RADIUS_SCALE_FACTOR=0.25
 ```
 
+<center>
+    <table>
+        <tr>
+            <td><center>4</td> 
+			<td><center>5</td>
+			<td><center>6</td>
+        </tr>
+		<tr>
+            <td><center><img src="images/modules/soma/subdivision-4.gif" width=200></td>
+			<td><center><img src="images/modules/soma/subdivision-5.gif" width=200></td>
+			<td><center><img src="images/modules/soma/subdivision-6.gif" width=200></td>
+        </tr>
+		<tr>
+            <td><center><img src="images/modules/soma/subdivision-4.jpeg" width=200></td>
+			<td><center><img src="images/modules/soma/subdivision-5.jpeg" width=200></td>
+			<td><center><img src="images/modules/soma/subdivision-6.jpeg" width=200></td>
+        </tr>
+    </table>
+</center>
+
 #### Notes 
 
 + Subdividing an icosphere raises the vertex count very quickly even with few iterations (10 times creates 5,242,880 triangles), Adding such a dense mesh is a sure way to cause the program to crash. Therefore, we have limited the range of the __Subdividions__ from 3 to 7. 
