@@ -117,6 +117,13 @@ This version of _NeuroMorphoVis_ has implemented three different methods to reco
   <img src="images/modules/soma/profile-mixed.jpeg" width=300>
 </p>
 
+This option can be adjusted in the configuration file as follows:
+```python
+## Softbody profile
+# Use '3d', '2d' or 'mixed', by default '3d'. 
+SOMA_SOFT_BODY_PROFILE=3d
+```
+
 ## Soft Body Parameters 
 
 Soft body simulation is used in general for simulating soft deformable objects. It was designed primarily for adding secondary motion to animation, like jiggle for body parts of a moving character. It also works for simulating more general soft objects that bend, deform and react to forces like gravity and wind, or collide with other objects. The simulation works by combining existing animation on the object with forces acting on it. There are exterior forces like gravity or force fields and interior forces that hold the vertices together. This way you can simulate the shapes that an object would take on in reality if it had volume, was filled with something, and was acted on by real forces.
