@@ -94,7 +94,7 @@ The __Stiffness__ slider controls the spring stiffness of the soft body object. 
 This option can be set in the configuration file as follows:
 ```python
 ## Soma stiffness 
-# Acceptable range (0.01 - 0.99), default 0.10.
+# Acceptable range (0.01 - 0.99), by default 0.10.
 SOMA_STIFFNESS=0.10
 ```
 
