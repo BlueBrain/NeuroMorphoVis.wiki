@@ -129,6 +129,16 @@ This parameter control the number of vertices of the initial soft body object us
   <img src="images/soma-soft-body-subdivisions.png" width=300>
 </p>
 
+| 4      | 5      | 6      | 
+| :----: |:----: | :----: |  
+| <img src="images/modules/soma/subdivision-4.gif" width=200> |  <img src="images/modules/soma/subdivision-5.gif" width=200> | <img src="images/modules/soma/subdivision-6.gif" width=200> |
+| <img src="images/modules/soma/subdivision-4.jpeg" width=200> |  <img src="images/modules/soma/subdivision-5.jpeg" width=200> | <img src="images/modules/soma/subdivision-6.jpeg" width=200> |
+This option can be set in the configuration file as follows:
+```python
+## Soma scale factor  
+# Acceptable range (0.25 - 0.90), by default 0.25.
+SOMA_RADIUS_SCALE_FACTOR=0.25
+```
 
 
 #### Notes 
