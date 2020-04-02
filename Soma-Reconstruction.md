@@ -10,16 +10,29 @@ The __Soma Reconstruction Toolbox__ is added to allow the generation of more acc
 We therefore integrated this module into _NeuroMorphoVis_ to provide a convenient tool to validate and compare the somata obtained by segmenting a microscopic stack with the ones extracted from three-dimensional contours.
 
 ## User Interface 
+ 
 <p align="center">
   <img src="images/modules/panels/soma-panel.png" width=800>
 </p>
+
+## Opening the Soma Toolbox
+
+<p align="center">
+  <img src="images/modules/panels/all-tabs-closed.png" width=400>
+</p>
+
+When you toggle (or click on) the Soma Toolbox tab highlighted above, the following panel, or a similar one depending on the version of NeuroMorphoVis, will appear.
 
 <p align="center">
   <img src="images/modules/panels/soma-panel-open.png" width=400>
 </p>
 
+In the following sections, we will detail all the parameters shown in each section in this panel.
+
 # Soma Reconstruction Methods
-This module provides two methods for reconstruction somata profiles: __MetaBalls__ and __SoftBody__. 
+This toolbox provides two methods for reconstructing somata profiles: 
++ __MetaBalls__ 
++ __SoftBody__
  
 ## MetaBalls 
 The _MetaBalls_ method is used to reconstruct a rough estimate of the soma shape in real-time.
@@ -28,6 +41,7 @@ This approach is extremely fast compared to the _SoftBody_ method and can be ext
 <p align="center">
 	<img src="images/modules/soma/meta-ball-0.1.jpeg" width=400>
 </p>
+
 
 ### MetaBalls Resolution 
 
