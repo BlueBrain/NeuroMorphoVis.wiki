@@ -89,8 +89,15 @@ The __Stiffness__ slider controls the spring stiffness of the soft body object. 
 </p>
 
 <p align="center">
+  <figure align="center">
   <img src="images/modules/soma/0.01.gif" width=200>
+  <figcaption><center>Stiffness 0.01</figcaption>
+  </figure>
+  <figure align="center">
   <img src="images/modules/soma/0.05.gif" width=200>
+  <figcaption><center>Stiffness 0.05</figcaption>
+  </figure>
+
   <img src="images/modules/soma/0.10.gif" width=200>
   <img src="images/modules/soma/0.50.gif" width=200>
   <img src="images/modules/soma/0.99.gif" width=200>
