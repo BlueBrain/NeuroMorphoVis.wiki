@@ -82,8 +82,7 @@ _NeuroMorphoVis_ uses soft body simulation to deform an initial ico-sphere into 
 
 ### Stiffness 
 
-The __Stiffness__ slider controls the spring stiffness of the soft body object. A low value creates very weak springs (more flexible "attachment" to the goal), a high value creates a strong spring (a stiffer "attachment" to the goal). This parameter can take values between 0.001 and 1.0. The animations below demonstrate how __Stiffness__ variations would impact the progressive reconstruction of the soma.
-
+The __Stiffness__ slider controls the spring stiffness of the soft body object. A low value creates very weak springs (more flexible "attachment" to the goal), a high value creates a strong spring (a stiffer "attachment" to the goal). The animations below demonstrate how stiffness variations impact the progressive reconstruction of the soma and its final profile.
 
 | 0.01      | 0.05      | 0.10      | 0.50      | 0.99      |
 | :----: |:----: | :----: | :----: | :----: | 
@@ -98,7 +97,7 @@ This option can be set in the configuration file as follows:
 SOMA_STIFFNESS=0.10
 ```
 
-#### Notes 
+#### Other Notes 
 + We have gone through many trial and error iterations to test some other parameters of the soft body object to yield a plausible shape. However, the user does not have control to any of them. These values are as follows:
 
 	+ __Garvity__ 0.0
