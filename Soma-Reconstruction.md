@@ -39,7 +39,7 @@ The __MetaBalls__ method is used to reconstruct a rough estimate of the soma sha
 The approach is extremely fast compared to the __SoftBody__ method and can be extremely useful for visualizing large circuits with thousands of neurons.
 
 <p align="center">
-	<img src="images/modules/soma/meta-ball-0.1.jpeg" width=400><br />
+	<img src="images/modules/soma/meta-ball-0.1.jpeg" width=300><br />
 	<figcaption><center>A three-dimensional profile of a soma reconstructed with the MetaBalls method.</figcaption>
 </p>
 
@@ -79,7 +79,7 @@ The __SoftBody__ method uses a physically-based approach to reconstruct an accur
 physics engine in Blender. This method takes few seconds to build the soma, but it is more accurate than the __MetaBalls__ method. Note that this method does not preserve the final volume of the reconstructed soma shape. It only creates a highly realistic shape of the soma mainly for machine learning purposes.
 
 <p align="center">
-	<img src="images/modules/soma/soma-soft-body.jpeg" width=400><br />
+	<img src="images/modules/soma/soma-soft-body.jpeg" width=300><br />
 	<figcaption><center>A three-dimensional profile of a soma reconstructed with the SoftBody method.</figcaption>
 </p>
 
@@ -400,7 +400,7 @@ EXPORT_SOMA_MESH_BLEND=yes
 
 ## References 
 
-1. __Luengo-Sanchez, S., Bielza, C., Benavides-Piccione, R., Fernaud-Espinosa, I., DeFelipe, J., & Larrañaga, P__. (2015). A univocal definition of the neuronal soma morphology using Gaussian mixture models. Frontiers in neuroanatomy, 9, 137.
+1. __Luengo-Sanchez, S., et al.__ A univocal definition of the neuronal soma morphology using Gaussian mixture models. Frontiers in neuroanatomy, 9, 137, (2015).
 
 2. __Abdellah, Marwan, et al.__ "NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology skeletons reconstructed from microscopy stacks." Bioinformatics 34.13 (2018): i574-i582.
 
