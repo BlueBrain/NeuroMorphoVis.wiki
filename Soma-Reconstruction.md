@@ -210,8 +210,7 @@ SOMA_RADIUS_SCALE_FACTOR=0.25
 
 ### Subdivisions 
 
-This parameter control the number of vertices of the initial soft body object used in the simulation. It defines how many recursions are used to create the sphere. At level 1 the ico sphere is an icosahedron, a solid with 20 equilateral triangular faces. Each increase in the number of subdivisions splits each triangular face into four triangles. Further details about the ico-spheres can be found in this [link]
-(https://docs.blender.org/manual/en/dev/modeling/meshes/primitives.html#icosphere).
+This parameter control the number of vertices of the initial soft body object used in the simulation. It defines how many recursions are used to create the sphere. At level 1 the ico sphere is an icosahedron, a solid with 20 equilateral triangular faces. Each increase in the number of subdivisions splits each triangular face into four triangles. Further details about the ico-spheres can be found in this [link](https://docs.blender.org/manual/en/dev/modeling/meshes/primitives.html#icosphere).
 
 <center>
 
