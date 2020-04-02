@@ -76,16 +76,11 @@ SOMA_META_BALL_RESOLUTION=0.2
 
 ## SoftBody 
 The __SoftBody__ method uses a physically-based approach to reconstruct an accurate shape of the soma using the 
-physics engine in Blender. This method takes few seconds to build the soma, but it is much more accurate than that created using the _MetaBalls_ method. Note that this method does not preserve the final volume of the reconstructed soma shape. It only creates a highly realistic shape of the soma mainly for machine learning purposes.
+physics engine in Blender. This method takes few seconds to build the soma, but it is more accurate than the __MetaBalls__ method. Note that this method does not preserve the final volume of the reconstructed soma shape. It only creates a highly realistic shape of the soma mainly for machine learning purposes.
 
 <p align="center">
-	<img src="images/modules/soma/soma-soft-body.png" width=400>
-</p>
-
-The _SoftBody_ reconstruction method can build somata meshes based on (i) the three-dimensional points of the starting samples of the arbors connected to it, (ii) the two-dimensional profile points reported in the soma file or (iii) a mixture of all the points. Moreover the simulation has four principal parameters including the soft body Stiffness, the number of steps used to perform the simulation, the subdivisions of the initial sphere and a user-defined scale factor to adjust the initial radius of the ico-sphere used to reconstruct the soma shape. These parameters are shown below.  
-
-<p align="center">
-	<img src="images/modules/soma/soma-soft-body-simulation-parameters.png" width=400>
+	<img src="images/modules/soma/soma-soft-body.jpeg" width=400><br />
+	<figcaption><center>A three-dimensional profile of a soma reconstructed with the SoftBody method.</figcaption>
 </p>
 
 This option can be set in the configuration file as follows:
@@ -94,26 +89,32 @@ This option can be set in the configuration file as follows:
 SOMA_RECONSTRUCTION_METHOD=soft-body
 ```
 
-## Soma Reconstruction Method
+The __SoftBody__ reconstruction method can build somata meshes based on (i) the three-dimensional points of the starting samples of the arbors connected to it, (ii) the two-dimensional profile points reported in the soma file or (iii) a mixture of all the points. Moreover the simulation has four principal parameters including the soft body Stiffness, the number of steps used to perform the simulation, the subdivisions of the initial sphere and a user-defined scale factor to adjust the initial radius of the ico-sphere used to reconstruct the soma shape. These parameters are shown below.  
+
+<p align="center">
+	<img src="images/modules/soma/soma-soft-body-simulation-parameters.png" width=400>
+</p>
+
+## Profile
  
 This version of _NeuroMorphoVis_ has implemented three different methods to reconstruct three-dimensional somata profiles:
 
-+ __Profile__: This method uses only the profile points that are reported in the morphology files to reconstruct the soma from an ico-sphere, whose radius is set to the mean soma radius. 
++ __2D Profile__: This method uses only the profile points that are reported in the morphology files to reconstruct the soma from an ico-sphere, whose radius is set to the mean soma radius. 
    
 <p align="center">
-  <img src="images/modules/soma/profile-2d.jpeg" width=200>
+  <img src="images/modules/soma/profile-2d.jpeg" width=300>
 </p>
 
-+ __Arbors__: This method uses the starting points of each root arbor to deform an ico-sphere. This is the deafult reconstruction method.
++ __3D Profile__: This method uses the starting points of each root arbor to deform an ico-sphere. This is the deafult reconstruction method.
  
 <p align="center">
-  <img src="images/modules/soma/profile-3d.jpeg" width=200>
+  <img src="images/modules/soma/profile-3d.jpeg" width=300>
 </p>
 
-+ __Complex__: This is a combined method of the two previous ones. The pulling occurs towards the profiles points and the starting points of each neurite connected to the soma.
++ __Mixed__: This is a combined method of the two previous ones. The pulling occurs towards the profiles points and the starting points of each neurite connected to the soma.
 
 <p align="center">
-  <img src="images/modules/soma/profile-mixed.jpeg" width=200>
+  <img src="images/modules/soma/profile-mixed.jpeg" width=300>
 </p>
 
 ## Soft Body Parameters 
