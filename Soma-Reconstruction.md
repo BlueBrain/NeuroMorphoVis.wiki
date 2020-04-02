@@ -25,17 +25,18 @@ The _MetaBalls_ method is used to reconstruct a rough estimate of the soma shape
 This approach is extremely fast compared to the _SoftBody_ method and can be extremely useful for creating large scale circuits with thousands of neurons.
 
 <p align="center">
-	<img src="images/modules/soma/soma-meta-balls.png" width=400>
+	<img src="images/modules/soma/meta-ball-0.1.jpeg" width=400>
 </p>
 
 ### MetaBalls Resolution 
-<p align="center">
-<img src="images/modules/soma/soma-meta-balls-0.125.png" width=250>
-<img src="images/modules/soma/soma-meta-balls-0.25.png" width=250>
-<img src="images/modules/soma/soma-meta-balls-0.5.png" width=250>
-<img src="images/modules/soma/soma-meta-balls-0.75.png" width=250>
-<img src="images/modules/soma/soma-meta-balls-1.0.png" width=250>
-</p>
+
+<center>
+
+| 0.1            | 0.5     | 0.9      |
+| :----: | :----: | :----: | 
+| <img src="images/modules/soma/meta-ball-0.1.jpeg" width=250> |  <img src="images/modules/soma/meta-ball-0.5.jpeg" width=250> | <img src="images/modules/soma/meta-ball-0.9.jpeg" width=250> |
+
+</center>
 
 ## SoftBody 
 The _SoftBody_ method uses a physically-based approach to reconstruct an accurate shape of the soma using the 
