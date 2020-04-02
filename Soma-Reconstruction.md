@@ -84,9 +84,14 @@ _NeuroMorphoVis_ uses soft body simulation to deform an initial ico-sphere into 
 
 The __Stiffness__ slider controls the spring stiffness of the soft body object. A low value creates very weak springs (more flexible "attachment" to the goal), a high value creates a strong spring (a stiffer "attachment" to the goal). The animations below demonstrate how stiffness variations impact the progressive reconstruction of the soma and its final profile.
 
+<center>
+
 | 0.01            | 0.10      | 0.99      |
 | :----: | :----: | :----: | 
 | <img src="images/modules/soma/0.01.gif" width=200> |  <img src="images/modules/soma/0.10.gif" width=200> | <img src="images/modules/soma/0.99.gif" width=200> |
+
+</center>
+
 
 > __Note__ Acceptable range of stiffness is [__0.01__ and __0.99__].
 
@@ -109,9 +114,13 @@ SOMA_STIFFNESS=0.10
 
 ### Radius Scale Factor 
 
+<center>
+
 | 0.25      | 0.50      | 0.90      | 
 | :----: |:----: | :----: |  
 | <img src="images/modules/soma/scale-0.25.gif" width=200> |  <img src="images/modules/soma/scale-0.50.gif" width=200> | <img src="images/modules/soma/scale-0.90.gif" width=200> |
+
+</center>
 
 This option can be set in the configuration file as follows:
 ```python
@@ -129,13 +138,22 @@ This parameter control the number of vertices of the initial soft body object us
   <img src="images/soma-soft-body-subdivisions.png" width=300>
 </p>
 
+
+<center>
+
 | 4      | 5      | 6      | 
 | :----: |:----: | :----: |  
 | <img src="images/modules/soma/subdivision-4.gif" width=200> |  <img src="images/modules/soma/subdivision-5.gif" width=200> | <img src="images/modules/soma/subdivision-6.gif" width=200> |
 
+</center>
+
+<center>
+
 | 4      | 5      | 6      | 
 | :----: |:----: | :----: |  
 | <img src="images/modules/soma/subdivision-4.jpeg" width=200> |  <img src="images/modules/soma/subdivision-5.jpeg" width=200> | <img src="images/modules/soma/subdivision-6.jpeg" width=200> |
+
+</center>
 
 This option can be set in the configuration file as follows:
 ```python
