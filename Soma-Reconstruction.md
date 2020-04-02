@@ -39,7 +39,7 @@ The __MetaBalls__ method is used to reconstruct a rough estimate of the soma sha
 The approach is extremely fast compared to the __SoftBody__ method and can be extremely useful for creating large circuits with thousands of neurons.
 
 <p align="center">
-	<img src="images/modules/soma/meta-ball-0.1.jpeg" width=400>
+	<img src="images/modules/soma/meta-ball-0.1.jpeg" width=400><br />
 	<figcaption><center>A three-dimensional profile of a soma reconstructed with the MetaBalls method.</figcaption>
 </p>
 
