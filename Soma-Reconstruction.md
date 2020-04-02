@@ -30,11 +30,11 @@ This approach is extremely fast compared to the _SoftBody_ method and can be ext
 
 ### MetaBalls Resolution 
 <p align="center">
-<img src="images/modules/soma/soma-meta-balls-0.125.png" width=200>
-<img src="images/modules/soma/soma-meta-balls-0.25.png" width=200>
-<img src="images/modules/soma/soma-meta-balls-0.5.png" width=200>
-<img src="images/modules/soma/soma-meta-balls-0.75.png" width=200>
-<img src="images/modules/soma/soma-meta-balls-1.0.png" width=200>
+<img src="images/modules/soma/soma-meta-balls-0.125.png" width=250>
+<img src="images/modules/soma/soma-meta-balls-0.25.png" width=250>
+<img src="images/modules/soma/soma-meta-balls-0.5.png" width=250>
+<img src="images/modules/soma/soma-meta-balls-0.75.png" width=250>
+<img src="images/modules/soma/soma-meta-balls-1.0.png" width=250>
 </p>
 
 ## SoftBody 
@@ -88,7 +88,7 @@ The __Stiffness__ slider controls the spring stiffness of the soft body object. 
 
 | 0.01            | 0.10      | 0.99      |
 | :----: | :----: | :----: | 
-| <img src="images/modules/soma/0.01.gif" width=200> |  <img src="images/modules/soma/0.10.gif" width=200> | <img src="images/modules/soma/0.99.gif" width=200> |
+| <img src="images/modules/soma/0.01.gif" width=250> |  <img src="images/modules/soma/0.10.gif" width=250> | <img src="images/modules/soma/0.99.gif" width=250> |
 
 </center>
 
@@ -118,7 +118,7 @@ SOMA_STIFFNESS=0.10
 
 | 0.25      | 0.50      | 0.90      | 
 | :----: |:----: | :----: |  
-| <img src="images/modules/soma/scale-0.25.gif" width=200> |  <img src="images/modules/soma/scale-0.50.gif" width=200> | <img src="images/modules/soma/scale-0.90.gif" width=200> |
+| <img src="images/modules/soma/scale-0.25.gif" width=250> |  <img src="images/modules/soma/scale-0.50.gif" width=250> | <img src="images/modules/soma/scale-0.90.gif" width=250> |
 
 </center>
 
