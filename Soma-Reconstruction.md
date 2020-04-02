@@ -21,13 +21,13 @@ We therefore integrated this module into _NeuroMorphoVis_ to provide a convenien
   <img src="images/modules/panels/all-tabs-closed.png" width=400>
 </p>
 
-When you toggle (or click on) the Soma Toolbox tab highlighted above, the following panel, or a similar one depending on the version of NeuroMorphoVis, will appear.
+When you toggle (or click on) the __Soma Toolbox__ tab highlighted above, the following panel, or a similar one depending on the version of _NeuroMorphoVis_, will appear.
 
 <p align="center">
   <img src="images/modules/panels/soma-panel-open.png" width=400>
 </p>
 
-In the following sections, we will detail all the parameters shown in each section in this panel.
+In the following sections, we detail all the parameters shown in each section in this panel.
 
 # Soma Reconstruction Methods
 This toolbox provides two methods for reconstructing somata profiles: 
@@ -35,15 +35,16 @@ This toolbox provides two methods for reconstructing somata profiles:
 + __SoftBody__
  
 ## MetaBalls 
-The _MetaBalls_ method is used to reconstruct a rough estimate of the soma shape in real-time.
-This approach is extremely fast compared to the _SoftBody_ method and can be extremely useful for creating large scale circuits with thousands of neurons.
+The __MetaBalls__ method is used to reconstruct a rough estimate of the soma shape in real-time. This approoximation is evidently better than a symbolic representation with a sphere.
+The approach is extremely fast compared to the __SoftBody__ method and can be extremely useful for creating large circuits with thousands of neurons.
 
 <p align="center">
 	<img src="images/modules/soma/meta-ball-0.1.jpeg" width=400>
+	<figcaption><center>A three-dimensional profile of a soma reconstructed with the MetaBalls method.</figcaption>
 </p>
 
-
 ### MetaBalls Resolution 
+
 
 <center>
 
@@ -54,7 +55,7 @@ This approach is extremely fast compared to the _SoftBody_ method and can be ext
 </center>
 
 ## SoftBody 
-The _SoftBody_ method uses a physically-based approach to reconstruct an accurate shape of the soma using the 
+The __SoftBody__ method uses a physically-based approach to reconstruct an accurate shape of the soma using the 
 physics engine in Blender. This method takes few seconds to build the soma, but it is much more accurate than that created using the _MetaBalls_ method. Note that this method does not preserve the final volume of the reconstructed soma shape. It only creates a highly realistic shape of the soma mainly for machine learning purposes.
 
 <p align="center">
