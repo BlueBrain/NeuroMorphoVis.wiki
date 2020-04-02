@@ -146,7 +146,7 @@ The number of __Simulation Steps__ required to generate the final mesh. More ste
 > __Default Value__: 100
 
 This option can be adjusted in the configuration file as follows:
-```sh
+```python
 ## Softbody number of simulation steps
 # Acceptable range 50 - 200, 100 by default. 
 SOMA_SOFT_BODY_STEPS=100
@@ -169,7 +169,7 @@ The __Stiffness__ slider controls the spring stiffness of the soft body object. 
 > __Default Value__: 0.1
 
 This option can be set in the configuration file as follows:
-```sh
+```python
 ## Soma stiffness 
 # Acceptable range (0.01 - 0.99), by default 0.10.
 SOMA_STIFFNESS=0.10
@@ -187,6 +187,8 @@ SOMA_STIFFNESS=0.10
 
 ### Radius Scale Factor 
 
+The initial ico-sphere used to reconstruct the final soma profile can be scaled before the pulling action is applied to it during the simulation. This scaling will impact the final profile shape as shown in the following comparison where 0.25, 0.50 and 0.9 scale factors are used. The __Radius Scale Factor__ parameter is used to apply this scale from the GUI. 
+
 <center>
 
 | 0.25      | 0.50      | 0.90      | 
@@ -194,6 +196,10 @@ SOMA_STIFFNESS=0.10
 | <img src="images/modules/soma/scale-0.25.gif" width=250> |  <img src="images/modules/soma/scale-0.50.gif" width=250> | <img src="images/modules/soma/scale-0.90.gif" width=250> |
 
 </center>
+
+> __Range__: 0.25 - 0.9
+
+> __Default Value__: 0.25
 
 This option can be set in the configuration file as follows:
 ```python
@@ -207,11 +213,6 @@ SOMA_RADIUS_SCALE_FACTOR=0.25
 This parameter control the number of vertices of the initial soft body object used in the simulation. It defines how many recursions are used to create the sphere. At level 1 the ico sphere is an icosahedron, a solid with 20 equilateral triangular faces. Each increase in the number of subdivisions splits each triangular face into four triangles. Further details about the ico-spheres can be found in this [link]
 (https://docs.blender.org/manual/en/dev/modeling/meshes/primitives.html#icosphere).
 
-<p align="center">
-  <img src="images/soma-soft-body-subdivisions.png" width=300>
-</p>
-
-
 <center>
 
 | 4      | 5      | 6      | 
@@ -220,7 +221,7 @@ This parameter control the number of vertices of the initial soft body object us
 
 </center>
 
-> Subdividing an icosphere raises the vertex count very quickly even with few iterations (10 times creates 5,242,880 triangles), Adding such a dense mesh is a sure way to cause the program to crash. Therefore, we have limited the range of the __Subdividions__ from 3 to 7.
+Subdividing an icosphere raises the vertex count very quickly even with few iterations (10 times creates 5,242,880 triangles), Adding such a dense mesh is a sure way to cause the program to crash. Therefore, we have limited the range of the __Subdividions__ from 3 to 7. The following comparison how the number of triangles of the mesh is increasing by increasing the subdivision value from 4 to 6.
 
 <center>
 
@@ -229,6 +230,10 @@ This parameter control the number of vertices of the initial soft body object us
 | <img src="images/modules/soma/subdivision-4.jpeg" width=250> |  <img src="images/modules/soma/subdivision-5.jpeg" width=250> | <img src="images/modules/soma/subdivision-6.jpeg" width=250> |
 
 </center>
+
+> __Range__: 3 - 7
+
+> __Default Value__: 5
 
 This option can be set in the configuration file as follows:
 ```python
@@ -247,6 +252,8 @@ This option can be set in the configuration file as follows:
 # Acceptable range (3-7), by default 4.
 SOMA_SUBDIVISION_LEVEL=5
 ```
+
+> __Note__ This option is not available from version 1.4.
 
 # Rendering Soma
 
