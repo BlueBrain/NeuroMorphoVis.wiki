@@ -220,7 +220,7 @@ This parameter control the number of vertices of the initial soft body object us
 
 </center>
 
-Subdividing an icosphere raises the vertex count very quickly even with few iterations (10 times creates 5,242,880 triangles), Adding such a dense mesh is a sure way to cause the program to crash. Therefore, we have limited the range of the __Subdividions__ from 3 to 7. The following comparison how the number of triangles of the mesh is increasing by increasing the subdivision value from 4 to 6.
+Subdividing an icosphere raises the vertex count very quickly even with few iterations (10 times creates 5,242,880 triangles), Adding such a dense mesh is a sure way to cause the program to crash. Therefore, we have limited the range of the __Subdividions__ from 3 to 7. The following comparison shows how the number of triangles of the mesh is increasing by increasing the subdivision value from 4 to 6.
 
 <center>
 
@@ -237,7 +237,7 @@ Subdividing an icosphere raises the vertex count very quickly even with few iter
 This option can be set in the configuration file as follows:
 ```python
 ## Soma subdivision level
-# Acceptable range (3-7), by default 4.
+# Acceptable range (3-7), by default 5.
 SOMA_SUBDIVISION_LEVEL=5
 ```
  
@@ -256,11 +256,11 @@ SOMA_SUBDIVISION_LEVEL=5
 
 # Rendering Soma
 
-Rendering the soma mesh requires some work to setup the lighting and camera and locate them properly in the scene. _NeuroMorphoVis_ automates the process with a single click.
+Rendering the soma mesh requires some work to setup the lighting and camera and locate them properly in the scene. _NeuroMorphoVis_ automates the process with a single click in the GUI.
 
-Users can set the following option in the configuration file to render a still image of the reconstructed soma
+Users must set the following option in the configuration file to render a still image of the reconstructed soma:
 ```python
-# Render a static frame of the final reconstructed soma mesh only.
+## Render a static frame of the final reconstructed soma mesh only.
 # Use ['yes' or 'no'], by default 'no'.
 RENDER_SOMA_MESH=yes
 ```
@@ -271,6 +271,10 @@ RENDER_SOMA_MESH=yes
 
 This parameter defines the resolution of the rendered image of the soma mesh. This image have the same resolution in width and height and that's why the __Frame Resolution__ slider has only a single value.  
 
+> __Range__: 512 - 10240
+
+> __Default Value__: 1024
+
 This option can be set in the configuration file as follows:
 ```python
 # The resolution of close up images or somata images.
@@ -280,6 +284,10 @@ CLOSE_UP_FRAME_RESOLUTION=1024
 ### View Dimensions 
 
 Normally, the extent of the reconstructed soma mesh cannot exceed 20-30 microns. However, users can control the dimensions of the view in case a close up on a given part of the soma mesh is wanted. 
+
+> __Range__: 20 - 100
+
+> __Default Value__: 20
 
  This option can be set in the configuration file as follows:
 ```python
@@ -334,7 +342,6 @@ The users can render a __360__ sequence of the reconstructed soma mesh to verify
 <p align="center">
 <img src="images/modules/soma/360.gif" width=300>
 </p>
-
 
 This option can be set in the configuration file as follows:
 ```python
