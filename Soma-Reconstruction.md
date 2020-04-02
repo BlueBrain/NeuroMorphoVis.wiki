@@ -163,7 +163,13 @@ SOMA_RADIUS_SCALE_FACTOR=0.25
 ```
 
 <center>
-    <table>
+    <style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
+.tg .tg-fpkb{border-color:#fe996b;text-align:left;vertical-align:top}
+</style>
+<table class="tg">
         <tr>
             <td><center>4</td> 
 			<td><center>5</td>
