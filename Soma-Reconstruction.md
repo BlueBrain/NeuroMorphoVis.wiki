@@ -131,7 +131,7 @@ _NeuroMorphoVis_ uses soft body simulation to deform an initial ico-sphere into 
 
 ### Simulation Steps 
 
-The number of simulation steps required to generate the final mesh. More steps are better to converge as shown in the following comparison. Acceptable range is 50 - 200 and the default value is 100 steps.
+The number of __Simulation Steps__ required to generate the final mesh. More steps are better to converge as shown in the following comparison. Acceptable range is 50 - 200 and the default value is 100 steps.
 
 <center>
 
@@ -147,7 +147,7 @@ The number of simulation steps required to generate the final mesh. More steps a
 
 This option can be adjusted in the configuration file as follows:
 ```sh
-## Softbody profile
+## Softbody number of simulation steps
 # Acceptable range 50 - 200, 100 by default. 
 SOMA_SOFT_BODY_STEPS=100
 ```
@@ -164,11 +164,12 @@ The __Stiffness__ slider controls the spring stiffness of the soft body object. 
 
 </center>
 
+> __Range__: 0.01 - 0.99
 
-> __Note__ Acceptable range of stiffness is [__0.01__ and __0.99__].
+> __Default Value__: 0.1
 
 This option can be set in the configuration file as follows:
-```python
+```sh
 ## Soma stiffness 
 # Acceptable range (0.01 - 0.99), by default 0.10.
 SOMA_STIFFNESS=0.10
