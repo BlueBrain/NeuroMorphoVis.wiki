@@ -143,7 +143,7 @@ This parameter control the number of vertices of the initial soft body object us
 
 | 4      | 5      | 6      | 
 | :----: |:----: | :----: |  
-| <img src="images/modules/soma/subdivision-4.gif" width=200> |  <img src="images/modules/soma/subdivision-5.gif" width=200> | <img src="images/modules/soma/subdivision-6.gif" width=200> |
+| <img src="images/modules/soma/subdivision-4.gif" width=250> |  <img src="images/modules/soma/subdivision-5.gif" width=250> | <img src="images/modules/soma/subdivision-6.gif" width=250> |
 
 </center>
 
@@ -151,7 +151,7 @@ This parameter control the number of vertices of the initial soft body object us
 
 | 4      | 5      | 6      | 
 | :----: |:----: | :----: |  
-| <img src="images/modules/soma/subdivision-4.jpeg" width=200> |  <img src="images/modules/soma/subdivision-5.jpeg" width=200> | <img src="images/modules/soma/subdivision-6.jpeg" width=200> |
+| <img src="images/modules/soma/subdivision-4.jpeg" width=250> |  <img src="images/modules/soma/subdivision-5.jpeg" width=250> | <img src="images/modules/soma/subdivision-6.jpeg" width=250> |
 
 </center>
 
@@ -161,34 +161,6 @@ This option can be set in the configuration file as follows:
 # Acceptable range (0.25 - 0.90), by default 0.25.
 SOMA_RADIUS_SCALE_FACTOR=0.25
 ```
-
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-.tg .tg-fpkb{border-color:#fe996b;text-align:left;vertical-align:top}
-</style>
-
-<center>
-<table class="tg">
-        <tr>
-            <td><center>4</td> 
-			<td><center>5</td>
-			<td><center>6</td>
-        </tr>
-		<tr>
-            <td><center><img src="images/modules/soma/subdivision-4.gif" width=200></td>
-			<td><center><img src="images/modules/soma/subdivision-5.gif" width=200></td>
-			<td><center><img src="images/modules/soma/subdivision-6.gif" width=200></td>
-        </tr>
-		<tr>
-            <td><center><img src="images/modules/soma/subdivision-4.jpeg" width=200></td>
-			<td><center><img src="images/modules/soma/subdivision-5.jpeg" width=200></td>
-			<td><center><img src="images/modules/soma/subdivision-6.jpeg" width=200></td>
-        </tr>
-    </table>
-</center>
-
 #### Notes 
 
 + Subdividing an icosphere raises the vertex count very quickly even with few iterations (10 times creates 5,242,880 triangles), Adding such a dense mesh is a sure way to cause the program to crash. Therefore, we have limited the range of the __Subdividions__ from 3 to 7. 
