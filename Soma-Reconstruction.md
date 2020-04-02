@@ -113,6 +113,13 @@ SOMA_STIFFNESS=0.10
 | :----: |:----: | :----: |  
 | <img src="images/modules/soma/scale-0.25.gif" width=200> |  <img src="images/modules/soma/scale-0.50.gif" width=200> | <img src="images/modules/soma/scale-0.90.gif" width=200> |
 
+This option can be set in the configuration file as follows:
+```python
+## Soma scale factor  
+# Acceptable range (0.25 - 0.90), by default 0.25.
+SOMA_RADIUS_SCALE_FACTOR=0.25
+```
+
 ### Subdivisions 
 
 This parameter control the number of vertices of the initial soft body object used in the simulation. It defines how many recursions are used to create the sphere. At level 1 the ico sphere is an icosahedron, a solid with 20 equilateral triangular faces. Each increase in the number of subdivisions splits each triangular face into four triangles. Further details about the ico-spheres can be found in this [link]
