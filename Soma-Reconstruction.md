@@ -27,7 +27,7 @@ When you toggle (or click on) the __Soma Toolbox__ tab highlighted above, the fo
   <img src="images/modules/panels/soma-panel-open.png" width=400>
 </p>
 
-In the following sections, we detail all the parameters shown in each section in this panel.
+In the following sections, we describe all the different parameters of each method.
 
 # Soma Reconstruction Methods
 This toolbox provides two methods for reconstructing somata profiles: 
@@ -40,12 +40,18 @@ The approach is extremely fast compared to the __SoftBody__ method and can be ex
 
 <p align="center">
 	<img src="images/modules/soma/meta-ball-0.1.jpeg" width=400>
-	<br />
-<figcaption><center>A three-dimensional profile of a soma reconstructed with the MetaBalls method.</figcaption>
+	<figcaption><center>A three-dimensional profile of a soma reconstructed with the MetaBalls method.</figcaption>
 </p>
+
+To reconstruct a mesh with this technique, the following option can be set in the configuration file as follows:
+```python
+## Soma reconstruction method
+SOMA_RECONSTRUCTION_METHOD=meta-balls
+```
 
 ### MetaBalls Resolution 
 
+The resolution of the meta ball object defines the quality of the reconstructed soma mesh. The less this value is the better the final mesh is. 
 
 <center>
 
@@ -68,6 +74,12 @@ The _SoftBody_ reconstruction method can build somata meshes based on (i) the th
 <p align="center">
 	<img src="images/modules/soma/soma-soft-body-simulation-parameters.png" width=400>
 </p>
+
+To reconstruct a mesh with this technique, the following option can be set in the configuration file as follows:
+```python
+## Soma reconstruction method
+SOMA_RECONSTRUCTION_METHOD=soft-body
+```
 
 ## Soma Reconstruction Method
  
