@@ -58,19 +58,19 @@ This version of _NeuroMorphoVis_ has implemented three different methods to reco
 + __Profile__: This method uses only the profile points that are reported in the morphology files to reconstruct the soma from an ico-sphere, whose radius is set to the mean soma radius. 
    
 <p align="center">
-  <img src="images/soma-complex.png" width=200>
+  <img src="images/modules/soma/profile-2d.jpeg" width=200>
 </p>
 
 + __Arbors__: This method uses the starting points of each root arbor to deform an ico-sphere. This is the deafult reconstruction method.
  
 <p align="center">
-  <img src="images/soma-arbors.png" width=200>
+  <img src="images/modules/soma/profile-3d.jpeg" width=200>
 </p>
 
 + __Complex__: This is a combined method of the two previous ones. The pulling occurs towards the profiles points and the starting points of each neurite connected to the soma.
 
 <p align="center">
-  <img src="images/soma-profile.png" width=200>
+  <img src="images/modules/soma/profile-mixed.jpeg" width=200>
 </p>
 
 ## Soft Body Parameters 
@@ -147,6 +147,8 @@ This parameter control the number of vertices of the initial soft body object us
 
 </center>
 
+> Subdividing an icosphere raises the vertex count very quickly even with few iterations (10 times creates 5,242,880 triangles), Adding such a dense mesh is a sure way to cause the program to crash. Therefore, we have limited the range of the __Subdividions__ from 3 to 7.
+
 <center>
 
 | 4      | 5      | 6      | 
@@ -157,77 +159,20 @@ This parameter control the number of vertices of the initial soft body object us
 
 This option can be set in the configuration file as follows:
 ```python
-## Soma scale factor  
-# Acceptable range (0.25 - 0.90), by default 0.25.
-SOMA_RADIUS_SCALE_FACTOR=0.25
+## Soma subdivision level
+# Acceptable range (3-7), by default 4.
+SOMA_SUBDIVISION_LEVEL=5
 ```
-#### Notes 
-
-+ Subdividing an icosphere raises the vertex count very quickly even with few iterations (10 times creates 5,242,880 triangles), Adding such a dense mesh is a sure way to cause the program to crash. Therefore, we have limited the range of the __Subdividions__ from 3 to 7. 
-
+ 
 ### Irregular Subdivision 
 
 If this parameter is set (or checked), the extrusions of the soft body object towards the neurites will be more smooth. It is recommended to use the irregular subdivisions when the number of subdivisions defined previously is less than 5, otherwise the reconstruction time of the soma mesh might not be convenient.   
  
-<p align="center">
-  <img src="images/soma-irregular-subdivisions.png" width=300>
-</p>
-
-# Configuration File 
-
-
+This option can be set in the configuration file as follows:
 ```python
-# Reconstruct soma mesh only, 'yes/no'
-RECONSTRUCT_SOMA_MESH=no
-
-# Soma stiffness, range (0.01 - 0.99), default 0.25.
-SOMA_STIFFNESS=0.05
-
-# Soma subdivision level, convenient range (3-7), default 4.
+## Soma subdivision level
+# Acceptable range (3-7), by default 4.
 SOMA_SUBDIVISION_LEVEL=5
-
-# The steps used for the soft body simulation, range (50-200), default 100.
-SOMA_SIMULATION_STEPS
-
-# Export soma .PLY mesh, 'yes/no'
-EXPORT_SOMA_MESH_PLY=no
-
-# Save soma .OBJ mesh, 'yes/no'
-EXPORT_SOMA_MESH_OBJ=no
-
-# Save soma .STL mesh, 'yes/no'
-EXPORT_SOMA_MESH_STL=no
-
-# Save soma .BLEND mesh, 'yes/no'
-EXPORT_SOMA_MESH_BLEND=no
-
-# Soma RGB color in the form of 'R_G_B'
-SOMA_COLOR=0.0_0.0_0.0
-
-# Shader, refer to the documentation to see all the shading modes and some examples 
-SHADER=flat
-
-# Render a static frame of the final reconstructed soma mesh only, 'yes/no'
-RENDER_SOMA_MESH=no
-
-# Render a sequence of frames reflecting the progressive reconstruction of the soma mesh, 'yes/no' 
-RENDER_SOMA_MESH_PROGRESSIVE=no
-
-# Render a 360 sequence of the final reconstructed soma mesh, 'yes/no'
-RENDER_SOMA_MESH_360=no
-
-# Frame resolution, only used if RENDER_TO_SCALE is set to no 
-FULL_VIEW_FRAME_RESOLUTION=4000
-
-# Close up view dimensions (in microns)
-CLOSE_UP_VIEW_DIMENSIONS=15
-
-# Camera view
-# Use ['front'] for the front view
-# Use ['side'] for the side view
-# Use ['top'] for the top view
-# Use ['all]' for rendering all the views.
-CAMERA_VIEW=front
 ```
 
 # Rendering Soma
