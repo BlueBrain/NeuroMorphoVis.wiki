@@ -406,7 +406,7 @@ EXPORT_SOMA_MESH_STL=yes
 EXPORT_SOMA_MESH_BLEND=yes
 ```
 
-## References 
+# References 
 
 1. __Luengo-Sanchez, S., et al.__ A univocal definition of the neuronal soma morphology using Gaussian mixture models. Frontiers in neuroanatomy, 9, 137, (2015).
 
