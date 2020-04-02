@@ -40,7 +40,8 @@ The approach is extremely fast compared to the __SoftBody__ method and can be ex
 
 <p align="center">
 	<img src="images/modules/soma/meta-ball-0.1.jpeg" width=400>
-	<figcaption><center>A three-dimensional profile of a soma reconstructed with the MetaBalls method.</figcaption>
+	
+<figcaption><center>A three-dimensional profile of a soma reconstructed with the MetaBalls method.</figcaption>
 </p>
 
 ### MetaBalls Resolution 
