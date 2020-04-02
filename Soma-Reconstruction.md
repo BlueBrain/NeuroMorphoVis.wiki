@@ -254,6 +254,15 @@ SOMA_SUBDIVISION_LEVEL=5
 
 > __Note__ This option is not available from version 1.4.
 
+## Let's Reconstruct a Soma Mesh
+Once the soma parameters are set as shown previously, users can reconstruct the soma mesh from the GUI by clicking on the __Reconstruct Soma__ button shown below. If the __SoftBody__ method is selected, the progress of the reconstruction will appear in the __Physics Simulation Progress__ bar.
+
+<p align="center">
+  <img src="images/modules/soma/reconstruct.png" width=400>
+</p>
+
+Note that if any of these parameters are changed later, the user must re-click on this button to apply the changes. 
+
 # Rendering Soma
 
 Rendering the soma mesh requires some work to setup the lighting and camera and locate them properly in the scene. _NeuroMorphoVis_ automates the process with a single click in the GUI.
@@ -348,7 +357,6 @@ This option can be set in the configuration file as follows:
 # Render a 360 sequence of the reconstructed soma mesh, by default 'no'. 
 RENDER_SOMA_MESH_360=yes
 ```
-
 
 ### Progressive Reconstruction Sequences
 
