@@ -118,7 +118,7 @@ This version of _NeuroMorphoVis_ has implemented three different methods to reco
 </p>
 
 This option can be adjusted in the configuration file as follows:
-```python
+```sh
 ## Softbody profile
 # Use '3d', '2d' or 'mixed', by default '3d'. 
 SOMA_SOFT_BODY_PROFILE=3d
@@ -131,6 +131,8 @@ _NeuroMorphoVis_ uses soft body simulation to deform an initial ico-sphere into 
 
 ### Simulation Steps 
 
+The number of simulation steps required to generate the final mesh. More steps are better to converge as shown in the following comparison. Acceptable range is 50 - 200 and the default value is 100 steps.
+
 <center>
 
 | 50            | 100     | 200      |
@@ -138,6 +140,17 @@ _NeuroMorphoVis_ uses soft body simulation to deform an initial ico-sphere into 
 | <img src="images/modules/soma/steps-50.jpeg" width=250> |  <img src="images/modules/soma/steps-100.jpeg" width=250> | <img src="images/modules/soma/steps-200.jpeg" width=250> |
 
 </center>
+
+> __Range__: 50 - 200
+
+> __Default Value__: 100
+
+This option can be adjusted in the configuration file as follows:
+```sh
+## Softbody profile
+# Acceptable range 50 - 200, 100 by default. 
+SOMA_SOFT_BODY_STEPS=100
+```
 
 ### Stiffness 
 
