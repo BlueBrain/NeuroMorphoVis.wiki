@@ -36,14 +36,14 @@ This toolbox provides two methods for reconstructing somata profiles:
  
 ## MetaBalls 
 The __MetaBalls__ method is used to reconstruct a rough estimate of the soma shape in real-time. This approoximation is evidently better than a symbolic representation with a sphere.
-The approach is extremely fast compared to the __SoftBody__ method and can be extremely useful for creating large circuits with thousands of neurons.
+The approach is extremely fast compared to the __SoftBody__ method and can be extremely useful for visualizing large circuits with thousands of neurons.
 
 <p align="center">
 	<img src="images/modules/soma/meta-ball-0.1.jpeg" width=400><br />
 	<figcaption><center>A three-dimensional profile of a soma reconstructed with the MetaBalls method.</figcaption>
 </p>
 
-To reconstruct a mesh with this technique, the following option can be set in the configuration file as follows:
+This option can be set in the configuration file as follows:
 ```python
 ## Soma reconstruction method
 SOMA_RECONSTRUCTION_METHOD=meta-balls
@@ -61,6 +61,13 @@ The resolution of the meta ball object defines the quality of the reconstructed 
 
 </center>
 
+This option can be adjusted in the configuration file as follows:
+```python
+## MetaBall resolution 
+# Acceptable range (0.1 - 2.0), by default 0.2.
+SOMA_META_BALL_RESOLUTION=0.2
+```
+
 ## SoftBody 
 The __SoftBody__ method uses a physically-based approach to reconstruct an accurate shape of the soma using the 
 physics engine in Blender. This method takes few seconds to build the soma, but it is much more accurate than that created using the _MetaBalls_ method. Note that this method does not preserve the final volume of the reconstructed soma shape. It only creates a highly realistic shape of the soma mainly for machine learning purposes.
@@ -75,7 +82,7 @@ The _SoftBody_ reconstruction method can build somata meshes based on (i) the th
 	<img src="images/modules/soma/soma-soft-body-simulation-parameters.png" width=400>
 </p>
 
-To reconstruct a mesh with this technique, the following option can be set in the configuration file as follows:
+This option can be set in the configuration file as follows:
 ```python
 ## Soma reconstruction method
 SOMA_RECONSTRUCTION_METHOD=soft-body
