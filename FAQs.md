@@ -16,18 +16,42 @@ Answer
 
 ## Input / Output 
 
+#### Is there a default output directory? 
+Answer 
+
 ## Soma Reconstruction 
+
+#### Is the soma reconstructed with the MetaBall method accurate?
+Answer 
 
 ## Morphology Editing
 
 ## Morphology Reconstruction 
 
+#### Does the resampling change the structure of the morphology?
+Answer 
+
 ## Mesh Reconstruction 
+
+#### What are the differences between the different mesh reconstruction techniques?
+Answer 
+
+#### Can I reconstruct watertight mesh with NeuroMorphoVis?
+Answer
 
 ## General Questions
 
 #### Is NeuroMorphoVis free? 
 Answer 
+
+#### How can I report bugs?
+Answer 
+
+#### Can I request a specific feature needed for my research?
+Answer 
+
+#### How to get the latest version of NeuroMorphoVis?
+Answer
 
 
 
