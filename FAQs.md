@@ -10,7 +10,7 @@
 
 ## Installation 
 
-### How to install NeuroMorphoVis?
+1. How to install NeuroMorphoVis?
 Answer 
 
 
