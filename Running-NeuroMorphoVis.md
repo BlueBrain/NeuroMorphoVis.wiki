@@ -1,4 +1,8 @@
-## Ubuntu & Red Hat 
+# Running NeuroMorphoVis 
+
+## Linux 
+
+> __Note__ The following steps are tested on __Ubuntu__ and __RedHat__.  
 
 1. Open the directory where you downloaded and extracted your package.
 <p align="center">
