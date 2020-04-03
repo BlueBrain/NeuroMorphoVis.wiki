@@ -26,10 +26,16 @@ Answer
 
 ## Morphology Editing
 
+#### Can I use NeuroMorphoVis to reconstruct a skeleton from optical microscopy stack?
+Answer
+
 ## Morphology Reconstruction 
 
 #### Does the resampling change the structure of the morphology?
 Answer 
+
+#### What is the difference between plotting neurons using NeuroMorphoVis and matplotlib ?
+Answer
 
 ## Mesh Reconstruction 
 
