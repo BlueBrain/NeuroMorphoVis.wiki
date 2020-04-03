@@ -572,7 +572,39 @@ Users can export the drawn morphology skeleton into multiple file formats includ
 
 + __SWC__ (or .swc)
 
++ __Segments__ (or .segments) 
+
 + __Blender Format__ (or .blend)
 
-+ __Segments__ (or .segments)  
  
+
+### SWC
+
+This is the standard file format adopted by the neuroscience community. In this format, the skeleton is represented by a list of samples, where each sample in this list has the following structure:
++ The index of the sample or sample number
++ The type of the sample or structure identifier
++ Sample x-coordinates
++ Sample y-coordinates
++ Sample z-coordinates
++ Sample radius
++ The index of the parent sample
+
+For further details about this format, you can refer to this [link](http://www.neuronland.org/NLMorphologyConverter/MorphologyFormats/SWC/Spec.html). 
+ 
+### Segments 
+
+The morphology file can be exported into an ASCII text file with __.segments__ extention. This file is a list of segments. Each line in the file is a segment composed of two points between brackets. Each point has the following structure [X Y Z RADIUS]. This file is used to make it easy for other visualization application (for example to render the morphology with signed distance fields) without implementing any specific parsers. 
+
+The structure of a .segments file with 100 segments looks like this:
+
+```sh
+[X0 Y0 Z0 R0][X1 Y1 Z1 R1]
+[X1 Y1 Z1 R1][X2 Y2 Z2 R2]
+[X2 Y2 Z2 R2][X3 Y3 Z3 R3]
+...
+...
+...
+[X99 Y99 Z99 R99][X100 Y100 Z100 R100]
+```
+
+An example of this file is available in this [link](data/morphologies/C050398B-I4_-_Scale_x1.000_y0.975_z1.000_-_Clone_5.segments) below:
