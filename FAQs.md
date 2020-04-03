@@ -1,7 +1,7 @@
 # Frequently Asked Questions (FAQs)
 
-1. [Installation](#instllation)
-2. [Input / Output](#input-/-output)
+1. [Installation](#installation)
+2. [Input / Output](#input--output)
 3. [Soma Reconstruction](#soma-reconstruction)
 4. [Morphology Editing](#morphology-editing)
 5. [Morphology Reconstruction](#morphology-reconstruction)
