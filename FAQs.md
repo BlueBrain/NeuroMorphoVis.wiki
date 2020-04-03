@@ -10,7 +10,7 @@
 
 ## Installation 
 
-1. How to install NeuroMorphoVis?
+#### How to install NeuroMorphoVis?
 Answer 
 
 
@@ -26,7 +26,7 @@ Answer
 
 ## General Questions
 
-### Is NeuroMorphoVis free? 
+#### Is NeuroMorphoVis free? 
 Answer 
 
 
