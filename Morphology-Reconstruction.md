@@ -1,3 +1,5 @@
+# Morphology Reconstruction & Visualization
+
 ## Function 
 This panel gives access to the parameters of the __Morphology Reconstruction Toolbox__. By reconstruction in the context, we mean drawing a three-dimensional skeleton from a morphology file that was originally reconstructed from an optical microscopy stack.
 
@@ -9,9 +11,22 @@ Neuronal morphologies are reconstructed from imaging stacks obtained from differ
 
 The skeletal tree of a neuron is defined by the following components: a cell body (or soma), sample points, segments, sections, and branches. The soma, which is the root of the tree, is usually described by a point, a radius and a two-dimensional contour of its projection onto a plane or a three-dimensional one extracted from a series of parallel cross sections. Each sample represents a point in the morphology having a certain position and the radius of the corresponding cross section at this point. Two consecutive samples define a connected segment, whereas a section is identified by a series of non-bifurcating segments and a branch is defined by a linear concatenation of sections.  
 
-Neuronal branches are, in general, classified based on their types into __axons__, __apical dendrites__ and __basal dendrites__. 
+Neuronal branches are, in general, classified based on their types into 
++ __axons__, 
++ __apical dendrites__ and 
++ __basal dendrites__. 
+
+<p align="center">
+  <img src="images/modules/morphology/morphology-skeleton.jpg" width=600><br\>
+  <figcaption><center>A schematic view of a neuronal morphology skeleton.
+The arbors emanate from a cell body (soma), where each arbor is
+composed of a set of raw samples. Two connected sampled define
+a segment, and a set of segments between two branching points
+defines a section. Multiple connected sections define an arbor.</figcaption>
+</p>
+
  
-> Note that the three-dimensional profile of the soma that is reconstructed in this skeleton -- if requested -- is based on the parameters set in the __Soma Toolbox panel__.
+> Note that the three-dimensional profile of the soma that is reconstructed in this skeleton - if requested - is based on the parameters set in the __Soma Toolbox panel__.
 
 ## Why this Toolbox?
 
@@ -439,7 +454,7 @@ RENDERING_VIEW=mid-shot
 
 This option can be set in the configuration file as follows:
 ```python 
-#vRendering view 
+#Rendering view 
 RENDERING_VIEW=close-up
 
 # Close up view dimensions (in microns)
@@ -490,7 +505,7 @@ Users can render the following camera views of the morphology:
 This option can be set in the configuration file as follows:
 ```python
 # Camera view
-CAMERA_VIEW=front=front
+CAMERA_VIEW=front
 ```
 
 ## Rendering Animation 
