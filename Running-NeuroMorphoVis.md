@@ -1,5 +1,53 @@
 ## Ubuntu & Red Hat 
-TBD
+
+1. Open the directory where you downloaded and extracted your package.
+<p align="center">
+	<img src="images/installation/linux/install-linux-1.jpeg" width=800>
+</p>
+
+> __Note__ The package will be extracted in a directory whose name contains the version of Blender, for example, if users select installing _NeuroMorphoVis_ with Blender 2.80, the directory name will be ```neuromorphovis-blender-2.80```.
+
+2. Afterwards, open the Blender directory ```blender-neuromorphovis```. 
+
+3. Double click on the **blender** executable. 
+<p align="center">
+	<img src="images/installation/linux/install-linux-2.jpeg" width=800>
+</p>
+
+4. The user interface of Blender will pop up on your screen. At this moment all you have to do is to load the add-on.  
+<p align="center">
+	<img src="images/installation/linux/install-linux-3.jpeg" width=800>
+</p>
+
+5. Go to the __Edit__ menu and click on it. The select __Preferences__, which is the last element in the menu. 
+<p align="center">
+	<img src="images/installation/linux/install-linux-4.jpeg" width=800>
+</p>
+
+6. The __Blender Preferences__ panel will pop up. From there, click on the __Add-ons__ button on the left. 
+
+<p align="center">
+	<img src="images/installation/linux/install-linux-5.jpeg" width=800>
+</p>
+
+7. Load _NeuroMorphoVis_ by clicking on the __3D View: NeuroMorphoVis__ add-on. If the checkbox is ticked, this means that _NeuroMorphoVis_ is loaded in Blender.
+
+<p align="center">
+	<img src="images/installation/linux/install-linux-6.jpeg" width=800>
+</p>
+
+5. Once you click the **N** key on your keyboard, _NeuroMorphoVis_ tab will appear on the right side of Blender (only for Blender 2.8X or later, otherwise it will appear on the right).
+<p align="center">
+	<img src="images/installation/linux/install-linux-8.jpeg" width=800>
+</p>
+
+6. Click on the **Morphology File dialogue** button to select an input morphology and then click on the **Load** button, et viola.
+<p align="center">
+	<img src="images/installation/linux/install-linux-9.jpeg" width=800>
+</p>
+
+7. After loading the morphology, you can switch between the different toolboxes (or panels) to perform different operations on the morphology (analysis, visualization, rendering, meshing, etc...)  
+
 ## macOSX
 1. Open the directory where you downloaded and extracted your package.
 <p align="center">
