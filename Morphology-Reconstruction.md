@@ -31,7 +31,7 @@ For the record, we list other packages that are used to analyze and visualize mo
 
 ### Morphology Analysis Tools 
 
-+ [MATLAB-based Morphology Analyzer](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3928584/) by J. Ledderose et al, 2014
++ [MATLAB-based Morphology Analyzer](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3928584/) by J. Ledderose et al, 2014.
 
 ### Morphology Visualization Tools
 
@@ -42,26 +42,34 @@ For the record, we list other packages that are used to analyze and visualize mo
 + [Web-based neuron morphology viewer](https://www.frontiersin.org/10.3389/conf.fninf.2016.20.00079/event_abstract) by R. Bakker and P. Tiesinga, 2013.
 
 ## User Interface 
+
 <p align="center">
   <img src="images/modules/panels/morphology-panel.png" width=800>
 </p>
+
+## Opening the Morphology Reconstruction Toolbox
+
+<p align="center">
+  <img src="images/modules/panels/all-tabs-closed.png" width=400>
+</p>
+
+When you toggle (or click on) the __Morphology Toolbox__ tab highlighted above, the following panel, or a similar one depending on the version of _NeuroMorphoVis_, will appear.
 
 <p align="center">
   <img src="images/modules/panels/morphology-panel-open.png" width=400>
 </p>
 
-# Morphology Reconstruction Parameters 
+# Morphology Reconstruction Method 
 
-## Morphology Reconstruction Method 
 _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies using various methods including: 
 
-+ Disconnected Sections
-+ Disconnected Segments 
-+ Connected Sections 
-+ Articulated Sections
-+ Progressive 
-+ Samples 
-+ Dendrogram  
++ __Disconnected Sections__
++ __Disconnected Segments__ 
++ __Connected Sections__ 
++ __Articulated Sections__
++ __Progressive__ 
++ __Samples__ 
++ __Dendrogram__  
 
 The method can be selected in GUI from the __Method__ drop down list under the reconstruction options as shown below.
 
@@ -69,20 +77,15 @@ The method can be selected in GUI from the __Method__ drop down list under the r
   <img src="images/modules/morphology/reconstruction-drop-down.png" width=400>
 </p>
 
-
-The morphology reconstruction method can be set in the configuration file under the ```MORPHOLOGY / SOMA SKELETON PARAMETERS``` as follows: 
+The morphology reconstruction method can also be set in the configuration file as follows: 
 
 ```python
-# Morphology reconstruction method
-# Use ['connected-sections'], where sections are connected together.
-# Use ['disconnected-segments'], where segments are disconnected connected from each other.
-# Use ['disconnected-sections'], where sections are disconnected from each other.
-# Use ['articulated-sections'], where sections are connected by spheres (or articulations).
-# Use ['samples'], to draw the skeleton as a set of sphere each representing a sample.    
+## Morphology reconstruction method   
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 ```
 
-### Disconnected Sections
+## Disconnected Sections
+
 The morphology skeleton is drawn as a list of sections, where each section is an independent object that is disconnected from the neighboring sections. The section object is a polyline composed of the section samples.  
 
 <p align="center">
@@ -95,7 +98,8 @@ This mode can be set in the configuration file as follows:
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 ```
 
-### Disconnected Segments 
+## Disconnected Segments 
+
 Each segment in the morphology is drawn as an independent object that is disconnected from the neighboring segments. The segment is a simplified polyline reconstructed from connecting two samples only along the section. This drawing scheme is very useful to visualize and debug the sampling of every section.  
 
 <p align="center">
@@ -108,7 +112,9 @@ This mode can be set in the configuration file as follows:
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 ```
 
-### Connected Sections 
+## Connected Sections 
+
+This method draws the morphology as a series of connected sections like a stream from the root section to the leaf on every arbor.
 
 <p align="center">
   <img src="images/modules/morphology/connected-sections.jpeg" width=800>
@@ -120,7 +126,9 @@ This mode can be set in the configuration file as follows:
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=connected-sections
 ```
 
-### Articulated Sections
+## Articulated Sections
+
+This mode is similar to the __Disconnected Sections__ method, but between every two sections a sphere is inserted as an __articulation__.
 
 <p align="center">
   <img src="images/modules/morphology/articulated-sections.jpeg" width=800>
@@ -133,7 +141,10 @@ This mode can be set in the configuration file as follows:
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=articulated-sections
 ```
 
-### Progressive 
+## Progressive 
+
+This mode visualizes the progressive generation of the arbors from the soma. 
+
 <p align="center">
   <img src="images/modules/morphology/progressive.gif" width=500>
 </p>
@@ -144,7 +155,9 @@ This mode is only allowed from the GUI. It cannot be set in the configuration fi
 RENDER_NEURON_MORPHOLOGY_PROGRESSIVE=yes
 ```
 
-### Samples 
+## Samples 
+
+The morphology is drawn as a list of spheres, where every sphere represents a sample in the morphology.
 
 <p align="center">
   <img src="images/modules/morphology/samples.jpeg" width=800>
@@ -156,19 +169,27 @@ This mode can be set in the configuration file as follows:
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=samples
 ```
 
+## Dendrogram  
 
-### Dendrogram  
+This mode draw a three-dimensional dendrogram of the morphology. 
+
+<p align="center">
+  <img src="images/modules/morphology/dendrogram.jpeg" width=300>
+</p>
+
 ```python
 # Morphology reconstruction method
 MORPHOLOGY_RECONSTRUCTION_ALGORITHM=dendrogram
 ```
 
+# Morphology Reconstruction Parameters 
+
 ## Skeleton Style 
-+ Original 
-+ Tapered 
-+ Zigzag 
-+ Tapered Zigzag
-+ Straight 
++ __Original__ 
++ __Tapered__ 
++ __Zigzag__ 
++ __Tapered Zigzag__
++ __Straight__ 
 
 ### Original
 The morphology skeleton is drawn as loaded from the original file and no changes will be applied to it. 
