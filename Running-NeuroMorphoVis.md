@@ -2,14 +2,14 @@
 
 ## Linux 
 
-> __Note__ The following steps are tested on __Ubuntu__ and __RedHat__.  
+> **NOTE:** The following steps are tested on __Ubuntu__ and __RedHat__ only.  
 
 1. Open the directory where you downloaded and extracted your package.
 <p align="center">
 	<img src="images/installation/linux/install-linux-1.jpeg" width=800>
 </p>
 
-> __Note__ The package will be extracted in a directory whose name contains the version of Blender, for example, if users select installing _NeuroMorphoVis_ with Blender 2.80, the directory name will be ```neuromorphovis-blender-2.80```.
+> **NOTE:** The package will be extracted in a directory whose name contains the version of Blender, for example, if users select installing _NeuroMorphoVis_ with Blender 2.80, the directory name will be ```neuromorphovis-blender-2.80```.
 
 2. Afterwards, open the Blender directory ```blender-neuromorphovis```. 
 
@@ -82,5 +82,4 @@
 
 7. After loading the morphology, you can switch between the different toolboxes (or panels) to perform different operations on the morphology (analysis, visualization, rendering, meshing, etc...)  
 
-> **NOTE:** By default, the output directory will be set to your home directory, but you can change it from the **Output Options**. 
-
+> **NOTE:** By default, the output directory will be set to your home directory, but you can change it from the **Output Options**.
