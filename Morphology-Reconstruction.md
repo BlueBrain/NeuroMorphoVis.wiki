@@ -17,11 +17,7 @@ Neuronal branches are, in general, classified based on their types into
 
 <p align="center">
   <img src="images/modules/morphology/morphology-skeleton.jpg" width=600><br\>
-  <figcaption><center>A schematic view of a neuronal morphology skeleton.
-The arbors emanate from a cell body (soma), where each arbor is
-composed of a set of raw samples. Two connected sampled define
-a segment, and a set of segments between two branching points
-defines a section. Multiple connected sections define an arbor.</figcaption>
+  <figcaption><center>A schematic view of a neuronal morphology skeleton.</figcaption>
 </p>
 
  
