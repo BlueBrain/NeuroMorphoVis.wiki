@@ -59,8 +59,8 @@ A neuronal morphology has two distinct structures: a cell body (or soma) and arb
 The arbors emanate from a cell body (soma), where each arbor is composed of a set of raw samples. Two connected sampled define a segment, and a set of segments between two branching points defines a section. Multiple connected sections define an arbor.
 
 <p align="center">
-  <img src="images/modules/analysis/morphology-structure.jpeg" width=600>
-  <figcaption><br\> <center>A schematic view of a neuronal morphology skeleton.<br \>
+  <img src="images/modules/analysis/morphology-structure.jpeg" width=600><br \>
+  <figcaption><center>A schematic view of a neuronal morphology skeleton.
   </figcaption>
 </p>
 
