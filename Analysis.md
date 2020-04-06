@@ -65,12 +65,24 @@ The arbors emanate from a cell body (soma), where each arbor is composed of a se
 </p>
 
 ## Sample 
+A morphological sample is a point in the three-dimensional space that is digitally reconstructed by an operator from an optical micorscopy stack. 
+
+> __Note__ In similar contexts, the sample can be referred to as __point__.
 
 ## Segment 
+A morphological segment is a connection between two samples only. 
+
+> __Note__ In similar contexts, the segment can be referred to as __strand__.
 
 ## Section 
+A morphological section is a list of connected segments between two branching points. 
+
+> __Note__ In similar contexts, the section can be referred to as __branch__.
 
 ## Arbor 
+A morphological arbor is a list of connected branches starting from the soma and terminating at one or multiple leaf sections. It has a similar structure to acyclic graphs or trees.
+
+> __Note__ In similar contexts, the arbor can be referred to as __neurite__ or __tree__.
 
 ## Soma 
 
