@@ -143,17 +143,32 @@ The number of arbors (branches) that emanate directly from the soma. Each stem i
 </p>
 
 ## Number of Samples 
-The total number of samples (or digitized points) in the morphology or per arbor.
+The total number of samples (or digitized points) in the morphology or per arbor. The following neuron has 65 samples. 
+
+<p align="center">
+  <img src="images/modules/analysis/samples.jpeg" width=600>
+</p>
 
 ## Number of Segments 
-The total number of segments (or strands) in the morphology or per arbor. 
+The total number of segments (or strands) in the morphology or per arbor. The number of segment is simply less than the number of samples by one. 
 
+<p align="center">
+  <img src="images/modules/analysis/segments.jpeg" width=600>
+</p>
 
 ## Number of Sections 
-The total number of sections (or branches) in the morphology or per arbor. 
+The total number of sections (or branches) in the morphology or per arbor. The following neuron has seven sections. 
+
+<p align="center">
+  <img src="images/modules/analysis/sections.jpeg" width=600>
+</p>
 
 ## Number of Bifurcations 
-The total number of bifurcations (or sections with two children) in the morphology or per arbor.
+The total number of bifurcations (or sections with two children) in the morphology or per arbor. The following neuron has only two bifurcations.
+
+<p align="center">
+  <img src="images/modules/analysis/sections.jpeg" width=600>
+</p>
 
 ## Number of Trifurcations 
 The total number of trifurcations (or sections with three children) in the morphology or per arbor. Trifurcations are not common, but they exist in some morphologies.  
