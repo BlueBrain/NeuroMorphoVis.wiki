@@ -56,7 +56,7 @@
 # Soma Kernels 
 
 ## Soma Radius (Reported) 
-The radius of the soma as reported in the morphology file.
+The radius of the soma as reported in the morphology file in μm.
 
 ## Soma Minimum Radius 
 The minimum radius of the soma as based on the reported profile points and the root samples of all the connected arbors (or stems).
@@ -68,10 +68,10 @@ The maximum radius of the soma as based on the reported profile points and the r
 The average radius of the soma as based on the reported profile points and the root samples of all the connected arbors (or stems).
 
 ## Soma Surface Area (Reported)
-The approximate surface area of the soma based on the reported radius in the morphology file in (μm²).
+The approximate surface area of the soma based on the reported radius in the morphology file in μm³.
 
 ## Soma Volume 
-The approximate volume of the soma based on the reported radius in the morphology file in (μm²).
+The approximate volume of the soma based on the reported radius in the morphology file in μm².
 
 ## Number of Profile Points 
 Number of profile points of the soma as reported in the morphology file.
@@ -83,7 +83,9 @@ We summarize the morphology bounding box by
 + __BBox PMin__: The pMin of the bounding box.
 + __BBox PMin__:The pMax of the bounding box.
 + __BBox Center__:The center of the bounding box.
-+ __BBox Bounds__:The dimensions of the bounding box
++ __BBox Bounds__:The dimensions of the bounding box.
+
+Note that the width, height, depth of the morphology bounds are computed along the X, Y and Z axes respectively.  
 
 ## Number of Stems 
 The number of arbors that emanate directly from the soma. Each stem is basically an independent subtree of branches. 
