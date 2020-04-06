@@ -79,6 +79,11 @@ Number of profile points of the soma as reported in the morphology file.
 # Branches Kernels 
 
 ## Morphology Bounding Box
+We summarize the morphology bounding box by 
++ __BBox PMin__: The pMin of the bounding box.
++ __BBox PMin__:The pMax of the bounding box.
++ __BBox Center__:The center of the bounding box.
++ __BBox Bounds__:The dimensions of the bounding box
 
 ## Number of Stems 
 The number of arbors that emanate directly from the soma. Each stem is basically an independent subtree of branches. 
@@ -213,5 +218,7 @@ The volume of the largest segment in the morphology.
 
 ## Average Segment Volume 
 The average segment volume in the morphology.
+
+> __Note__ We are adding new analysis functions to provide further analysis results on a continuous basis. If you have any questions, please contact us. 
 
 > __Note__ <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>The table of contents was generated automatically with markdown-toc.</a></i></small>
