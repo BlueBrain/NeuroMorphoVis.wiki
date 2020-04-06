@@ -53,6 +53,13 @@
   * [Maximum Segment Volume](#maximum-segment-volume)
   * [Average Segment Volume](#average-segment-volume)
 
+# Morphology Skeleton & Terminology 
+
+<p align="center">
+  <img src="images/modules/analysis/morphology-structure.jpeg" width=600>
+</p>
+
+
 # Soma Kernels 
 
 ## Soma Radius (Reported) 
