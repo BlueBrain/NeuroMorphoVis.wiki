@@ -55,23 +55,27 @@
 
 # Soma Kernels 
 
-## Soma Reported Radius 
+## Soma Radius (Reported) 
+The radius of the soma as reported in the morphology file.
 
 ## Soma Minimum Radius 
+The minimum radius of the soma as based on the reported profile points and the root samples of all the connected arbors (or stems).
 
 ## Soma Maximum Radius 
+The maximum radius of the soma as based on the reported profile points and the root samples of all the connected arbors (or stems).
 
 ## Soma Average Radius 
 
-## Soma Surface Area 
+## Soma Surface Area (Reported)
+The approximate surface area of the soma based on the reported radius in the morphology file in (μm²).
 
 ## Soma Volume 
+The approximate volume of the soma based on the reported radius in the morphology file in (μm²).
 
 ## Number of Profile Points 
+Number of profile points of the soma as reported in the morphology file.
 
 # Branches Kernels 
-
-## Number of Profile Points 
 
 ## Morphology Bounding Box
 
