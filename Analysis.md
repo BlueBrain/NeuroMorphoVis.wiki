@@ -87,6 +87,11 @@ Arbors are classified into __apical dendrites__, __basal dendrites__ and __axons
 
 # Soma Kernels 
 
+## Soma Centroid 
+The Cartesian center of the soma> This point is by default located at the origin, unless otherwise specified. 
+
+> __Note__ To avoid any mesh reconstruction artifact, __NeuroMorphoVis__ by default shifts any morphologies that are not centered at the origin back to the origin.  
+
 ## Soma Radius (Reported) 
 The radius of the soma as reported in the morphology file in μm.
 
