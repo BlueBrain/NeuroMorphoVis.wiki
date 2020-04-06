@@ -60,7 +60,7 @@ The arbors emanate from a cell body (soma), where each arbor is composed of a se
 
 <p align="center">
   <img src="images/modules/analysis/morphology-structure.jpeg" width=600>
-  <figcaption><center>A schematic view of a neuronal morphology skeleton.<br \>
+  <figcaption><br\> <center>A schematic view of a neuronal morphology skeleton.<br \>
   </figcaption>
 </p>
 
