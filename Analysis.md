@@ -1,20 +1,27 @@
 # Overview 
 
+- [Morphology Skeleton & Terminology](#morphology-skeleton---terminology)
+  * [Sample](#sample)
+  * [Segment](#segment)
+  * [Section](#section)
+  * [Arbor](#arbor)
 - [Soma Kernels](#soma-kernels)
-  * [Soma Reported Radius](#soma-reported-radius)
+  * [Soma Centroid](#soma-centroid)
+  * [Soma Radius (Reported)](#soma-radius--reported-)
   * [Soma Minimum Radius](#soma-minimum-radius)
   * [Soma Maximum Radius](#soma-maximum-radius)
   * [Soma Average Radius](#soma-average-radius)
-  * [Soma Surface Area](#soma-surface-area)
+  * [Soma Surface Area (Reported)](#soma-surface-area--reported-)
   * [Soma Volume](#soma-volume)
   * [Number of Profile Points](#number-of-profile-points)
 - [Branches Kernels](#branches-kernels)
-  * [Number of Profile Points](#number-of-profile-points-1)
   * [Morphology Bounding Box](#morphology-bounding-box)
   * [Number of Stems](#number-of-stems)
+  * [Number of Samples](#number-of-samples)
+  * [Number of Segments](#number-of-segments)
+  * [Number of Sections](#number-of-sections)
   * [Number of Bifurcations](#number-of-bifurcations)
   * [Number of Trifurcations](#number-of-trifurcations)
-  * [Branch Type](#branch-type)
   * [Apical Dendrites](#apical-dendrites)
   * [Basal Dendrites](#basal-dendrites)
   * [Axons](#axons)
@@ -22,14 +29,16 @@
   * [Number of Tips (Terminal Tips)](#number-of-tips--terminal-tips-)
   * [Maximum Branching Order](#maximum-branching-order)
   * [Maximum Path Distance](#maximum-path-distance)
-  * [Number of Samples per Section](#number-of-samples-per-section)
+  * [Minimum Number of Samples per Section](#minimum-number-of-samples-per-section)
+  * [Maximum Number of Samples per Section](#maximum-number-of-samples-per-section)
+  * [Average Number of Samples per Section](#average-number-of-samples-per-section)
   * [Minimum Sample Radius](#minimum-sample-radius)
   * [Maximum Sample Radius](#maximum-sample-radius)
   * [Average Sample Radius](#average-sample-radius)
   * [Number of Zero-radius Samples](#number-of-zero-radius-samples)
   * [Local Bifurcation Angles](#local-bifurcation-angles)
   * [Global Bifurcation Angles](#global-bifurcation-angles)
-  * [Total Morphology Length](#total-morphology-length)
+  * [Length](#length)
   * [Minimum Section Length](#minimum-section-length)
   * [Maximum Section Length](#maximum-section-length)
   * [Average Section Lenght](#average-section-lenght)
@@ -90,7 +99,7 @@ Arbors are classified into __apical dendrites__, __basal dendrites__ and __axons
 ## Soma Centroid 
 The Cartesian center of the soma> This point is by default located at the origin, unless otherwise specified. 
 
-> __Note__ To avoid any mesh reconstruction artifact, __NeuroMorphoVis__ by default shifts any morphologies that are not centered at the origin back to the origin.  
+> __Note__ To avoid any mesh reconstruction artifacts, _NeuroMorphoVis_ by default shifts any morphologies that are not centered at the origin back to the origin.  
 
 ## Soma Radius (Reported) 
 The radius of the soma as reported in the morphology file in μm.
@@ -113,7 +122,9 @@ The approximate volume of the soma based on the reported radius in the morpholog
 ## Number of Profile Points 
 Number of profile points of the soma as reported in the morphology file.
 
-# Branches Kernels 
+# Branches Kernels
+
+THe branching kernels are applied __recursively__ on the entire morphology skeleton, but some of thre results are reported for the __morphology__ and __per arbor__.
 
 ## Morphology Bounding Box
 We summarize the morphology bounding box by 
@@ -125,138 +136,164 @@ We summarize the morphology bounding box by
 Note that the width, height, depth of the morphology bounds are computed along the X, Y and Z axes respectively.  
 
 ## Number of Stems 
-The number of arbors that emanate directly from the soma. Each stem is basically an independent subtree of branches. 
+The number of arbors (branches) that emanate directly from the soma. Each stem is basically an independent subtree of branches. For example, the morphology shown in the following image has __seven__ stems.
+
+<p align="center">
+  <img src="images/modules/analysis/stems.jpeg" width=600>
+</p>
+
+## Number of Samples 
+The total number of samples (or digitized points) in the morphology or per arbor.
+
+## Number of Segments 
+The total number of segments (or strands) in the morphology or per arbor. 
+
 
 ## Number of Sections 
-The total number of sections (or branches) in the morphology. 
+The total number of sections (or branches) in the morphology or per arbor. 
 
 ## Number of Bifurcations 
-The total number of bifurcations in the morphology.
+The total number of bifurcations (or sections with two children) in the morphology or per arbor.
 
 ## Number of Trifurcations 
-The total number of trifurcations (or sections with three children) in the morphology. 
-
-## Branch Type 
+The total number of trifurcations (or sections with three children) in the morphology or per arbor. Trifurcations are not common, but they exist in some morphologies.  
 
 ## Apical Dendrites 
-The total number of apical dendrites in the morphology. Normally, an excitatory neuronal morphology has a single apical dendrite, but we explicitly added this parameter in case the morphology has more than one. 
+The total number of apical dendrites in the morphology. Normally, an excitatory neuronal morphology has a single apical dendrite, but we explicitly added this parameter in case the morphology has more than one. The following neuron has an apical dendrite colored in green. 
+
+<p align="center">
+  <img src="images/modules/analysis/stems.jpeg" width=600>
+</p>
 
 ## Basal Dendrites 
-The total number of basal dendrites in the morphology.
+The total number of basal dendrites in the morphology. The following neuron has six basal dendrites colored in red. 
+
+<p align="center">
+  <img src="images/modules/analysis/stems.jpeg" width=600>
+</p>
 
 ## Axons
-The total number of axons in the morphology. Normally, a neuronal morphology has a single axon, but we explicitly added this parameter in case the morphology has more than one or has no axons reconstructed. 
+The total number of axons in the morphology. Normally, a neuronal morphology has a single axon, but we explicitly added this parameter in case the morphology has more than one or has no axon reconstructed. The following neuron has an axon colored in blue.  
+
+<p align="center">
+  <img src="images/modules/analysis/stems.jpeg" width=600>
+</p>
 
 ## Number of Neurites (Arbors)
-The total number of the arbors (independent trees) in the morphology whether connected to the soma or not'
+The total number of the arbors (independent trees) in the morphology whether connected to the soma or not. This is the sum of the apical dendrites, basal dendrites and axons in the morphology. The following neuron has eight arbors. 
+
+<p align="center">
+  <img src="images/modules/analysis/stems.jpeg" width=600>
+</p>
 
 ## Number of Tips (Terminal Tips)
-The total number number of terminal tips in the morphology. 
+The total number number of terminal tips (samples terminating leaf nodes in the graph) in the morphology or per arbor. The following neuron has 13 terminal tips.
+
+<p align="center">
+  <img src="images/modules/analysis/stems.jpeg" width=600>
+</p>
 
 ## Maximum Branching Order 
-The maximum branching order of all the arbors in the morphology. 
+The maximum branching order of all the arbors in the morphology or per arbor. 
 
 ## Maximum Path Distance 
 The maximum distance along an arbor from its root sample to its most far leaf in the morphology. 
 
-## Number of Samples 
-The total number of samples (or digitized points) in the morphology.
-
 ## Minimum Number of Samples per Section
-The lowest number of samples a section has.
+The lowest number of samples a section has in the morphology or per arbor.
 
 ## Maximum Number of Samples per Section
-The largest number of samples a section has.
+The largest number of samples a section has in the morphology or per arbor.
 
 ## Average Number of Samples per Section
-The average number of samples a section has.
+The average number of samples a section has in the morphology or per arbor.
 
 ## Minimum Sample Radius 
-The radius of the smallest sample in the morphology.
+The radius of the smallest sample in the morphology or per arbor.
 
 ## Maximum Sample Radius 
-The radius of the largest sample in the morphology.
+The radius of the largest sample in the morphology or per arbor.
 
 ## Average Sample Radius 
-The avaerage radius of all the samples sample in the morphology.
+The avaerage radius of all the samples sample in the morphology or per arbor.
 
 ## Number of Zero-radius Samples 
-The total number of zero-radii samples (epsilon value 1e-3 or 1 nm) in the morphology.
+The total number of zero-radii samples (epsilon value 1e-3 or 1 nm) in the morphology or per arbor.
 
 ## Local Bifurcation Angles 
-The local bifurcation angle is computed from the first two samples along the section. 
+The local bifurcation angle is computed from the first two samples along the section. We compute the minimum, maximum and average local bifurcation angles in the morphology or per arbor.
 
 ## Global Bifurcation Angles
-The global bifurcation angle is computed from the first and last samples of the section.
+The global bifurcation angle is computed from the first and last samples of the section. We compute the minimum, maximum and average global bifurcation angles in the morphology or per arbor.
 
-## Total Morphology Length 
-The total length of the morophology branches.
+## Length 
+The total length of the sections in the morphology or per arbor.
 
 ## Minimum Section Length 
-The length of the shortest section in the morphology.
+The length of the shortest section in the morphology or per arbor.
 
 ## Maximum Section Length 
-The length of the longest section in the morphology.
+The length of the longest section in the morphology or per arbor.
 
 ## Average Section Lenght 
-The average section length in the morphology.
+The average section length in the morphology or per arbor.
 
 ## Number of Short Sections 
-The total number of short sections (length is smaller than the sum of the radii of the terminal samples).
+The total number of short sections (length is smaller than the sum of the radii of the terminal samples). These short sections are causing artifacts in the mesh reconstruction process, so it is better to handle them before creating any meshes. 
 
 ## Minimum Segment Length 
-The length of the shortest segment in the morphology.
+The length of the shortest segment in the morphology or per arbor.
 
 ## Maximum Segment Length 
-The length of the longest segment in the morphology.
+The length of the longest segment in the morphology or per arbor.
 
 ## Average Segment Lenght
-The average segment length in the morphology.
+The average segment length in the morphology or per arbor.
 
 ## Number of Zero-length Segments 
-The total number of zero-length segments (or duplicate samples).
+The total number of zero-length segments (or duplicate samples) or per arbor.
 
 ## Total Morphology Surface Area 
-The surface area of the morphology.
+The surface area of the morphology or per arbor.
 
 ## Minimum Section Surface Area  
-The surface area of the smallest section in the morphology.
+The surface area of the smallest section in the morphology or per arbor.
 
 ## Maximum Section Surface Area 
-The surface area of the largest section in the morphology.
+The surface area of the largest section in the morphology or per arbor.
 
 ## Average Section Surface Area  
-The average section surface area in the morphology.
+The average section surface area in the morphology or per arbor.
 
 ## Minimum Segment Surface Area  
-The surface area of the smallest segment in the morphology.
+The surface area of the smallest segment in the morphology or per arbor.
 
 ## Maximum Segment Surface Area 
-The surface area of the largest segment in the morphology.
+The surface area of the largest segment in the morphology or per arbor.
 
 ## Average Segment Surface Area  
-The average segment surface area in the morphology.
+The average segment surface area in the morphology or per arbor.
 
 ## Total Morphology Volume 
-The volume of the morphology.
+The volume of the morphology or per arbor.
 
 ## Minimum Section Volume  
-The volume of the smallest section in the morphology.
+The volume of the smallest section in the morphology or per arbor.
 
 ## Maximum Section Volume 
-The volume of the largest section in the morphology.
+The volume of the largest section in the morphology or per arbor.
 
 ## Average Section Volume  
-The average section volume in the morphology.
+The average section volume in the morphology or per arbor.
 
 ## Minimum Segment Volume
-The volume of the smallest segment in the morphology.
+The volume of the smallest segment in the morphology or per arbor.
 
 ## Maximum Segment Volume  
-The volume of the largest segment in the morphology.
+The volume of the largest segment in the morphology or per arbor.
 
 ## Average Segment Volume 
-The average segment volume in the morphology.
+The average segment volume in the morphology or per arbor.
 
 > __Note__ We are adding new analysis functions to provide further analysis results on a continuous basis. If you have any questions, please contact us. 
 
