@@ -131,7 +131,7 @@ This algorithm is capable of handling highly complex branching scenarios avoidin
 </p>
 
 <p align="center">
-  <img src="images/modules/meshes/mesh-meta-ball.jpeg" width=600>
+  <img src="images/modules/meshes/mesh_meta_balls.jpeg" width=700>
 </p>
 
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/MetaBalls-Meshing).
@@ -141,6 +141,16 @@ This technique can be set in the configuration file as follows:
 # Meshing technique
 MESHING_TECHNIQUE=meta-balls
 ```
+
+Normally, meshes created with the __MetaBalls__ algorithm have high polygon counts and bumpy effects. Therefore, it is advisable to use the tessellation option to reduce the number of polygons in the final mesh and remove these bumps. This is shown in the following comparison.
+
+<p align="center">
+  <img src="images/modules/meshes/meta_original.jpeg" width=700>
+</p>
+
+<p align="center">
+  <img src="images/modules/meshes/meta_simplified.jpeg" width=700>
+</p>
 
 # Colors and Materials Options 
 Users can assign multipl shaders or materials to the different compartments of the mesh. This includes:
@@ -325,7 +335,12 @@ Every mesh object is independent and can be exported as an individual mesh. This
 </p>
 
 ## Tessellation 
-We added an option to allow controlling the tessellation level of the mesh in case the mesh has too many polygons. If checked, this option will apply a tessellation modifier on the mesh to reduce the number of polygons in the mesh. To contro the tessellation, you can select the tessellation factor from the __Factor__ slider. The acceptable range of this parameter is 0.99 and 0.001. 
+We added an option to allow controlling the tessellation level of the mesh in case the mesh has too many polygons. If checked, this option will apply a tessellation modifier on the mesh to reduce the number of polygons in the mesh. To contro the tessellation, you can select the tessellation factor from the __Factor__ slider. The acceptable range of this parameter is 0.99 and 0.1. 
+
+<p align="center">
+  <img src="images/modules/meshes/decimation_comparison.jpeg" width=600>
+</p>
+
 
 # Spines Options
 Users can integrate spines along the mesh surface. 
