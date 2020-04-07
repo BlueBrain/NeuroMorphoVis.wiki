@@ -1,3 +1,35 @@
+## Table of Contents 
+
+- [Mesh Reconstruction Panel](#mesh-reconstruction-panel)
+  * [Panel Description](#panel-description)
+  * [User Interface](#user-interface)
+- [Reconstruction Methods](#reconstruction-methods)
+  * [Piecewise Watertight Meshing](#piecewise-watertight-meshing)
+  * [Skinning-based Meshing](#skinning-based-meshing)
+  * [Union Operator-based Meshing](#union-operator-based-meshing)
+  * [MetaBalls Meshing](#metaballs-meshing)
+- [Colors and Materials Options](#colors-and-materials-options)
+- [Meshing Options](#meshing-options)
+  * [Soma Reconstruction Method](#soma-reconstruction-method)
+  * [Edges](#edges)
+  * [Surface Roughness](#surface-roughness)
+  * [Soma Connectivity to Arbors](#soma-connectivity-to-arbors)
+  * [Skeleton Objectes Connectivity](#skeleton-objectes-connectivity)
+  * [Tessellation](#tessellation)
+- [Spines Options](#spines-options)
+  * [Source](#source)
+  * [Quality](#quality)
+  * [Percentage](#percentage)
+- [Rendering Options](#rendering-options)
+  * [Rendering View](#rendering-view)
+    + [Wide Shot](#wide-shot)
+    + [Mid Shot](#mid-shot)
+    + [Close Up](#close-up)
+    + [Rendering Resolution](#rendering-resolution)
+  * [Rendering Animation](#rendering-animation)
+  * [Mesh Export Options](#mesh-export-options)
+  * [References](#references)
+
 # Mesh Reconstruction Panel
 This panel gives access to the parameters of the __Meshing__ toolbox. This toolbox is used to reconstruct [polygonal mesh models](https://en.wikipedia.org/wiki/Polygon_mesh) - a collection of vertices, edges and faces that represent the shape of a polyhedral object in the three-dimensional space - that reflect the membrane surface of the neurons from their morphological skeletons.
 
@@ -108,9 +140,17 @@ MESHING_TECHNIQUE=meta-balls
 ```
 
 # Colors and Materials Options 
-Users can assign different shaders or materials to the mesh. All available shaders in _NeuroMorphoVis_ are demonstrated in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Colors-&-Materials).
+Users can assign different shaders or materials to the mesh. This includes:
 
-Depending on the meshing technique, users can either assign different colors to the different components (soma, axon, apical dendrite, basal dendrites and spines) of the mesh or use a homogeneous color to be applied to the entire mesh. This option is available only for the __Piecewise Watertight__, __Skinning__ or __Union__ meshing techniques.
++ __Soma Color__
++ __Axon Color__
++ __Basal Dendrites Color__
++ __Apical Dendrite Color__
++ __Spines Color__ (optional if the spines are generated)
+
+All available shaders in _NeuroMorphoVis_ are demonstrated in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Colors-&-Materials).
+
+Depending on the meshing technique, users can either assign different colors to the different components (soma, axon, apical dendrite, basal dendrites and spines) of the mesh or use a homogeneous color to be applied to the entire mesh.
 
 <p align="center">
   <img src="images/modules/meshes/colors.png" width=400>
@@ -141,6 +181,52 @@ In this case, this unique color can be set in the configuration file from the ``
 # Soma RGB color in the form of normalized 'R_G_B' tuple
 SOMA_COLOR='1.0_1.0_0.0'
 ```
+
+# Meshing Options 
+
+## Soma Reconstruction Method
+
++ __Meta Balls__
++ __Soft Body__
+
+
+## Edges 
+++ __Sharp__
++ __Curvy__
+
+## Surface Roughness 
+
++ __Smooth__
++ __Rough__ 
+
+## Soma Connectivity to Arbors
+
++ __Connected__
++ __Disconnected__
+
+## Skeleton Objectes Connectivity
+
++ __Connected__
++ __Disconnected__
+
+## Tessellation 
+
+__Factor__
+
+# Spines Options
+
+## Source 
+
++ __Ignore__
++ __Random__
++ __Circuit__
+
+## Quality 
+
++ __High__
++ __Low__
+
+## Percentage 
 
 # Rendering Options 
 
