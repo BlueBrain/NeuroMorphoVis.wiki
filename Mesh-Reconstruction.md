@@ -187,10 +187,18 @@ SOMA_COLOR='1.0_1.0_0.0'
 ## Soma Reconstruction Method
 
 + __MetaBalls__
-The soma surface is generated with the MetaBalls algorithm. This approach is almost instantaneous. 
+The soma surface is generated with the MetaBalls algorithm. This approach is almost instantaneous.
+
+<p align="center">
+  <img src="images/modules/meshes/soma_meta.jpeg" width=400>
+</p>
 
 + __SoftBody__
 The soma surface is generated with the SoftBody simulation. This approach is a little bit time consuming. It might take few seconds to reconstruct the soma depending on the complexity of the arborization. 
+
+<p align="center">
+  <img src="images/modules/meshes/soma_softbody.jpeg" width=400>
+</p>
 
 ## Edges 
 + __Sharp__ 
