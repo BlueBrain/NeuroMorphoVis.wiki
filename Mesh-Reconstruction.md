@@ -15,18 +15,28 @@ When all the meshing parameters are set, a neuronal mesh can be reconstructed by
 </p>
 
 # Reconstruction Methods
-The current version of _NeuroMorphoVis_ supports four different meshing algorithms: 
+The current version of _NeuroMorphoVis_ implements four different meshing algorithms: 
 1. Piecewise Watertight Meshing
 2. Skinning-based Meshing 
 3. Union-operator-based Meshing 
 4. MetaBalls Meshing   
+
+<p align="center">
+  <img src="images/modules/meshes/meshing_comparison.jpeg" width=800><br \>
+  <figcaption><center> A side-by-side comparison between the meshing techniques implemented in NeuroMorphoVis. From left to right: piecewise watertight meshing, skinning-based meshing, union-operator-based meshing and meta-balls meshing. Notice the differences at the branching points and along the soma connection with the branches.  
+  </figcaption>
+</p>
 
 ## Piecewise Watertight Meshing
 The piecewise wateright meshing is proposed by [Abdellah et al, 2017](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1788-4). This method reconstructs a single mesh object that is composed of a set of watertight meshes, each corresponding to an individual component in the original morphology skeleton. For example, breadth-first traversal is used to connect and construct primary sections along each arbor in the form of tubes. These tubes are converted into watertight meshes that by definition have non-manifold edges or vertices. The grouping of the reconstructed meshes results in the final mesh object that is not watertight per se, but rather piecewise-watertight.  
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Piecewise-Watertight-Meshing).
 
 <p align="center">
-  <img src="images/modules/meshes/mesh-piecewise-watertight.jpeg" width=800>
+  <img src="images/modules/meshes/mesh_piecewise.jpeg" width=600>
+</p>
+
+<p align="center">
+  <img src="images/modules/meshes/mesh-piecewise-watertight.jpeg" width=600>
 </p>
 
 This technique can be set in the configuration file as follows:
@@ -38,7 +48,11 @@ MESHING_TECHNIQUE=piecewise-watertight
 ## Skinning-based Meshing
 
 <p align="center">
-  <img src="images/modules/meshes/mesh-skin.jpeg" width=800>
+  <img src="images/modules/meshes/mesh_skin.jpeg" width=600>
+</p>
+
+<p align="center">
+  <img src="images/modules/meshes/mesh-skin.jpeg" width=600>
 </p>
 
 <p align="center">
@@ -58,6 +72,11 @@ MESHING_TECHNIQUE=skinning
 The union-operaator-based meshing is similar to the piecewise watertight meshing technique. This approach uses union operators to merge the different meshes into a single object without being intersecting.  
 
 The following rendering shows a comparison between two meshes reconstructed with the piecewise-watertight and union-operator techniques. Notice how the overlapping between the different sections in the first technique is resolved by the applying the union operators to each two connected components in the mesh produced by the piecewise watertight meshing.  
+
+<p align="center">
+  <img src="images/modules/meshes/mesh_union.jpeg" width=600>
+</p>
+
 <p align="center">
   <img src="images/modules/meshes/mesh-union-comparison.jpeg" width=800>
 </p> 
@@ -71,8 +90,13 @@ MESHING_TECHNIQUE=union
 ```
 
 ## MetaBalls Meshing 
+
 <p align="center">
-  <img src="images/modules/meshes/mesh-meta-ball.jpeg" width=800>
+  <img src="images/modules/meshes/mesh_meta.jpeg" width=600>
+</p>
+
+<p align="center">
+  <img src="images/modules/meshes/mesh-meta-ball.jpeg" width=600>
 </p>
 
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/MetaBalls-Meshing).
@@ -183,7 +207,6 @@ _NeuroMorphoVis_ has support to set the resolution of the rendered images either
 <p align="center">
   <img src="images/modules/meshes/rendering-scales.jpeg" width=800>
   <figcaption><center>Rendering the same mesh to scale with multiple scale factors of 1.0, 2.0 and 4.0.</figcaption>
-  
 </p>
 
 ## Rendering Animation 
