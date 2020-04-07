@@ -330,6 +330,12 @@ Use low quality spines. This option is recommended for overall views of the neur
 
 # Rendering Options 
 
+## Shading
+
+<p align="center">
+  <img src="images/modules/meshes/mesh_rendering.jpeg" width=800>
+</p>
+
 ## Rendering View
 
 Similar to rendering morphologies, users can render the following view of the mesh:
