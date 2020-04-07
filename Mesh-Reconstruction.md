@@ -186,51 +186,86 @@ SOMA_COLOR='1.0_1.0_0.0'
 
 ## Soma Reconstruction Method
 
-+ __MetaBalls__
+### __MetaBalls__
 The soma surface is generated with the MetaBalls algorithm. This approach is almost instantaneous.
 
 <p align="center">
   <img src="images/modules/meshes/soma_meta.jpeg" width=400>
 </p>
 
-+ __SoftBody__
+This option can be set in the configuration file as follows:
+```python 
+# Soma method
+SOMA_METHOD=meta-balls
+```
+
+## __SoftBody__
 The soma surface is generated with the SoftBody simulation. This approach is a little bit time consuming. It might take few seconds to reconstruct the soma depending on the complexity of the arborization. 
 
 <p align="center">
   <img src="images/modules/meshes/soma_softbody.jpeg" width=400>
 </p>
 
+This option can be set in the configuration file as follows:
+```python 
+# Soma method
+SOMA_METHOD=soft-body
+```
+
 ## Edges 
-+ __Sharp__ 
+### __Sharp__ 
 The edges between the segments are sharp like a piece-wise linear function.
 
 <p align="center">
   <img src="images/modules/meshes/mesh_sharp.jpeg" width=400>
 </p>
 
-+ __Curvy__
+This option can be set in the configuration file as follows:
+```python 
+# Edges
+EDGES=hard
+```
+
+### __Curvy__
 The edges along each branch are smoothed to look curvy. 
 
 <p align="center">
   <img src="images/modules/meshes/mesh_curvy.jpeg" width=400>
 </p>
 
+This option can be set in the configuration file as follows:
+```python 
+# Edges
+EDGES=smooth
+```
+
 ## Surface Roughness 
 
-+ __Smooth__
+### __Smooth__
 The surface of the mesh is clean.
 
 <p align="center">
   <img src="images/modules/meshes/mesh_curvy.jpeg" width=400>
 </p>
 
-+ __Rough__ 
+This option can be set in the configuration file as follows:
+```python 
+# Surface
+SURFACE=smooth
+```
+
+### __Rough__ 
 The surface of the mesh has perturbations to reflect neurons reconstructed from electron microscopy (EM) stacks. This option is only valid when the __Curvy__ edges option is selected. 
 
 <p align="center">
   <img src="images/modules/meshes/mesh_rough.jpeg" width=400>
 </p>
 
+This option can be set in the configuration file as follows:
+```python 
+# Surface
+SURFACE=rough
+```
 
 ## Soma Connectivity to Arbors
 
@@ -277,6 +312,10 @@ Ignore adding spines.
 
 + __Random__
 Add random spines if the neuron is not loaded from a circuit to be able to detect the pre-post synaptic connectivity with other cells. Users can control the quantity of the spines from the __Percentage__ slider. 
+
+<p align="center">
+  <img src="images/modules/meshes/mesh_spines.jpeg" width=400>
+</p>
 
 + __Circuit__
 If a neuron is loaded from a BBP circuit, then users can get the locations of the actual spines that are reported in the circuit. This option will not appear in the GUI if the neuron is not loaded with a specific GID from a specific circuit. 
