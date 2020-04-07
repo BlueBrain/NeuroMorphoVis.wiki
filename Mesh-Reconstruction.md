@@ -237,16 +237,32 @@ The surface of the mesh has perturbations to reflect neurons reconstructed from 
 + __Connected__
 The soma mesh is connected to arbors to in a continuous form. With this approach, there are no artifacts along the connections between the soma and the arbors. 
 
+<p align="center">
+  <img src="images/modules/meshes/mesh_connected_soma.jpeg" width=400>
+</p>
+
 + __Disconnected__
-The soma mesh is actually disconnected from the arbors, but logically added at the center. Users might notice some minor artifacts between the soma and the arbors.  
+The soma mesh is actually disconnected from the arbors, but logically added at the center. Users might notice some minor artifacts between the soma and the arbors. Notice the connection between the apical dendrite in green and the soma in yellow in the following image. Compare this to the previous one. 
+
+<p align="center">
+  <img src="images/modules/meshes/mesh_disconnected_soma.jpeg" width=400>
+</p>
 
 ## Skeleton Objectes Connectivity
 
 + __Connected__
 All the different mesh objects are connected or joint together with a joint operation. 
 
+<p align="center">
+  <img src="images/modules/meshes/objects_connected.jpeg" width=400>
+</p>
+
 + __Disconnected__
 Every mesh object is independent and can be exported as an individual mesh. This option is used to tag the different compartments of the neuron in other applications.
+
+<p align="center">
+  <img src="images/modules/meshes/disconnected_objects.jpeg" width=400>
+</p>
 
 ## Tessellation 
 We added an option to allow controlling the tessellation level of the mesh in case the mesh has too many polygons. If checked, this option will apply a tessellation modifier on the mesh to reduce the number of polygons in the mesh. To contro the tessellation, you can select the tessellation factor from the __Factor__ slider. The acceptable range of this parameter is 0.99 and 0.001. 
