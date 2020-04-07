@@ -140,7 +140,7 @@ MESHING_TECHNIQUE=meta-balls
 ```
 
 # Colors and Materials Options 
-Users can assign different shaders or materials to the mesh. This includes:
+Users can assign multipl shaders or materials to the different compartments of the mesh. This includes:
 
 + __Soma Color__
 + __Axon Color__
@@ -149,6 +149,11 @@ Users can assign different shaders or materials to the mesh. This includes:
 + __Spines Color__ (optional if the spines are generated)
 
 All available shaders in _NeuroMorphoVis_ are demonstrated in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Colors-&-Materials).
+
+<p align="center">
+  <img src="images/modules/meshes/mesh_rendering.jpeg" width=800>
+</p>
+
 
 Depending on the meshing technique, users can either assign different colors to the different components (soma, axon, apical dendrite, basal dendrites and spines) of the mesh or use a homogeneous color to be applied to the entire mesh.
 
@@ -182,11 +187,15 @@ In this case, this unique color can be set in the configuration file from the ``
 SOMA_COLOR='1.0_1.0_0.0'
 ```
 
+
 # Meshing Options 
 
 ## Soma Reconstruction Method
 
-### __MetaBalls__
++ __MetaBalls__
++ __SoftBody__ 
+
+### MetaBalls
 The soma surface is generated with the MetaBalls algorithm. This approach is almost instantaneous.
 
 <p align="center">
@@ -199,7 +208,7 @@ This option can be set in the configuration file as follows:
 SOMA_METHOD=meta-balls
 ```
 
-## __SoftBody__
+## SoftBody
 The soma surface is generated with the SoftBody simulation. This approach is a little bit time consuming. It might take few seconds to reconstruct the soma depending on the complexity of the arborization. 
 
 <p align="center">
@@ -329,12 +338,6 @@ Use high quality spines. This option is only recommended for high quality media 
 Use low quality spines. This option is recommended for overall views of the neuron from a far away distance. 
 
 # Rendering Options 
-
-## Shading
-
-<p align="center">
-  <img src="images/modules/meshes/mesh_rendering.jpeg" width=800>
-</p>
 
 ## Rendering View
 
