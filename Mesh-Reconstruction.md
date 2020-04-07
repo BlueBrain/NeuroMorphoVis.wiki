@@ -422,7 +422,7 @@ _NeuroMorphoVis_ has support to set the resolution of the rendered images either
 _NeuroMorphoVis_ can render __360__ sequences for the reconstructed meshes. 
 
 <p align="center">
-  <img src="images/modules/meshes/mesh_360_1.gif" width=400>
+  <img src="images/modules/meshes/360.gif" width=400>
 </p>
 
 This option can be set in the configuration file as follows:
