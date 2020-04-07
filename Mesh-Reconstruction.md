@@ -222,6 +222,10 @@ SOMA_METHOD=soft-body
 ```
 
 ## Edges 
+
++ __Sharp__ 
++ __Curvy__
+
 ### __Sharp__ 
 The edges between the segments are sharp like a piece-wise linear function.
 
@@ -249,6 +253,9 @@ EDGES=smooth
 ```
 
 ## Surface Roughness 
+
++ __Smooth__
++ __Rough__
 
 ### __Smooth__
 The surface of the mesh is clean.
@@ -279,13 +286,16 @@ SURFACE=rough
 ## Soma Connectivity to Arbors
 
 + __Connected__
++ __Disconnected__
+
+### __Connected__
 The soma mesh is connected to arbors to in a continuous form. With this approach, there are no artifacts along the connections between the soma and the arbors. 
 
 <p align="center">
   <img src="images/modules/meshes/mesh_connected_soma.jpeg" width=400>
 </p>
 
-+ __Disconnected__
+### __Disconnected__
 The soma mesh is actually disconnected from the arbors, but logically added at the center. Users might notice some minor artifacts between the soma and the arbors. Notice the connection between the apical dendrite in green and the soma in yellow in the following image. Compare this to the previous one. 
 
 <p align="center">
@@ -295,13 +305,16 @@ The soma mesh is actually disconnected from the arbors, but logically added at t
 ## Skeleton Objectes Connectivity
 
 + __Connected__
++ __Disconnected__
+
+### __Connected__
 All the different mesh objects are connected or joint together with a joint operation. 
 
 <p align="center">
   <img src="images/modules/meshes/objects_connected.jpeg" width=400>
 </p>
 
-+ __Disconnected__
+### __Disconnected__
 Every mesh object is independent and can be exported as an individual mesh. This option is used to tag the different compartments of the neuron in other applications.
 
 <p align="center">
@@ -342,9 +355,9 @@ Use low quality spines. This option is recommended for overall views of the neur
 ## Rendering View
 
 Similar to rendering morphologies, users can render the following view of the mesh:
-+ Wide Shot
-+ Mid Shot
-+ Close Up
++ __Wide Shot__
++ __Mid Shot__
++ __Close Up__
 
 To understand the difference between the different shots in general, you can refer to this [artlcie](https://www.bhphotovideo.com/explora/video/tips-and-solutions/filmmaking-101-camera-shot-types). 
 
