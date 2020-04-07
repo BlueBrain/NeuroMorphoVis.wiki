@@ -186,47 +186,67 @@ SOMA_COLOR='1.0_1.0_0.0'
 
 ## Soma Reconstruction Method
 
-+ __Meta Balls__
-+ __Soft Body__
++ __MetaBalls__
+The soma surface is generated with the MetaBalls algorithm. This approach is almost instantaneous. 
 
++ __SoftBody__
+The soma surface is generated with the SoftBody simulation. This approach is a little bit time consuming. It might take few seconds to reconstruct the soma depending on the complexity of the arborization. 
 
 ## Edges 
-++ __Sharp__
++ __Sharp__ 
+The edges between the segments are sharp like a piece-wise linear function.
+
 + __Curvy__
+The edges along each branch are smoothed to look curvy. 
 
 ## Surface Roughness 
 
 + __Smooth__
+The surface of the mesh is clean.
+
 + __Rough__ 
+The surface of the mesh has perturbations to reflect neurons reconstructed from electron microscopy (EM) stacks.
 
 ## Soma Connectivity to Arbors
 
 + __Connected__
+The soma mesh is connected to arbors to in a continuous form. With this approach, there are no artifacts along the connections between the soma and the arbors. 
+
 + __Disconnected__
+The soma mesh is actually disconnected from the arbors, but logically added at the center. Users might notice some minor artifacts between the soma and the arbors.  
 
 ## Skeleton Objectes Connectivity
 
 + __Connected__
+All the different mesh objects are connected or joint together with a joint operation. 
+
 + __Disconnected__
+Every mesh object is independent and can be exported as an individual mesh. This option is used to tag the different compartments of the neuron in other applications.
 
 ## Tessellation 
-
-__Factor__
+We added an option to allow controlling the tessellation level of the mesh in case the mesh has too many polygons. If checked, this option will apply a tessellation modifier on the mesh to reduce the number of polygons in the mesh. To contro the tessellation, you can select the tessellation factor from the __Factor__ slider. The acceptable range of this parameter is 0.99 and 0.001. 
 
 # Spines Options
+Users can integrate spines along the mesh surface. 
 
 ## Source 
 
 + __Ignore__
+Ignore adding spines.
+
 + __Random__
+Add random spines if the neuron is not loaded from a circuit to be able to detect the pre-post synaptic connectivity with other cells. Users can control the quantity of the spines from the __Percentage__ slider. 
+
 + __Circuit__
+If a neuron is loaded from a BBP circuit, then users can get the locations of the actual spines that are reported in the circuit. This option will not appear in the GUI if the neuron is not loaded with a specific GID from a specific circuit. 
 
 ## Quality 
 
 + __High__
-+ __Low__
+Use high quality spines. This option is only recommended for high quality media generation of close up views becuase it will take time to load the spines in the scene. 
 
-## Percentage 
++ __Low__
+Use low quality spines. This option is recommended for overall views of the neuron from a far away distance. 
 
 # Rendering Options 
 
