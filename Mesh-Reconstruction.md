@@ -122,6 +122,9 @@ MESHING_TECHNIQUE=union
 ```
 
 ## MetaBalls Meshing 
+In general, __Meta objects__ are implicit surfaces, meaning that they are not explicitly defined by vertices (as meshes are) or control points (as surfaces are): they exist procedurally. 
+The fundamental feature that makes meta objects significant is their ability to blend, i.e. when two independent meta objects are getting closer to each other, they start to interact and blend together into a single object. 
+This algorithm is capable of handling highly complex branching scenarios avoiding to create intersecting geometry that is common in other meshing algorithms, for example skinning with skin modifiers. In this algorithm, we build a meta object of the neuron morphology using meta balls and convert it to a mesh in the final stage. The resulting mesh is guaranteed to be two-manifold, but it might contain self intersections based on the meta resolution used to convert the meta object into a mesh.
 
 <p align="center">
   <img src="images/modules/meshes/mesh_meta.jpeg" width=600>
@@ -354,7 +357,7 @@ Use low quality spines. This option is recommended for overall views of the neur
 
 ## Rendering View
 
-Similar to rendering morphologies, users can render the following view of the mesh:
+Similar to rendering morphologies, users can render the following shots of the mesh:
 + __Wide Shot__
 + __Mid Shot__
 + __Close Up__
@@ -479,8 +482,10 @@ EXPORT_INDIVIDUALS=no
 
 1. __Abdellah et al__. "Generating high fidelity surface meshes of neocortical neurons using skin modifiers." EGUK Computer Graphics and Visual Computing Proceedings (2019).
 
-1. __Abdellah et al.__ "NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology skeletons reconstructed from microscopy stacks." Bioinformatics 34.13 (2018): i574-i582.
+2. __Abdellah et al.__ "NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology skeletons reconstructed from microscopy stacks." Bioinformatics 34.13 (2018): i574-i582.
 
-2. __Abdellah et al.__ "Reconstruction and visualization of large-scale volumetric models of neocortical circuits for physically-plausible in silico optical studies." BMC bioinformatics 18.10 (2017): 402.
+3. __Abdellah et al.__ "Reconstruction and visualization of large-scale volumetric models of neocortical circuits for physically-plausible in silico optical studies." BMC bioinformatics 18.10 (2017): 402.
 
-3. __Lasserre et al.__ "A neuron membrane mesh representation for visualization of electrophysiological simulations." IEEE Transactions on Visualization and Computer Graphics 18.2 (2012): 214-227.
+4. __Lasserre et al.__ "A neuron membrane mesh representation for visualization of electrophysiological simulations." IEEE Transactions on Visualization and Computer Graphics 18.2 (2012): 214-227.
+
+4. __Blender__ documentation, [MetaBalls](https://docs.blender.org/manual/en/latest/modeling/metas/introduction.html#visualization).
