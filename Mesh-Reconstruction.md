@@ -48,7 +48,7 @@ MESHING_TECHNIQUE=piecewise-watertight
 ## Skinning-based Meshing
 
 <p align="center">
-  <img src="images/modules/meshes/mesh_skin.jpeg" width=600>
+  <img src="images/modules/meshes/mesh_skinning.jpeg" width=600>
 </p>
 
 <p align="center">
