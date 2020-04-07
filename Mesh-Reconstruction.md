@@ -204,16 +204,33 @@ The soma surface is generated with the SoftBody simulation. This approach is a l
 + __Sharp__ 
 The edges between the segments are sharp like a piece-wise linear function.
 
+<p align="center">
+  <img src="images/modules/meshes/mesh_sharp.jpeg" width=400>
+</p>
+
 + __Curvy__
 The edges along each branch are smoothed to look curvy. 
+
+<p align="center">
+  <img src="images/modules/meshes/mesh_curvy.jpeg" width=400>
+</p>
 
 ## Surface Roughness 
 
 + __Smooth__
 The surface of the mesh is clean.
 
+<p align="center">
+  <img src="images/modules/meshes/mesh_curvy.jpeg" width=400>
+</p>
+
 + __Rough__ 
-The surface of the mesh has perturbations to reflect neurons reconstructed from electron microscopy (EM) stacks.
+The surface of the mesh has perturbations to reflect neurons reconstructed from electron microscopy (EM) stacks. This option is only valid when the __Curvy__ edges option is selected. 
+
+<p align="center">
+  <img src="images/modules/meshes/mesh_rough.jpeg" width=400>
+</p>
+
 
 ## Soma Connectivity to Arbors
 
