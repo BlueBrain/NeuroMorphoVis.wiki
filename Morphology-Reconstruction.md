@@ -607,4 +607,4 @@ The structure of a .segments file with 100 segments looks like this:
 [X99 Y99 Z99 R99][X100 Y100 Z100 R100]
 ```
 
-An example of this file is available in this [link](data/morphologies/C050398B-I4_-_Scale_x1.000_y0.975_z1.000_-_Clone_5.segments) below:
+An example of this file is available in this [link](data/morphologies/C050398B-I4_-_Scale_x1.000_y0.975_z1.000_-_Clone_5.segments).

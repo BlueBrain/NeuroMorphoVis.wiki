@@ -459,7 +459,7 @@ The spatial extent of a mid shot image is limited to the bounding box of _only_ 
 <p align="center">
   <img src="images/modules/rendering/mid_shots.jpeg" width=800><br>
   <figcaption><center>
-  Three Mid Shot renderings of a reconstructed mesh from the soma morphology at different maximum branching orders. From left to right, the maximum branching order of the basal dendrites is set to two, three and four.
+  Three Mid Shot renderings of a reconstructed mesh from the soma morphology at different maximum branching orders. From left to right, the maximum branching order of the basal dendrites is set to two, three and four. All the images have the same base resolution of 2048. 
   </figcaption>
 </p>
 
