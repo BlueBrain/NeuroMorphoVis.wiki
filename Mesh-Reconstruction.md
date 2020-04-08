@@ -84,11 +84,11 @@ MESHING_TECHNIQUE=piecewise-watertight
 </p>
 
 <p align="center">
-  <img src="images/modules/meshes/mesh-skin.jpeg" width=600>
+  <img src="images/modules/meshes/skinning.jpeg" width=600>
 </p>
 
 <p align="center">
-  <img src="images/modules/meshes/mesh-skin-comparison.jpeg" width=800>
+  <img src="images/modules/meshes/skinning_closeup.jpeg" width=800>
 </p>
 
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Skin-Modifier-Meshing).
