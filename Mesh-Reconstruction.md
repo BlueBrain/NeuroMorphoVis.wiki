@@ -78,20 +78,25 @@ MESHING_TECHNIQUE=piecewise-watertight
 ```
 
 ## Skinning-based Meshing
+This method generates high fidelity surface meshes of neurons from their morphological skeletons using the [Skin Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/skin.html) in
+Blender. The Skin modifier uses vertices and edges to create a skinned surface, using a per-vertex radius to better define the shape. The output is mostly quads, although some triangles will appear around intersections. It is a quick way to generate base meshes for sculpting and/or smooth organic shapes with arbitrary topology. For further details on the approach and the implementation, please refer to the full publication by [Abdellah et al., 2019](https://diglib.eg.org/xmlui/handle/10.2312/cgvc20191257). 
 
 <p align="center">
-  <img src="images/modules/meshes/mesh_skinning.jpeg" width=600>
+  <img src="images/modules/meshes/mesh_skinning.jpeg" width=600><br \>
+  <figcaption><center>A pyramidal neuron mesh created with the skinning-based meshing algorithm.</figcaption>
 </p>
 
 <p align="center">
   <img src="images/modules/meshes/skinning.jpeg" width=600>
+  <br \>
+  <figcaption><center>An interneuron mesh created with the skinning-based meshing algorithm.</figcaption>
 </p>
 
 <p align="center">
-  <img src="images/modules/meshes/skinning_closeup.jpeg" width=800>
+  <img src="images/modules/meshes/skinning_closeup.jpeg" width=800><br \>
+  <figcaption><center>The skinning-based meshing is capable of generating a high fidelity neuronal mesh with high quality branching.</figcaption>
 </p>
 
-Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Skin-Modifier-Meshing).
 
 This technique can be set in the configuration file as follows:
 ```python
@@ -112,8 +117,6 @@ The following rendering shows a comparison between two meshes reconstructed with
 <p align="center">
   <img src="images/modules/meshes/mesh-union-comparison.jpeg" width=800>
 </p> 
-
-Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Union-based-Meshing).
 
 This technique can be set in the configuration file as follows:
 ```python
