@@ -426,11 +426,18 @@ To understand the difference between the different shots in general, you can ref
 The spatial extent of a wide shot image spans that of the entire morphology, even if we limit the branching order to certain level. To render a wide shot view of the mesh, the option _Wide Shot_ must be selected before clicking on any rendering button.
 
 <p align="center">
-  <img src="images/modules/rendering/wide_shot_all.jpeg" width=800>
+  <img src="images/modules/rendering/wide_shot_all.jpeg" width=800><br />
+  <figcaption><center>
+  Rendering of a reconstructed mesh from a morphology   
+  </figcaption>
 </p>
 
 <p align="center">
   <img src="images/modules/rendering/wide_shots.jpeg" width=800>
+  <br />
+  <figcaption><center>
+  The maximum branching order of the axon is set to two and the basal dendrites is varied: two, three and four. Note that the light blue background represents the extent of the image.    
+  </figcaption>
 </p>
 
 This option can be set in the configuration file as follows:
@@ -444,15 +451,23 @@ RENDERING_VIEW=wide-shot
 The spatial extent of a mid shot image is limited to the bounding box of _only_ the arbors reconstructed at a specific branching order. To render a mid shot view of the mesh, the option _Mid Shot_ must be selected before clicking on any rendering button. 
 
 <p align="center">
-  <img src="images/modules/rendering/wide_mid_views.jpeg" width=800>
+  <img src="images/modules/rendering/wide_mid_views.jpeg" width=800><br />
+  <figcaption><center>
+  </figcaption>
 </p>
 
 <p align="center">
-  <img src="images/modules/rendering/mid_shots.jpeg" width=800>
+  <img src="images/modules/rendering/mid_shots.jpeg" width=800><br>
+  <figcaption><center>
+  Three Mid Shot renderings of a reconstructed mesh from the soma morphology at different maximum branching orders. From left to right, the maximum branching order of the basal dendrites is set to two, three and four.
+  </figcaption>
 </p>
 
 <p align="center">
-  <img src="images/modules/rendering/wide_mid_shots.jpeg" width=800>
+  <img src="images/modules/rendering/wide_mid_shots.jpeg" width=800><br>
+  <figcaption><center>
+  The image on the left is created with the Mid Shot option and that on the right is created with the Wide Shot option. The two images are exactly the same becuase the neuron mesh is generated for a morphology at the maximum branching orders of all the branches.      
+  </figcaption>
 </p>
 
 
@@ -466,7 +481,7 @@ RENDERING_VIEW=mid-shot
 If you select to render a closeup view of the mesh (around the soma) by clicking on the _Close Up_ button, then you can set the size of the closeup shot in the _Close Up Size_ field.
 
 <p align="center">
-  <img src="images/modules/rendering/closeups.jpeg" width=600>
+  <img src="images/modules/rendering/closeups.jpeg" width=600><br />
   <figcaption><center>Rendering three close-ups around the soma with Close Up Size of 10, 30 and 50 microns from top to bottom respectively. 
   </figcaption>
 </p>
@@ -520,7 +535,10 @@ FULL_VIEW_SCALE_FACTOR=10.0
 _NeuroMorphoVis_ can render __360__ sequences for the reconstructed meshes. 
 
 <p align="center">
-  <img src="images/modules/meshes/360.gif" width=400>
+  <img src="images/modules/meshes/360.gif" width=400><br />
+  <figcaption><center>
+  A 360 sequence of a pyramidal neuron mesh.
+  </figcaption>
 </p>
 
 This option can be set in the configuration file as follows:
