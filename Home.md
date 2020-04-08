@@ -179,7 +179,7 @@ _NeuroMorphoVis_ is available to download and use under the GNU General Public L
 
 * The analysis distributions are gathered into a single PDF using [PyPDF2](http://mstamy2.github.io/PyPDF2/). PyPDF2 is a pure-python PDF library capable of splitting, merging together, cropping, and transforming the pages of PDF files. PyPDF2 uses the [BSD License](https://github.com/mstamy2/PyPDF2/blob/master/LICENSE).
 
-* The table of contents for all the user documentation pages are generated with [markdown-toc]('http://ecotrust-canada.github.io/markdown-toc/).
+* The table of contents for all the user documentation pages are generated with [markdown-toc](http://ecotrust-canada.github.io/markdown-toc/).
 
  
 
