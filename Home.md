@@ -136,7 +136,7 @@ The mesh generation algorithm with skin modifiers is described in this paper [Ge
 @inproceedings{abdellah2019generating,
 booktitle={Computer Graphics and Visual Computing (CGVC)},
 editor={Vidal, Franck P. and Tam, Gary K. L. and Roberts, Jonathan C.},
-title={{Generating High Fidelity Surface Meshes of Neocortical Neurons using Skin Modifiers}},
+title={Generating High Fidelity Surface Meshes of Neocortical Neurons using Skin Modifiers},
 author={Abdellah, Marwan and Favreau, Cyrille and Hernando, Juan and Lapere, Samuel and Schürmann, Felix},
 year={2019},
 publisher={The Eurographics Association},
