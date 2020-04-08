@@ -126,7 +126,7 @@ The average radius of the soma as based on the reported profile points and the r
 ## Soma Surface Area (Reported)
 The approximate surface area of the soma based on the reported radius in the morphology file in μm².
 
-## Soma Volume 
+## Soma Volume (Reported)
 The approximate volume of the soma based on the reported radius in the morphology file in in μm³.
 
 ## Number of Soma Profile Points 
@@ -176,20 +176,6 @@ The total number of sections (or branches) in the morphology or per arbor. The f
   <img src="images/modules/analysis_kernels/sections_per_arbor.jpeg" width=700>
 </p>
 
-### Number of Bifurcations 
-The total number of bifurcations (or sections with two children) in the morphology or per arbor. The following neuron has only two bifurcations.
-
-<p align="center">
-  <img src="images/modules/analysis/sections.jpeg" width=600>
-</p>
-
-<p align="center">
-  <img src="images/modules/analysis_kernels/bifurcations_per_arbor.jpeg" width=700>
-</p>
-
-### Number of Trifurcations 
-The total number of trifurcations (or sections with three children) in the morphology or per arbor. Trifurcations are not common, but they exist in some morphologies.  
-
 ### Apical Dendrites 
 The total number of apical dendrites in the morphology. Normally, an excitatory neuronal morphology has a single apical dendrite, but we explicitly added this parameter in case the morphology has more than one. The following neuron has an apical dendrite colored in green. The other arbors are faded. 
 
@@ -229,13 +215,23 @@ The number of arbors (branches) that emanate directly from the soma. Each stem i
 The total number number of terminal tips (samples terminating leaf nodes in the graph) in the morphology or per arbor. The following neuron has 13 terminal tips.
 
 <p align="center">
-  <img src="images/modules/analysis/stems.jpeg" width=600>
-</p>
-
-<p align="center">
   <img src="images/modules/analysis_kernels/terminal_tips.jpeg" width=700>
 </p>
 
+
+### Number of Bifurcations 
+The total number of bifurcations (or sections with two children) in the morphology or per arbor. The following neuron has only two bifurcations.
+
+<p align="center">
+  <img src="images/modules/analysis/sections.jpeg" width=600>
+</p>
+
+<p align="center">
+  <img src="images/modules/analysis_kernels/bifurcations_per_arbor.jpeg" width=700>
+</p>
+
+### Number of Trifurcations 
+The total number of trifurcations (or sections with three children) in the morphology or per arbor. Trifurcations are not common, but they exist in some morphologies.  
 
 ### Maximum Branching Order 
 The maximum branching order of all the arbors in the morphology or per arbor. 
