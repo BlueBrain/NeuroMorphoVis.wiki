@@ -96,7 +96,11 @@ A morphological section is a list of connected segments between two branching po
 
 ## Arbor 
 A morphological arbor is a list of connected branches starting from the soma and terminating at one or multiple leaf sections. It has a similar structure to acyclic graphs or trees.
-Arbors are classified into __apical dendrites__, __basal dendrites__ and __axons__.
+Arbors are classified into __apical dendrites__ (in green), __basal dendrites__ (in red) and __axons__ (in blue).
+
+<p align="center">
+  <img src="images/modules/analysis_kernels/arbors.png" width=700>
+</p>
 
 > __Note__ In similar contexts, the arbor can be referred to as __neurite__ or __tree__.
 
