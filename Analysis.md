@@ -190,21 +190,21 @@ The total number of trifurcations (or sections with three children) in the morph
 The total number of apical dendrites in the morphology. Normally, an excitatory neuronal morphology has a single apical dendrite, but we explicitly added this parameter in case the morphology has more than one. The following neuron has an apical dendrite colored in green. 
 
 <p align="center">
-  <img src="images/modules/analysis/stems.jpeg" width=600>
+  <img src="images/modules/analysis_kernels/apical.png" width=300>
 </p>
 
 ### Basal Dendrites 
 The total number of basal dendrites in the morphology. The following neuron has six basal dendrites colored in red. 
 
 <p align="center">
-  <img src="images/modules/analysis/stems.jpeg" width=600>
+  <img src="images/modules/analysis_kernels/basals.png" width=300>
 </p>
 
 ### Axons
 The total number of axons in the morphology. Normally, a neuronal morphology has a single axon, but we explicitly added this parameter in case the morphology has more than one or has no axon reconstructed. The following neuron has an axon colored in blue.  
 
 <p align="center">
-  <img src="images/modules/analysis/stems.jpeg" width=600>
+  <img src="images/modules/analysis_kernels/axon.png" width=300>
 </p>
 
 ### Number of Neurites (Arbors)
