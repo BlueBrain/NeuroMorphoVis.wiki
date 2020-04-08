@@ -151,7 +151,7 @@ The total number of samples (or digitized points) in the morphology or per arbor
 </p>
 
 <p align="center">
-  <img src="images/modules/analysis_kernels/samples_per_arbor.jpeg" width=800>
+  <img src="images/modules/analysis_kernels/samples_per_arbor.jpeg" width=700>
 </p>
 
 ### Number of Segments 
@@ -168,11 +168,19 @@ The total number of sections (or branches) in the morphology or per arbor. The f
   <img src="images/modules/analysis/sections.jpeg" width=600>
 </p>
 
+<p align="center">
+  <img src="images/modules/analysis_kernels/sections_per_arbor.jpeg" width=700>
+</p>
+
 ### Number of Bifurcations 
 The total number of bifurcations (or sections with two children) in the morphology or per arbor. The following neuron has only two bifurcations.
 
 <p align="center">
   <img src="images/modules/analysis/sections.jpeg" width=600>
+</p>
+
+<p align="center">
+  <img src="images/modules/analysis_kernels/bifurcations_per_arbor.jpeg" width=700>
 </p>
 
 ### Number of Trifurcations 
@@ -220,8 +228,18 @@ The total number number of terminal tips (samples terminating leaf nodes in the 
   <img src="images/modules/analysis/stems.jpeg" width=600>
 </p>
 
+<p align="center">
+  <img src="images/modules/analysis_kernels/terminal_tips.jpeg" width=700>
+</p>
+
+
 ### Maximum Branching Order 
 The maximum branching order of all the arbors in the morphology or per arbor. 
+
+<p align="center">
+  <img src="images/modules/analysis_kernels/branching_order_per_arbor.jpeg" width=700>
+</p>
+
 
 ### Maximum Path Distance 
 The maximum distance along an arbor from its root sample to its most far leaf in the morphology. 
