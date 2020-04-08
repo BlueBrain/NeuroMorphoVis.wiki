@@ -132,6 +132,12 @@ This technique can be set in the configuration file as follows:
 MESHING_TECHNIQUE=union
 ```
 
+### Note
+
+<p align="center">
+  <img src="images/modules/meshes/union_vs_piecewise_global.jpeg" width=800>
+</p> 
+
 ## MetaBalls Meshing 
 In general, __Meta objects__ are implicit surfaces, meaning that they are not explicitly defined by vertices (as meshes are) or control points (as surfaces are): they exist procedurally. 
 The fundamental feature that makes meta objects significant is their ability to blend, i.e. when two independent meta objects are getting closer to each other, they start to interact and blend together into a single object. 
