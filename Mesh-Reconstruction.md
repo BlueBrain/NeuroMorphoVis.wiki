@@ -404,7 +404,11 @@ To understand the difference between the different shots in general, you can ref
 The spatial extent of a wide shot image spans that of the entire morphology, even if we limit the branching order to certain level. To render a wide shot view of the mesh, the option _Wide Shot_ must be selected before clicking on any rendering button.
 
 <p align="center">
-  <img src="images/modules/meshes/mesh-wide-shot.jpeg" width=800>
+  <img src="images/modules/rendering/wide_shot_all.jpeg" width=800>
+</p>
+
+<p align="center">
+  <img src="images/modules/rendering/wide_shots.jpeg" width=800>
 </p>
 
 This option can be set in the configuration file as follows:
@@ -418,8 +422,17 @@ RENDERING_VIEW=wide-shot
 The spatial extent of a mid shot image is limited to the bounding box of _only_ the arbors reconstructed at a specific branching order. To render a mid shot view of the mesh, the option _Mid Shot_ must be selected before clicking on any rendering button. 
 
 <p align="center">
-  <img src="images/modules/meshes/mesh-mid-shot.jpeg" width=800>
+  <img src="images/modules/rendering/wide_mid_views.jpeg" width=800>
 </p>
+
+<p align="center">
+  <img src="images/modules/rendering/mid_shots.jpeg" width=800>
+</p>
+
+<p align="center">
+  <img src="images/modules/rendering/wide_mid_shots.jpeg" width=800>
+</p>
+
 
 This option can be set in the configuration file as follows:
 ```python 
@@ -428,10 +441,12 @@ RENDERING_VIEW=mid-shot
 ```
 
 ### Close Up
-If you select to render a closeup view of the mesh by clicking on the _Close Up_ button, then you can set the size of the closeup shot in the _Close Up Size_ field.
+If you select to render a closeup view of the mesh (around the soma) by clicking on the _Close Up_ button, then you can set the size of the closeup shot in the _Close Up Size_ field.
 
 <p align="center">
-  <img src="images/modules/meshes/mesh-close-ups.jpeg" width=800>
+  <img src="images/modules/rendering/closeups.jpeg" width=600>
+  <figcaption><center>Rendering three close-ups around the soma with Close Up Size of 10, 30 and 50 microns from top to bottom respectively. 
+  </figcaption>
 </p>
 
 This option can be set in the configuration file as follows:
@@ -451,8 +466,8 @@ _NeuroMorphoVis_ has support to set the resolution of the rendered images either
 + __To Scale__ Before rendering the reconstructed mesh into an image, the three-dimensional bounding box (width, height and depth) of the mesh is automatically computed and the resolution of the image is defined based on _1) the bounding box of the mesh_ and _2) the rendering view_. For example if the bounding box of the mesh is 100 x 200 x 300 and a front view is rendered, then the resolution of the image will be set automatically set to 100 x 200. If the side view of the mesh is rendered, then the resolution of the image will be set to 200 x 300 and finally if the top view is rendered, then the resolution of the image will be set to 300 x 100. If the user wants to render an image to scale, then option __To Scale__ must be selected. In this case, each pixel will correspond in the image to 1 micron, and the resolution of the image is limited to the dimensions of the morphology. To render higher resolution images, however to scale, we have addedd support to scale the resolution of the image using a scale factor that is defined by the user. When the user select the __To Scale__ option, the __Scale Factor__ slider appears below to give the user the control to select the most approriate scale factor that fits the objective ultimate objectives of the image. By default, the scale factor is set to 1. Note that increasing the scale factor will make the rendering process taking longer _O(NXM)_. A convenient range for the scale factor is 3-5.
 
 <p align="center">
-  <img src="images/modules/meshes/rendering-scales.jpeg" width=800>
-  <figcaption><center>Rendering the same mesh to scale with multiple scale factors of 1.0, 2.0 and 4.0.</figcaption>
+  <img src="images/modules/rendering/scale_factors.jpeg" width=800>
+  <figcaption><center>Rendering the same mesh to scale with multiple scale factors of 1.0, 2.0, 4.0 and 8.0.</figcaption>
 </p>
 
 ## Rendering Animation 
