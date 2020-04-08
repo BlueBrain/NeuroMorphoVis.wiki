@@ -103,7 +103,7 @@ Arbors are classified into __apical dendrites__, __basal dendrites__ and __axons
 # Soma Kernels 
 
 ## Soma Centroid 
-The Cartesian center of the soma> This point is by default located at the origin, unless otherwise specified. 
+The Cartesian center of the soma. This point is by default located at the origin, unless otherwise specified. 
 
 > __Note__ To avoid any mesh reconstruction artifacts, _NeuroMorphoVis_ by default shifts any morphologies that are not centered at the origin back to the origin.  
 
@@ -120,12 +120,12 @@ The maximum radius of the soma as based on the reported profile points and the r
 The average radius of the soma as based on the reported profile points and the root samples of all the connected arbors (or stems).
 
 ## Soma Surface Area (Reported)
-The approximate surface area of the soma based on the reported radius in the morphology file in μm³.
+The approximate surface area of the soma based on the reported radius in the morphology file in μm².
 
 ## Soma Volume 
-The approximate volume of the soma based on the reported radius in the morphology file in μm².
+The approximate volume of the soma based on the reported radius in the morphology file in in μm³.
 
-## Number of Profile Points 
+## Number of Soma Profile Points 
 Number of profile points of the soma as reported in the morphology file.
 
 # Branches Kernels
@@ -148,6 +148,10 @@ The total number of samples (or digitized points) in the morphology or per arbor
 
 <p align="center">
   <img src="images/modules/analysis/samples.jpeg" width=600>
+</p>
+
+<p align="center">
+  <img src="images/modules/analysis_kernels/samples_per_arbor.jpeg" width=800>
 </p>
 
 ### Number of Segments 
@@ -242,9 +246,6 @@ The radius of the largest sample in the morphology or per arbor.
 ### Average Sample Radius 
 The avaerage radius of all the samples sample in the morphology or per arbor.
 
-### Number of Zero-radius Samples 
-The total number of zero-radii samples (epsilon value 1e-3 or 1 nm) in the morphology or per arbor.
-
 ## Angles Kernels 
 
 ### Local Bifurcation Angles 
@@ -260,31 +261,27 @@ The global bifurcation angle is computed from the first and last samples of the 
 </p>
 
 ### Length 
-The total length of the sections in the morphology or per arbor.
+The aggregate length of all the sections in the morphology or per arbor in μm.
 
 ### Minimum Section Length 
-The length of the shortest section in the morphology or per arbor.
+The length of the shortest section in the morphology or per arbor in μm.
 
 ### Maximum Section Length 
-The length of the longest section in the morphology or per arbor.
+The length of the longest section in the morphology or per arbor in μm.
 
 ### Average Section Lenght 
-The average section length in the morphology or per arbor.
-
-### Number of Short Sections 
-The total number of short sections (length is smaller than the sum of the radii of the terminal samples). These short sections are causing artifacts in the mesh reconstruction process, so it is better to handle them before creating any meshes. 
+The average section length in the morphology or per arbor in μm.
 
 ### Minimum Segment Length 
-The length of the shortest segment in the morphology or per arbor.
+The length of the shortest segment in the morphology or per arbor in μm.
 
 ### Maximum Segment Length 
-The length of the longest segment in the morphology or per arbor.
+The length of the longest segment in the morphology or per arbor in μm.
 
 ### Average Segment Lenght
-The average segment length in the morphology or per arbor.
+The average segment length in the morphology or per arbor in μm.
 
-### Number of Zero-length Segments 
-The total number of zero-length segments (or duplicate samples) or per arbor.
+
 
 ## Surface Area Kernels
 
@@ -293,25 +290,25 @@ The total number of zero-length segments (or duplicate samples) or per arbor.
 </p>
 
 ### Total Morphology Surface Area 
-The surface area of the morphology or per arbor.
+The total surface area of the morphology or per arbor in μm².
 
 ### Minimum Section Surface Area  
-The surface area of the smallest section in the morphology or per arbor.
+The surface area of the smallest section in the morphology or per arbor in μm².
 
 ### Maximum Section Surface Area 
-The surface area of the largest section in the morphology or per arbor.
+The surface area of the largest section in the morphology or per arbor in μm².
 
 ### Average Section Surface Area  
-The average section surface area in the morphology or per arbor.
+The average section surface area in the morphology or per arbor in μm².
 
 ### Minimum Segment Surface Area  
-The surface area of the smallest segment in the morphology or per arbor.
+The surface area of the smallest segment in the morphology or per arbor in μm².
 
 ### Maximum Segment Surface Area 
-The surface area of the largest segment in the morphology or per arbor.
+The surface area of the largest segment in the morphology or per arbor in μm².
 
 ### Average Segment Surface Area  
-The average segment surface area in the morphology or per arbor.
+The average segment surface area in the morphology or per arbor in μm².
 
 ## Volume Kernels 
 
@@ -320,25 +317,36 @@ The average segment surface area in the morphology or per arbor.
 </p>
 
 ### Total Morphology Volume 
-The volume of the morphology or per arbor.
+The total volume of the morphology or per arbor in μm³.
 
 ### Minimum Section Volume  
-The volume of the smallest section in the morphology or per arbor.
+The volume of the smallest section in the morphology or per arbor in μm³.
 
 ### Maximum Section Volume 
-The volume of the largest section in the morphology or per arbor.
+The volume of the largest section in the morphology or per arbor in μm³.
 
 ### Average Section Volume  
-The average section volume in the morphology or per arbor.
+The average section volume in the morphology or per arbor in μm³.
 
 ### Minimum Segment Volume
-The volume of the smallest segment in the morphology or per arbor.
+The volume of the smallest segment in the morphology or per arbor in μm³.
 
 ### Maximum Segment Volume  
-The volume of the largest segment in the morphology or per arbor.
+The volume of the largest segment in the morphology or per arbor in μm³.
 
 ### Average Segment Volume 
-The average segment volume in the morphology or per arbor.
+The average segment volume in the morphology or per arbor in μm³.
+
+### Artifacts 
+
+### Number of Zero-radius Samples 
+The total number of zero-radii samples (epsilon value 1e-3 or 1 nm) in the morphology or per arbor.
+
+### Number of Zero-length Segments 
+The total number of zero-length segments (or duplicate samples) or per arbor.
+
+### Number of Short Sections 
+The total number of short sections (length is smaller than the sum of the radii of the terminal samples). These short sections are causing artifacts in the mesh reconstruction process, so it is better to handle them before creating any meshes. 
 
 > __Note__ We are adding new analysis functions to provide further analysis results on a continuous basis. If you have any questions, please contact us. 
 
