@@ -68,8 +68,12 @@ Further details about this meshing technique is available in this [page](https:/
 </p>
 
 <p align="center">
-  <img src="images/modules/meshes/mesh-piecewise-watertight.jpeg" width=600>
+  <img src="images/modules/meshes/piecewise.jpeg" width=600>
 </p>
+
+<p align="center">
+  <img src="images/modules/meshes/piecewise_closeups.jpeg" width=800>
+</p> 
 
 This technique can be set in the configuration file as follows:
 ```python
@@ -87,7 +91,7 @@ Blender. The Skin modifier uses vertices and edges to create a skinned surface, 
 </p>
 
 <p align="center">
-  <img src="images/modules/meshes/skinning.jpeg" width=600>
+  <img src="images/modules/meshes/skinning.jpeg" width=700>
   <br \>
   <figcaption><center>An interneuron mesh created with the skinning-based meshing algorithm.</figcaption>
 </p>
@@ -115,7 +119,11 @@ The following rendering shows a comparison between two meshes reconstructed with
 </p>
 
 <p align="center">
-  <img src="images/modules/meshes/mesh-union-comparison.jpeg" width=800>
+  <img src="images/modules/meshes/union.jpeg" width=600>
+</p>
+
+<p align="center">
+  <img src="images/modules/meshes/union_comparison_with_pw.jpeg" width=800>
 </p> 
 
 This technique can be set in the configuration file as follows:
@@ -131,10 +139,13 @@ This algorithm is capable of handling highly complex branching scenarios avoidin
 
 <p align="center">
   <img src="images/modules/meshes/mesh_meta.jpeg" width=600>
+  <br \>
+  <figcaption><center>A pyramidal neuron mesh created with the metaballs-based meshing algorithm.</figcaption>
 </p>
 
 <p align="center">
   <img src="images/modules/meshes/mesh_meta_balls.jpeg" width=700>
+  <figcaption><center>An interneuron mesh created with the metaballs-based meshing algorithm.</figcaption>
 </p>
 
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/MetaBalls-Meshing).
