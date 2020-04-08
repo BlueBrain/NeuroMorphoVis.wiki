@@ -5,7 +5,7 @@
   * [Opening the Morphology Editing Panel](#opening-the-morphology-editing-panel)
   * [Editing Morphology](#editing-morphology)
   * [Notes](#notes)
-  
+
 # Morphology Editing Panel
 In certain cases, in particular, when a morphology file is downloaded from an open database, this morphology could be broken, i.e. self-intersecting branches or overlapping samples on any of its arbors. For such reasons, we have added a little utility that allows the user to sketch the morphology skeleton and edit the skeleton samples by moving the samples from one point to another. Then, the user can either export this modified morphology skeleton or to use it for other toolboxes in _NeuroMorphoVis_.
 
@@ -97,3 +97,38 @@ From then you can use the updated skeleton to visualize the morphology from the 
 ## Notes
 
 + This toolbox is only valid to change the positions of the morphological samples only and cannot be used to scale their radii or remove any samples for the moment. 
+
+# Navigation 
+
++ Starting 
+  + [Home](https://github.com/BlueBrain/NeuroMorphoVis/wiki)
+  + [Downlading NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki#downloading-package)
+  + [Installing NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Installation)
+  + [Running NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Running-NeuroMorphoVis)
+  + [FAQs](https://github.com/BlueBrain/NeuroMorphoVis/wiki/FAQs)
+
++ Panels 
+
+  + [Input / Output](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Input-&-Output)
+  + [Morphology Analysis](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Analysis)
+  + [Morphology Editing](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Editing)
+  + [Soma Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Soma-Reconstruction)
+  + [Morphology Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Reconstruction)
+  + [Mesh Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Mesh-Reconstruction)
+  + [About NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki/About)
+
++ Other Links 
+
+  + [Analysis Kernels](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Analysis)
+  + [Colors & Shading](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Colors-&-Shading)
+  + [Configuration File](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Configuration-File)
+
+--- 
+
+<p align="center">
+  <img src="images/logos/neuromorphovis-logo.png" width=500>
+</p>
+
+<p align="center">
+  <img src="images/logos/epfl-logo.jpg" width=200>
+</p>
