@@ -255,6 +255,10 @@ The global bifurcation angle is computed from the first and last samples of the 
 
 ## Length Kernels 
 
+<p align="center">
+  <img src="images/modules/analysis_kernels/analysis_length.jpeg" width=800>
+</p>
+
 ### Length 
 The total length of the sections in the morphology or per arbor.
 
@@ -284,6 +288,10 @@ The total number of zero-length segments (or duplicate samples) or per arbor.
 
 ## Surface Area Kernels
 
+<p align="center">
+  <img src="images/modules/analysis_kernels/analysis_area.jpeg" width=800>
+</p>
+
 ### Total Morphology Surface Area 
 The surface area of the morphology or per arbor.
 
@@ -306,6 +314,10 @@ The surface area of the largest segment in the morphology or per arbor.
 The average segment surface area in the morphology or per arbor.
 
 ## Volume Kernels 
+
+<p align="center">
+  <img src="images/modules/analysis_kernels/analysis_volume.jpeg" width=800>
+</p>
 
 ### Total Morphology Volume 
 The volume of the morphology or per arbor.
