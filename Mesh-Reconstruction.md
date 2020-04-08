@@ -7,28 +7,48 @@
   * [Piecewise Watertight Meshing](#piecewise-watertight-meshing)
   * [Skinning-based Meshing](#skinning-based-meshing)
   * [Union Operator-based Meshing](#union-operator-based-meshing)
+    + [Note](#note)
   * [MetaBalls Meshing](#metaballs-meshing)
 - [Colors and Materials Options](#colors-and-materials-options)
 - [Meshing Options](#meshing-options)
   * [Soma Reconstruction Method](#soma-reconstruction-method)
+    + [MetaBalls](#metaballs)
+  * [SoftBody](#softbody)
   * [Edges](#edges)
+    + [__Sharp__](#--sharp--)
+    + [__Curvy__](#--curvy--)
   * [Surface Roughness](#surface-roughness)
+    + [__Smooth__](#--smooth--)
+    + [__Rough__](#--rough--)
   * [Soma Connectivity to Arbors](#soma-connectivity-to-arbors)
+    + [__Connected__](#--connected--)
+    + [__Disconnected__](#--disconnected--)
   * [Skeleton Objectes Connectivity](#skeleton-objectes-connectivity)
+    + [__Connected__](#--connected---1)
+    + [__Disconnected__](#--disconnected---1)
   * [Tessellation](#tessellation)
 - [Spines Options](#spines-options)
   * [Source](#source)
-  * [Quality](#quality)
-  * [Percentage](#percentage)
+    + [__Ignore__](#--ignore--)
+    + [__Random__](#--random--)
+    + [__Circuit__](#--circuit--)
+  * [Spines Quality](#spines-quality)
+    + [__High__](#--high--)
+    + [__Low__](#--low--)
 - [Rendering Options](#rendering-options)
   * [Rendering View](#rendering-view)
     + [Wide Shot](#wide-shot)
     + [Mid Shot](#mid-shot)
     + [Close Up](#close-up)
     + [Rendering Resolution](#rendering-resolution)
+      - [Fixed](#fixed)
+      - [To Scale](#to-scale)
   * [Rendering Animation](#rendering-animation)
   * [Mesh Export Options](#mesh-export-options)
   * [References](#references)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 # Mesh Reconstruction Panel
 This panel gives access to the parameters of the __Meshing__ toolbox. This toolbox is used to reconstruct [polygonal mesh models](https://en.wikipedia.org/wiki/Polygon_mesh) - a collection of vertices, edges and faces that represent the shape of a polyhedral object in the three-dimensional space - that reflect the membrane surface of the neurons from their morphological skeletons.
@@ -367,25 +387,25 @@ Users can integrate spines along the mesh surface.
 
 ## Source 
 
-+ __Ignore__
+### __Ignore__
 Ignore adding spines.
 
-+ __Random__
+### __Random__
 Add random spines if the neuron is not loaded from a circuit to be able to detect the pre-post synaptic connectivity with other cells. Users can control the quantity of the spines from the __Percentage__ slider. 
 
 <p align="center">
   <img src="images/modules/meshes/mesh_spines.jpeg" width=400>
 </p>
 
-+ __Circuit__
+### __Circuit__
 If a neuron is loaded from a BBP circuit, then users can get the locations of the actual spines that are reported in the circuit. This option will not appear in the GUI if the neuron is not loaded with a specific GID from a specific circuit. 
 
-## Quality 
+## Spines Quality 
 
-+ __High__
+### __High__
 Use high quality spines. This option is only recommended for high quality media generation of close up views becuase it will take time to load the spines in the scene. 
 
-+ __Low__
+### __Low__
 Use low quality spines. This option is recommended for overall views of the neuron from a far away distance. 
 
 # Rendering Options 
@@ -458,17 +478,41 @@ RENDERING_VIEW=close-up
 CLOSE_UP_VIEW_DIMENSIONS=20
 ```
 
+
+
 ### Rendering Resolution
 _NeuroMorphoVis_ has support to set the resolution of the rendered images either to a _fixed_ resolution or based on the _dimensions of the morphology skeleton_. The later option is mandatory for images required for scientific articles. It allows users to render images _to scale_ and overlay a scale bar on the top of the image. 
 
-+ __Fixed__ The resolution of the image is defined by two parameters (width and height) in pixels, however, _NeuroMorphoVis_ forces the users to define the resolution of the image using a single parameter to avoid rendering an image with distrorted aspect ratio.  
+#### Fixed
+The resolution of the image is defined by two parameters (width and height) in pixels, however, _NeuroMorphoVis_ forces the users to define the resolution of the image using a single parameter to avoid rendering an image with distrorted aspect ratio.  
  
-+ __To Scale__ Before rendering the reconstructed mesh into an image, the three-dimensional bounding box (width, height and depth) of the mesh is automatically computed and the resolution of the image is defined based on _1) the bounding box of the mesh_ and _2) the rendering view_. For example if the bounding box of the mesh is 100 x 200 x 300 and a front view is rendered, then the resolution of the image will be set automatically set to 100 x 200. If the side view of the mesh is rendered, then the resolution of the image will be set to 200 x 300 and finally if the top view is rendered, then the resolution of the image will be set to 300 x 100. If the user wants to render an image to scale, then option __To Scale__ must be selected. In this case, each pixel will correspond in the image to 1 micron, and the resolution of the image is limited to the dimensions of the morphology. To render higher resolution images, however to scale, we have addedd support to scale the resolution of the image using a scale factor that is defined by the user. When the user select the __To Scale__ option, the __Scale Factor__ slider appears below to give the user the control to select the most approriate scale factor that fits the objective ultimate objectives of the image. By default, the scale factor is set to 1. Note that increasing the scale factor will make the rendering process taking longer _O(NXM)_. A convenient range for the scale factor is 3-5.
+
+This option can be set in the configuration file as follows:
+```python 
+# Renders a frame to scale 
+RENDER_TO_SCALE=no
+
+
+# Frame resolution, only used if RENDER_TO_SCALE is set to no 
+FULL_VIEW_FRAME_RESOLUTION=4000
+```
+
+#### To Scale 
+Before rendering the reconstructed mesh into an image, the three-dimensional bounding box (width, height and depth) of the mesh is automatically computed and the resolution of the image is defined based on _1) the bounding box of the mesh_ and _2) the rendering view_. For example if the bounding box of the mesh is 100 x 200 x 300 and a front view is rendered, then the resolution of the image will be set automatically set to 100 x 200. If the side view of the mesh is rendered, then the resolution of the image will be set to 200 x 300 and finally if the top view is rendered, then the resolution of the image will be set to 300 x 100. If the user wants to render an image to scale, then option __To Scale__ must be selected. In this case, each pixel will correspond in the image to 1 micron, and the resolution of the image is limited to the dimensions of the morphology. To render higher resolution images, however to scale, we have addedd support to scale the resolution of the image using a scale factor that is defined by the user. When the user select the __To Scale__ option, the __Scale Factor__ slider appears below to give the user the control to select the most approriate scale factor that fits the objective ultimate objectives of the image. By default, the scale factor is set to 1. Note that increasing the scale factor will make the rendering process taking longer _O(NXM)_. A convenient range for the scale factor is 3-5.
 
 <p align="center">
   <img src="images/modules/rendering/scale_factors.jpeg" width=800>
   <figcaption><center>Rendering the same mesh to scale with multiple scale factors of 1.0, 2.0, 4.0 and 8.0.</figcaption>
 </p>
+
+This option can be set in the configuration file as follows:
+```python 
+# Renders a frame to scale 
+RENDER_TO_SCALE=yes
+
+# Frame scale factor (only in case of RENDER_TO_SCALE is set to yes), default 1.0
+FULL_VIEW_SCALE_FACTOR=10.0
+```
 
 ## Rendering Animation 
 
