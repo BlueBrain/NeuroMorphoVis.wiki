@@ -15,26 +15,26 @@
     + [MetaBalls](#metaballs)
   * [SoftBody](#softbody)
   * [Edges](#edges)
-    + [__Sharp__](#--sharp--)
-    + [__Curvy__](#--curvy--)
+    + [Sharp](#sharp)
+    + [Curvy](#curvy)
   * [Surface Roughness](#surface-roughness)
-    + [__Smooth__](#--smooth--)
-    + [__Rough__](#--rough--)
+    + [Smooth](#smooth)
+    + [Rough](#rough)
   * [Soma Connectivity to Arbors](#soma-connectivity-to-arbors)
-    + [__Connected__](#--connected--)
-    + [__Disconnected__](#--disconnected--)
+    + [Connected](#connected)
+    + [Disconnected](#disconnected)
   * [Skeleton Objectes Connectivity](#skeleton-objectes-connectivity)
-    + [__Connected__](#--connected---1)
-    + [__Disconnected__](#--disconnected---1)
+    + [Connected](#connected-1)
+    + [Disconnected](#disconnected-1)
   * [Tessellation](#tessellation)
 - [Spines Options](#spines-options)
   * [Source](#source)
-    + [__Ignore__](#--ignore--)
-    + [__Random__](#--random--)
-    + [__Circuit__](#--circuit--)
+    + [Ignore](#ignore)
+    + [Random](#random)
+    + [Circuit](#circuit)
   * [Spines Quality](#spines-quality)
-    + [__High__](#--high--)
-    + [__Low__](#--low--)
+    + [High](#high)
+    + [Low](#low)
 - [Rendering Options](#rendering-options)
   * [Rendering View](#rendering-view)
     + [Wide Shot](#wide-shot)
@@ -46,6 +46,9 @@
   * [Rendering Animation](#rendering-animation)
   * [Mesh Export Options](#mesh-export-options)
   * [References](#references)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -279,7 +282,7 @@ SOMA_METHOD=soft-body
 + __Sharp__ 
 + __Curvy__
 
-### __Sharp__ 
+### Sharp
 The edges between the segments are sharp like a piece-wise linear function.
 
 <p align="center">
@@ -292,7 +295,7 @@ This option can be set in the configuration file as follows:
 EDGES=hard
 ```
 
-### __Curvy__
+### Curvy
 The edges along each branch are smoothed to look curvy. 
 
 <p align="center">
@@ -310,7 +313,7 @@ EDGES=smooth
 + __Smooth__
 + __Rough__
 
-### __Smooth__
+### Smooth
 The surface of the mesh is clean.
 
 <p align="center">
@@ -323,7 +326,7 @@ This option can be set in the configuration file as follows:
 SURFACE=smooth
 ```
 
-### __Rough__ 
+### Rough
 The surface of the mesh has perturbations to reflect neurons reconstructed from electron microscopy (EM) stacks. This option is only valid when the __Curvy__ edges option is selected. 
 
 <p align="center">
@@ -341,14 +344,14 @@ SURFACE=rough
 + __Connected__
 + __Disconnected__
 
-### __Connected__
+### Connected
 The soma mesh is connected to arbors to in a continuous form. With this approach, there are no artifacts along the connections between the soma and the arbors. 
 
 <p align="center">
   <img src="images/modules/meshes/mesh_connected_soma.jpeg" width=400>
 </p>
 
-### __Disconnected__
+### Disconnected
 The soma mesh is actually disconnected from the arbors, but logically added at the center. Users might notice some minor artifacts between the soma and the arbors. Notice the connection between the apical dendrite in green and the soma in yellow in the following image. Compare this to the previous one. 
 
 <p align="center">
@@ -360,14 +363,14 @@ The soma mesh is actually disconnected from the arbors, but logically added at t
 + __Connected__
 + __Disconnected__
 
-### __Connected__
+### Connected
 All the different mesh objects are connected or joint together with a joint operation. 
 
 <p align="center">
   <img src="images/modules/meshes/objects_connected.jpeg" width=400>
 </p>
 
-### __Disconnected__
+### Disconnected
 Every mesh object is independent and can be exported as an individual mesh. This option is used to tag the different compartments of the neuron in other applications.
 
 <p align="center">
@@ -387,25 +390,25 @@ Users can integrate spines along the mesh surface.
 
 ## Source 
 
-### __Ignore__
+### Ignore
 Ignore adding spines.
 
-### __Random__
+### Random
 Add random spines if the neuron is not loaded from a circuit to be able to detect the pre-post synaptic connectivity with other cells. Users can control the quantity of the spines from the __Percentage__ slider. 
 
 <p align="center">
   <img src="images/modules/meshes/mesh_spines.jpeg" width=400>
 </p>
 
-### __Circuit__
+### Circuit
 If a neuron is loaded from a BBP circuit, then users can get the locations of the actual spines that are reported in the circuit. This option will not appear in the GUI if the neuron is not loaded with a specific GID from a specific circuit. 
 
 ## Spines Quality 
 
-### __High__
+### High
 Use high quality spines. This option is only recommended for high quality media generation of close up views becuase it will take time to load the spines in the scene. 
 
-### __Low__
+### Low
 Use low quality spines. This option is recommended for overall views of the neuron from a far away distance. 
 
 # Rendering Options 
