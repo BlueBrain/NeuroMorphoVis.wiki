@@ -130,6 +130,21 @@ The core algorithms of the soma and mesh reconstruction modules are described in
 }
 ```
 
+The mesh generation algorithm with skin modifiers is described in this paper [Generating High Fidelity Surface Meshes of Neocortical Neurons using Skin Modifiers](https://diglib.eg.org/xmlui/handle/10.2312/cgvc20191257)
+
+```
+@inproceedings{abdellah2019generating,
+booktitle={Computer Graphics and Visual Computing (CGVC)},
+editor={Vidal, Franck P. and Tam, Gary K. L. and Roberts, Jonathan C.},
+title={{Generating High Fidelity Surface Meshes of Neocortical Neurons using Skin Modifiers}},
+author={Abdellah, Marwan and Favreau, Cyrille and Hernando, Juan and Lapere, Samuel and Schürmann, Felix},
+year={2019},
+publisher={The Eurographics Association},
+isbn={978-3-03868-096-3},
+doi={10.2312/cgvc.20191257}
+}
+```
+
 The applications of _NeuroMorhoVis_ are deomnstrated in the thesis [In silico Brain Imaging: Physically-plausible Methods for Visualizing Neocortical Microcircuitry](https://infoscience.epfl.ch/record/232444?ln=en)
 
 ```
@@ -144,7 +159,7 @@ The applications of _NeuroMorhoVis_ are deomnstrated in the thesis [In silico Br
 }
 ```
 
-# Acknowledgement
+# Acknowledgement & Funding
 _NeuroMorphoVis_ is developed by the Visualization team at the [Blue Brain Project](https://bluebrain.epfl.ch/page-52063.html), [Ecole Polytechnique Federale de Lausanne (EPFL)](https://www.epfl.ch/) as part of [Marwan Abdellah's](http://marwan-abdellah.com/) [PhD (In silico Brain Imaging: Physically-plausible Methods for Visualizing Neocortical Microcircuitry)](https://infoscience.epfl.ch/record/232444?ln=en). Financial support was provided by competitive research funding from [King Abdullah University of Science and Technology (KAUST)](https://www.kaust.edu.sa/en).
 
 # License 
