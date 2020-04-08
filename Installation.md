@@ -1,13 +1,18 @@
-# Installation
+## Table of Contents 
 
-## Prerequisites
+- [Prerequisites](#prerequisites)
+- [Installation Procedure](#installation-procedure)
+- [Sample Morphologies](#sample-morphologies)
+- [Navigation](#navigation)
+
+# Prerequisites
 
 To run the installation script, the following tools must be installed on your system: 
 
 + [Git](https://git-scm.com/) 
 + [Python 3](https://www.python.org/download/releases/3.0/)
 
-## Installation Procedure 
+# Installation Procedure 
 
 _NeuroMorphoVis_ can be installed on __Linux__ and __macOSX__ as follows:
 
@@ -75,7 +80,7 @@ cd VALID_DIRECTORY/blender-neuromorphovis
 </p>
 
 
-## Sample Morphologies 
+# Sample Morphologies 
 
 To test the package, a set of sample morphology files (in SWC and H5 formats) are available to download from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.0.0/sample-morphologies.zip). Other SWC morphologies are available from [NeuroMorpho.org](http://neuromorpho.org/).
 
