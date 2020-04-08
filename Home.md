@@ -1,5 +1,9 @@
 # Introduction 
 
+<p align="center">
+  <img src="images/logos/neuromorphovis-logo.png" width=700>
+</p>
+
 ## Features
 
 + Automated analysis of neuronal morphology skeletons that are digitally reconstructed from optical microscopy stacks. 
