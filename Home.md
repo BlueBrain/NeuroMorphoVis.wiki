@@ -92,7 +92,7 @@ Users can easily configure and use _NeuroMorphoVis_ via editable configuration f
 Please refer to the [github issue tracker](https://github.com/BlueBrain/NeuroMorphoVis/issues?utf8=%E2%9C%93&q=) for fixed and open bugs. User can also report any bugs and request new features needed for their research. We are happy to provide direct [support](#contact) . 
 
 
-# Publication & Citation 
+# Publications & Citation 
 
 If you use _NeuroMorphoVis_ for your research, media design or other purposes, please cite our paper [NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology skeletons reconstructed from microscopy stacks](https://academic.oup.com/bioinformatics/article/34/13/i574/5045775) using the following entry:
 
@@ -185,7 +185,7 @@ _NeuroMorphoVis_ is available to download and use under the GNU General Public L
 
 # Contact
 
-For more information on NeuroMorphoVis, comments or suggestions, please contact:
+For more information on _NeuroMorphoVis_, comments or suggestions, please contact:
 
 __Marwan Abdellah__  
 Scientific Visualiation Engineer  
