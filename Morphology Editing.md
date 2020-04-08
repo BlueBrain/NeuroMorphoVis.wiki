@@ -5,6 +5,7 @@
   * [Opening the Morphology Editing Panel](#opening-the-morphology-editing-panel)
   * [Editing Morphology](#editing-morphology)
   * [Notes](#notes)
+  
 # Morphology Editing Panel
 In certain cases, in particular, when a morphology file is downloaded from an open database, this morphology could be broken, i.e. self-intersecting branches or overlapping samples on any of its arbors. For such reasons, we have added a little utility that allows the user to sketch the morphology skeleton and edit the skeleton samples by moving the samples from one point to another. Then, the user can either export this modified morphology skeleton or to use it for other toolboxes in _NeuroMorphoVis_.
 
