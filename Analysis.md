@@ -145,6 +145,18 @@ We summarize the morphology bounding box by
 
 Note that the width, height, depth of the morphology bounds are computed along the X, Y and Z axes respectively.  
 
+<p align="center">
+<img src="images/modules/analysis/front.png" width=550>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/side.png" width=550>
+</p>
+
+<p align="center">
+<img src="images/modules/analysis/top.png" width=550>
+</p>
+
 ## General Kernels 
 
 ### Number of Samples 

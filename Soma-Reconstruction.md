@@ -1,3 +1,34 @@
+## Table of Contents 
+
+- [Soma Reconstruction Toolbox](#soma-reconstruction-toolbox)
+  * [Why this Toolbox?](#why-this-toolbox-)
+  * [User Interface](#user-interface)
+  * [Opening the Soma Toolbox](#opening-the-soma-toolbox)
+- [Soma Reconstruction Methods](#soma-reconstruction-methods)
+  * [MetaBalls](#metaballs)
+    + [MetaBalls Resolution](#metaballs-resolution)
+  * [SoftBody](#softbody)
+  * [Profile](#profile)
+  * [Soft Body Parameters](#soft-body-parameters)
+    + [Simulation Steps](#simulation-steps)
+    + [Stiffness](#stiffness)
+      - [Other Notes](#other-notes)
+    + [Radius Scale Factor](#radius-scale-factor)
+    + [Subdivisions](#subdivisions)
+    + [Irregular Subdivision](#irregular-subdivision)
+  * [Let's Reconstruct a Soma Mesh](#let-s-reconstruct-a-soma-mesh)
+- [Rendering Soma](#rendering-soma)
+  * [Rendering Options](#rendering-options)
+    + [Frame Resolution](#frame-resolution)
+    + [View Dimensions](#view-dimensions)
+  * [Rendering Still Image](#rendering-still-image)
+  * [Rendering Animations](#rendering-animations)
+    + [360 Sequences](#360-sequences)
+    + [Progressive Reconstruction Sequences](#progressive-reconstruction-sequences)
+- [Exporting a Soma Mesh](#exporting-a-soma-mesh)
+- [References](#references)
+
+
 # Soma Reconstruction Toolbox 
 
 ## Why this Toolbox?
