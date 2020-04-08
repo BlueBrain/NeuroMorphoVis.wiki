@@ -1,3 +1,17 @@
+## Table of Contents 
+
+- [Rationale](#rationale)
+- [Landing](#landing)
+- [Using the Toolboxes](#using-the-toolboxes)
+  * [Input / Output](#input---output)
+  * [Morphology Analysis](#morphology-analysis)
+  * [Morphology Editing](#morphology-editing)
+  * [Soma Reconstruction](#soma-reconstruction)
+  * [Morphology Reconstruction](#morphology-reconstruction)
+  * [Mesh Reconstruction](#mesh-reconstruction)
+  * [About](#about)
+- [Navigation](#navigation)
+
 # Rationale 
 To make it accessible to scientists with minimal programming knowledge or even with no programming experience at all, the core functionality of _NeuroMorphoVis_ is exposed to users via friendly graphical user interface to allow them to navigate and adjust the parameters of the different toolboxes. This page provides a detailed guide to use _NeuroMorphoVis_ from its GUI. 
 

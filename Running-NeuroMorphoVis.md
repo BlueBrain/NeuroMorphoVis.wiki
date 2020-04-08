@@ -1,6 +1,9 @@
-# Running NeuroMorphoVis 
+## Table of Contents 
+- [Linux](#linux)
+- [macOSX](#macosx)
+- [Navigation](#navigation)
 
-## Linux 
+# Linux 
 
 > **NOTE:** The following steps are tested on __Ubuntu__ and __RedHat__ only.  
 
@@ -52,7 +55,7 @@
 
 7. After loading the morphology, you can switch between the different toolboxes (or panels) to perform different operations on the morphology (analysis, visualization, rendering, meshing, etc...)  
 
-## macOSX
+# macOSX
 1. Open the directory where you downloaded and extracted your package.
 <p align="center">
 	<img src="images/installation/mac/install-mac-1.jpg" width=800>
