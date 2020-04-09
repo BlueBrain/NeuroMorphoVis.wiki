@@ -530,6 +530,24 @@ RENDER_TO_SCALE=yes
 FULL_VIEW_SCALE_FACTOR=10.0
 ```
 
+## Camera View 
+Users can render the following camera views of the morphology:
+
++ Front 
++ Side 
++ Top 
+
+<p align="center">
+  <img src="images/modules/morphology/views.jpeg" width=600>
+</p>
+
+This option can be set in the configuration file as follows:
+```python
+# Camera view
+CAMERA_VIEW=front
+```
+
+
 ## Rendering Animation 
 
 _NeuroMorphoVis_ can render __360__ sequences for the reconstructed meshes. 
