@@ -48,7 +48,7 @@
     + [SoftBody](#softbody)
   * [Maximum Branching Order (per type)](#maximum-branching-order--per-type-)
 - [Colors and Materials Options](#colors-and-materials-options)
-- [Morphology Rendering](#morphology-rendering)
+- [Morphology Rendering: Let's Render a Morphology](#morphology-rendering--let-s-render-a-morphology)
     + [Wide Shot](#wide-shot)
     + [Mid Shot](#mid-shot)
     + [Close Up](#close-up)
@@ -58,10 +58,11 @@
   * [Camera View](#camera-view)
   * [Rendering Animation](#rendering-animation)
     + [360](#360)
-    + [__Progressive__](#--progressive--)
+    + [Progressive](#progressive-1)
   * [Morphology Export Options](#morphology-export-options)
     + [SWC](#swc)
     + [Segments](#segments)
+    + [Blender](#blender)
 - [Navigation](#navigation)
 
 
