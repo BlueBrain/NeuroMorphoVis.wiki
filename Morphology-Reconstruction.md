@@ -162,7 +162,7 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 
 ## Disconnected Sections
 
-The morphology skeleton is drawn as a list of sections, where each section is an independent object that is disconnected from the neighboring sections. The section object is a polyline composed of a list of samples.  
+The morphology skeleton is drawn as a list of sections, where each section is an independent object that is disconnected from the neighboring sections. The section object is a polyline composed of a list of samples. Note how each section is assigned a different color in the following image. 
 
 <p align="center">
   <img src="images/modules/morphology/disconnected_sections.jpeg" width=800>
@@ -176,7 +176,7 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 
 ## Disconnected Segments 
 
-Each segment in the morphology is drawn as an independent object that is disconnected from the neighboring segments. The segment is a simplified polyline reconstructed from connecting two samples only along the section. This drawing scheme is very useful to visualize and debug the sampling of every section.  
+Each segment in the morphology is drawn as an independent object that is disconnected from the neighboring segments. The segment is a simplified polyline reconstructed from connecting two samples only along the section. This drawing scheme is very useful to visualize and debug the sampling of every section. Note how the segments in the morphology are assigned alternating black and white colors in the following image.
 
 <p align="center">
   <img src="images/modules/morphology/disconnected-segments.jpeg" width=800>
@@ -190,7 +190,7 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 
 ## Connected Sections 
 
-This method draws the morphology as a series of connected sections like a stream from the root section to the leaf on every arbor.
+This method draws the morphology as a series of connected sections like a stream from the root section to the leaf on every arbor. 
 
 <p align="center">
   <img src="images/modules/morphology/connected-sections.jpeg" width=800>
@@ -225,6 +225,13 @@ This mode visualizes the progressive generation of the arbors from the soma.
   <img src="images/modules/morphology/progressive.gif" width=500>
 </p>
 
+To visualize the progressive reconstruction of the neuron, select the __Progressive__ mode from the __Methods__ menu, and then click on the Play button as shown below. 
+
+<p align="center">
+  <img src="images/modules/morphology/play_button.jpg" width=800>
+</p>
+
+
 This mode is only allowed from the GUI. It cannot be set in the configuration file. Nevertheless, a progressive reconstruction sequence can be generated from the configuration file by setting the following rendering parameter to yes:
 ```python
 # Render a sequence of frames reflecting the progressive skeleton reconstruction 
@@ -233,7 +240,7 @@ RENDER_NEURON_MORPHOLOGY_PROGRESSIVE=yes
 
 ## Samples 
 
-The morphology is drawn as a list of spheres, where every sphere represents a sample in the morphology.
+The morphology is drawn as a list of spheres, where every sphere represents a sample in the morphology. This mode is useful to visualize the distributions of the samples along the arbors, but it might take several seconds to draw all the spheres for a relatively large morphology (with more than 5000 samples). 
 
 <p align="center">
   <img src="images/modules/morphology/samples.jpeg" width=800>
@@ -247,7 +254,7 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=samples
 
 ## Dendrogram  
 
-This mode draw a three-dimensional dendrogram of the morphology. 
+This mode draw a three-dimensional dendrogram of the morphology. Note that the subtrees are color-coded by the same colors in the morphology and dendrogram plots. These colors can be selected by the user from the __Morphology Colors__ section in the panel before rendering the images. 
 
 <p align="center">
   <img src="images/modules/morphology/neuron_dendrogram.jpeg" width=800>
