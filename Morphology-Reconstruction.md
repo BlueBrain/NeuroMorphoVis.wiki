@@ -1,6 +1,5 @@
 ## Table of Contents
 
-  * [Table of Contents](#table-of-contents)
 - [Morphology Reconstruction & Visualization](#morphology-reconstruction---visualization)
   * [What is a Morphology Skeletion?](#what-is-a-morphology-skeletion-)
   * [Morphology Components](#morphology-components)

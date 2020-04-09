@@ -184,7 +184,7 @@ This plot shows the dendrogram of the neuron. The color codes reflect each arbor
 The total number of samples (or digitized points) in the morphology or per arbor. 
 
 <p align="center">
-  <img src="images/modules/analysis_kernels/samples_per_arbor.jpeg" width=700>
+  <img src="images/modules/analysis_kernels/samples_per_arbor.jpeg" width=800>
 </p>
 
 ### Number of Segments 
@@ -198,7 +198,7 @@ The total number of segments (or strands) in the morphology or per arbor. The nu
 The total number of sections (or branches) in the morphology or per arbor. The following neuron has seven sections. 
 
 <p align="center">
-  <img src="images/modules/analysis_kernels/sections_per_arbor.jpeg" width=700>
+  <img src="images/modules/analysis_kernels/sections_per_arbor.jpeg" width=800>
 </p>
 
 ### Apical Dendrites 
@@ -240,7 +240,7 @@ The number of arbors (branches) that emanate directly from the soma. Each stem i
 The total number number of terminal tips (samples terminating leaf nodes in the graph) in the morphology or per arbor. The following neuron has 13 terminal tips.
 
 <p align="center">
-  <img src="images/modules/analysis_kernels/terminal_tips.jpeg" width=700>
+  <img src="images/modules/analysis_kernels/terminal_tips.jpeg" width=800>
 </p>
 
 
@@ -248,7 +248,7 @@ The total number number of terminal tips (samples terminating leaf nodes in the 
 The total number of bifurcations (or sections with two children) in the morphology or per arbor. The following neuron has only two bifurcations.
 
 <p align="center">
-  <img src="images/modules/analysis_kernels/bifurcations_per_arbor.jpeg" width=700>
+  <img src="images/modules/analysis_kernels/bifurcations_per_arbor.jpeg" width=800>
 </p>
 
 ### Number of Trifurcations 
@@ -258,9 +258,14 @@ The total number of trifurcations (or sections with three children) in the morph
 The maximum branching order of all the arbors in the morphology or per arbor. 
 
 <p align="center">
-  <img src="images/modules/analysis_kernels/branching_order_per_arbor.jpeg" width=700>
+  <img src="images/modules/analysis_kernels/branching_order_per_arbor.jpeg" width=800>
 </p>
 
+### Contraction 
+
+<p align="center">
+  <img src="images/modules/analysis_kernels/contraction.jpeg" width=800>
+</p>
 
 ### Maximum Path Distance 
 The maximum distance along an arbor from its root sample to its most far leaf in the morphology. 
@@ -285,13 +290,43 @@ The radius of the largest sample in the morphology or per arbor.
 ### Average Sample Radius 
 The avaerage radius of all the samples sample in the morphology or per arbor.
 
+### Burke Taper
+The Burke taper range per arbor.
+
+<p align="center">
+  <img src="images/modules/analysis_kernels/burke_taper.jpeg" width=800>
+</p>
+
+### Daughter Ratio 
+
+<p align="center">
+  <img src="images/modules/analysis_kernels/daughter_ratio.jpeg" width=800>
+</p>
+
+### Parent Daughter Ratio 
+
+<p align="center">
+  <img src="images/modules/analysis_kernels/parent_daughter_ratio.jpeg" width=800>
+</p>
+
+
+
 ## Angles Kernels 
 
 ### Local Bifurcation Angles 
 The local bifurcation angle is computed from the first two samples along the section. We compute the minimum, maximum and average local bifurcation angles in the morphology or per arbor.
 
+<p align="center">
+  <img src="images/modules/analysis_kernels/local_bifurcation_angle.jpeg" width=800>
+</p>
+
 ### Global Bifurcation Angles
 The global bifurcation angle is computed from the first and last samples of the section. We compute the minimum, maximum and average global bifurcation angles in the morphology or per arbor.
+
+<p align="center">
+  <img src="images/modules/analysis_kernels/global_bifurcation_angle.jpeg" width=800>
+</p>
+
 
 ## Length Kernels 
 
