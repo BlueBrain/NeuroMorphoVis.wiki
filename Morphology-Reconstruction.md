@@ -675,7 +675,7 @@ To understand the difference between the different shots in general, you can ref
 The spatial extent of a wide shot image spans that of the entire morphology, even if we limit the branching order to certain level. To render a wide shot view of the mesh, the option _Wide Shot_ must be selected before clicking on any rendering button.
 
 <p align="center">
-  <img src="images/modules/rendering/wide_shot_all.jpeg" width=800><br />
+  <img src="images/modules/rendering/wide_shot_all.jpeg" width=800><br>
   <figcaption><center>
   Rendering of a reconstructed mesh from a morphology   
   </figcaption>
@@ -700,15 +700,15 @@ RENDERING_VIEW=wide-shot
 The spatial extent of a mid shot image is limited to the bounding box of _only_ the arbors reconstructed at a specific branching order. To render a mid shot view of the mesh, the option _Mid Shot_ must be selected before clicking on any rendering button. 
 
 <p align="center">
-  <img src="images/modules/rendering/wide_mid_views.jpeg" width=800><br />
-  <figcaption><center>
+  <img src="images/modules/rendering/wide_mid_views.jpeg" width=800><br>
+  <figcaption>Left: a morphology reconstructed with all of its branches (with the largest branching order for all the arbors). The wide view is the extent of this morphology. Right: a morphology reconstructed with maximum branching order of two for the axon, but if the Wide Shot view is used to render the morphology, the extent of the image will be calculated based on the morphology reconstructed on the right. This module is helpful to make frames used for transitions. <center>
   </figcaption>
 </p>
 
 <p align="center">
   <img src="images/modules/rendering/mid_shots.jpeg" width=800><br>
   <figcaption><center>
-  Three Mid Shot renderings of a reconstructed mesh from the soma morphology at different maximum branching orders. From left to right, the maximum branching order of the basal dendrites is set to two, three and four. All the images have the same base resolution of 2048. 
+  Three Mid Shot renderings of a reconstructed mesh from the same morphology at different maximum branching orders. From left to right, the maximum branching order of the basal dendrites is set to two, three and four. All the images have the same base resolution of 2048. 
   </figcaption>
 </p>
 
@@ -841,7 +841,6 @@ Users can export the drawn morphology skeleton into multiple file formats includ
 + __Blender Format__ (or .blend)
 
  
-
 ### SWC
 
 This is the standard file format adopted by the neuroscience community. In this format, the skeleton is represented by a list of samples, where each sample in this list has the following structure:
