@@ -663,7 +663,7 @@ All available shaders in _NeuroMorphoVis_ are demonstrated in this [page](https:
   <img src="images/modules/meshes/mesh_rendering.jpeg" width=800>
 </p>
 
-# Morphology Rendering  
+# Morphology Rendering: Let's Render a Morphology  
 + __Wide Shot__
 + __Mid Shot__
 + __Close Up__
@@ -779,16 +779,20 @@ RENDER_TO_SCALE=yes
 FULL_VIEW_SCALE_FACTOR=10.0
 ```
 
-
 ## Camera View 
-Users can render the following camera views of the morphology:
+After setting all the rendering parameters as shown in the previous steps, the users can render an image of the morphology using any of the following buttons:
 
-+ Front 
-+ Side 
-+ Top 
++ __Front__
+This button renders the front view of the reconstructed morphology.
+
++ __Side__
+This button render the side view of the reconstructed morphology.
+
++ __Top__ 
+This button renders the top view of the reconstructed morphology.
 
 <p align="center">
-  <img src="images/modules/morphology/rendering-views.jpeg" width=600>
+  <img src="images/modules/morphology/views.jpeg" width=600>
 </p>
 
 This option can be set in the configuration file as follows:
@@ -814,7 +818,7 @@ The user can render a 360 movie to visualize the morphology from different views
 RENDER_NEURON_MORPHOLOGY_360=yes
 ```
 
-### __Progressive__  
+### Progressive  
 The user can render a progressive animation showing the progressive reconstruction (or the growth) of the morphology.
 
 <p align="center">
@@ -849,7 +853,9 @@ This is the standard file format adopted by the neuroscience community. In this 
 + Sample radius
 + The index of the parent sample
 
-For further details about this format, you can refer to this [link](http://www.neuronland.org/NLMorphologyConverter/MorphologyFormats/SWC/Spec.html). 
+For further details about this format, you can refer to this [link](http://www.neuronland.org/NLMorphologyConverter/MorphologyFormats/SWC/Spec.html).
+
+To export the morphology into a .swc file, click on the __SWC (.swc)__ button under the Save Morphology As section.
  
 ### Segments 
 
@@ -869,6 +875,14 @@ The structure of a .segments file with 100 segments looks like this:
 
 An example of this file is available in this [link](data/morphologies/C050398B-I4_-_Scale_x1.000_y0.975_z1.000_-_Clone_5.segments).
 
+To export the morphology into a .segments file, click on the __Segment (.segments)__ button under the Save Morphology As section.
+
+
+### Blender 
+
+To export the morphology into a .blend file, click on the __Blender Format (.blend)__ button under the Save Morphology As section. 
+
+> __Note__ The saved file must be opened with the same Blender version used to export the file. If the file is saved with Blender 2.7, you can load it with Blender 2.8 but not vice verse.
 
 # Navigation 
 

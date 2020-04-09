@@ -81,13 +81,13 @@ The outline view of the morphology will disappear and the polylines will re-appe
 </p>
 
 A comparison between the section before and after the editing is shown in the following figure. 
+
 <p align="center">
   <img src="images/modules/editing/10-comparison.jpeg" width=800>
 </p>
 
 You can export this modified skeleton by clicking on the __SWC(.swc)__ export button in the __Morphology Editing__ panel. 
 
-A comparison between the section before and after the editing is shown in the following figure. 
 <p align="center">
   <img src="images/modules/editing/11-swc.png" width=300>
 </p>
