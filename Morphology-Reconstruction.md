@@ -581,12 +581,18 @@ SET_SECTION_RADII=scaled
 RADII_SCALE_FACTOR=1.0
 ```
 
-
 ## Soma 
+
+Users can select to draw the soma as a seprate object in the scene using one of the following options:
+
 + Ignore 
 + Sphere 
 + MetaBalls 
 + SoftBody 
+
+<p align="center">
+  <img src="images/modules/morphology/soma_types.jpeg" width=800>
+</p>
 
 ### Ignore
 Ignore the soma object and do not display it when the morphology is drawn.
@@ -604,6 +610,7 @@ Draw the soma as a symbolic sphere ceneterd at the origin.
 
 ### MetaBalls 
 Use the MetaBalls algotirhm to build a three-dimensional profile that approximates the soma shape.
+Note that the parameters of the soma can be adjusted from the __Soma Reconstruction__ panel and they will get automatically applied while drawing the morphology.
 
 <p align="center">
   <img src="images/modules/morphology/soma-meta-ball.jpeg" width=800>
@@ -611,12 +618,13 @@ Use the MetaBalls algotirhm to build a three-dimensional profile that approximat
 
 ### SoftBody
 Use the soft body physics to simulate the growth of a soma profile using the physics engine of Blender. 
+Note that the parameters of the soma can be adjusted from the __Soma Reconstruction__ panel and they will get automatically applied while drawing the morphology.
 
 <p align="center">
   <img src="images/modules/morphology/soma-soft-body.jpeg" width=800>
 </p>
 
-## Branching Order (per type)
+## Maximum Branching Order (per type)
 + Build Axon 
 + Build Apical Dendrite 
 + Build Basal Dendrites 
