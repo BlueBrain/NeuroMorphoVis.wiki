@@ -248,10 +248,6 @@ The total number number of terminal tips (samples terminating leaf nodes in the 
 The total number of bifurcations (or sections with two children) in the morphology or per arbor. The following neuron has only two bifurcations.
 
 <p align="center">
-  <img src="images/modules/analysis/sections.jpeg" width=600>
-</p>
-
-<p align="center">
   <img src="images/modules/analysis_kernels/bifurcations_per_arbor.jpeg" width=700>
 </p>
 
@@ -395,12 +391,14 @@ The total number of short sections (length is smaller than the sum of the radii 
 
 > __Note__ <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>The table of contents was generated automatically with markdown-toc.</a></i></small>
 
-# Links 
-+ Starting 
+# Navigation 
 
-  + [Downlading NeuroMorphoVis]()
-  + [Installing NeuroMorphoVis]()
-  + [Running NeuroMorphoVis]()
++ Starting 
+  + [Home](https://github.com/BlueBrain/NeuroMorphoVis/wiki)
+  + [Downlading NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki#downloading-package)
+  + [Installing NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Installation)
+  + [Running NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Running-NeuroMorphoVis)
+  + [FAQs](https://github.com/BlueBrain/NeuroMorphoVis/wiki/FAQs)
 
 + Panels 
 
@@ -410,15 +408,22 @@ The total number of short sections (length is smaller than the sum of the radii 
   + [Soma Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Soma-Reconstruction)
   + [Morphology Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Reconstruction)
   + [Mesh Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Mesh-Reconstruction)
-  + [About NeuroMorphoVis]()
+  + [About NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki/About)
 
-+ 
-  + [Analysis Kernels]()
-  + [Colors & Shading]()
-  + [Configuration File]()
++ Other Links 
 
+  + [Analysis Kernels](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Analysis)
+  + [Colors & Shading](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Colors-&-Shading)
+  + [Configuration File](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Configuration-File)
 
+--- 
 
+<p align="center">
+  <img src="images/logos/neuromorphovis-logo.png" width=500>
+</p>
 
+<p align="center">
+  <img src="images/logos/epfl-logo.jpg" width=200>
+</p>
 
 
