@@ -492,24 +492,95 @@ This option adjusts the number of sides of the bevel object used to interpolate 
   </figcaption>
 </p>
 
-
 ## Radii 
+
+In certain cases, the radii of the morphological samples are very small or even zero. It is advisable to change the value of the actual radii to be able to visualize the morphology. The following options are available:
+
 + Original 
 + Unified 
 + Type Unified 
 + Scaled  
 
+<p align="center">
+  <img src="images/modules/morphology/radii_values.jpeg" width=800><br>
+  <figcaption>
+  <center>From left to right: original, unified, type-unified and scaled.
+  </figcaption>
+</p>
+
 ### Original 
 The radii of samples of the drawn skeleton will be the same as those loaded from the original morphology file. 
 
+<p align="center">
+  <img src="images/modules/morphology/original_radius.jpeg" width=700>
+</p>
+
+This option can be set in the configuration file as follows:
+```python
+# Section radii 
+SET_SECTION_RADII=default
+```
+
 ### Unified
-The radii of all the samples in the entire morphology are set to a unified value given by the user. If this option is selected, the slider __Fixed Radius Value__ will appear in the GUI to set the unified radius.
+The radii of all the samples in the entire morphology are set to a unified value given by the user. If this option is selected, the slider __Fixed Radius Value__ will appear in the GUI to set the unified radius. 
+
+
+<p align="center">
+  <img src="images/modules/morphology/gui-unified.png" width=300>
+</p>
+
+This option is very useful to visualize broken morphologies that have samples with zero radii. For example, the radius of all the samples in the morphology is set to a unified value of one as shown in the following image.
+
+<p align="center">
+  <img src="images/modules/morphology/unified.jpeg" width=700>
+</p>
+
+This option can be set in the configuration file as follows:
+```python
+# Section radii 
+SET_SECTION_RADII=fixed
+
+# Section fixed radius value if the 'SET_SECTION_RADII=fixed' method is used, otherwise ignored
+FIXED_SECTION_RADIUS=2.0
+```
 
 ### Type Unified
 The radii of all the samples in the different branches (axon, apical dendrite and basal dendrites) will be set to unified values specific to axon, apical dendrite and basal dendrites. 
+If this option is selected, the following sliders __Axon Radius__, __Apical Dendrite Radius__ and __Basal Dendrites Radius__ will appear in the GUI to set the unified radii of the axon, apical dendrites and basal dendrites respectively.
+
+<p align="center">
+  <img src="images/modules/morphology/gui-type-unified.png" width=300>
+</p>
+
+
+In the following example, the radii of the apical dendrite, basal dendrites and axon are set to 3.0, 2.0 and 1.0 respectively. 
+
+<p align="center">
+  <img src="images/modules/morphology/type_unified.jpeg" width=700>
+</p>
 
 ### Scaled
-Scale the radii of all the samples in the morphology with a scale factor given by the user.
+Scale the radii of all the samples in the morphology with a scale factor given by the user. If this option is selected, the slider __Radius Scale Factor__ will appear in the GUI to set the scale factor used to scale the samples.
+
+<p align="center">
+  <img src="images/modules/morphology/gui-scaled.png" width=300>
+</p>
+
+The radii of the samples in the following morphology are scaled by a 1.5 factor compared to those loaded from the original morphology file. 
+
+<p align="center">
+  <img src="images/modules/morphology/scaled.jpeg" width=700>
+</p>
+
+This option can be set in the configuration file as follows:
+```python
+# Section radii 
+SET_SECTION_RADII=scaled
+
+# Radii scale factor if the 'SET_SECTION_RADII=scaled' method is used, otherwise ignored
+RADII_SCALE_FACTOR=1.0
+```
+
 
 ## Soma 
 + Ignore 
