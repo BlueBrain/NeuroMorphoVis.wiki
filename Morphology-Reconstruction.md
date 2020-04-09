@@ -139,6 +139,14 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
 + __Samples__ 
 + __Dendrogram__  
 
+
+<p align="center">
+  <img src="images/modules/morphology/reconstruction_methods.png" width=800><br>
+  <figcaption>
+  We implemented in NeuroMorphoVis different algorithms for visualizing neuronal morphologies. The skeleton is visualized as a set of disconnected segments shaded in alternating colors (black and white) in (A) and using the same colors for each component in (B), where each segment is represented by a tapered cylinder along its two samples. (C) The skeleton is visualized as a set of disconnected sections, where each is drawn as a single polyline. (D) For comparative studies, we implemented a similar method to neuroConstruct where the different sections are joint using uniform spheres (in yellow) (Gleeson et al., 2007). (E) The skeleton is visualized as a set of connected sections, where all the sections that belong to the same branch are drawn as a single polyline object. (F) The skeleton is visualized as a joint object where all the neurites are connected to the soma that is represented by a uniform sphere whose radius is set to the mean of the soma. (G) The soma is reconstructed on a physically plausible basis and connected to all the arbors, and the entire morphological skeleton is integrated into a single object. In (B–G), the soma, basal dendrites and axon are colored in orange, red and light blue, respectively.
+  </figcaption>
+</p>
+
 The method can be selected in GUI from the __Method__ drop down list under the reconstruction options as shown below.
 
 <p align="center">
