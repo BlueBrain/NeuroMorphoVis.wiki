@@ -59,7 +59,7 @@
   * [Camera View](#camera-view)
   * [Rendering Animation](#rendering-animation)
     + [360](#360)
-    + [__Progressive__](#--progressive--)
+    + [Progressive](#progressive)
   * [Morphology Export Options](#morphology-export-options)
     + [SWC](#swc)
     + [Segments](#segments)
@@ -141,9 +141,9 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
 
 
 <p align="center">
-  <img src="images/modules/morphology/reconstruction_methods.png" width=800><br>
+  <img src="images/modules/morphology/reconstruction_methods.png" width=800><br \>
   <figcaption>
-  We implemented in NeuroMorphoVis different algorithms for visualizing neuronal morphologies. The skeleton is visualized as a set of disconnected segments shaded in alternating colors (black and white) in (A) and using the same colors for each component in (B), where each segment is represented by a tapered cylinder along its two samples. (C) The skeleton is visualized as a set of disconnected sections, where each is drawn as a single polyline. (D) For comparative studies, we implemented a similar method to neuroConstruct where the different sections are joint using uniform spheres (in yellow) (Gleeson et al., 2007). (E) The skeleton is visualized as a set of connected sections, where all the sections that belong to the same branch are drawn as a single polyline object. (F) The skeleton is visualized as a joint object where all the neurites are connected to the soma that is represented by a uniform sphere whose radius is set to the mean of the soma. (G) The soma is reconstructed on a physically plausible basis and connected to all the arbors, and the entire morphological skeleton is integrated into a single object. In (B–G), the soma, basal dendrites and axon are colored in orange, red and light blue, respectively.
+  We implemented in NeuroMorphoVis different algorithms for visualizing neuronal morphologies. The skeleton is visualized as a set of disconnected segments shaded in alternating colors (black and white) in (A) and using the same colors for each component in (B), where each segment is represented by a tapered cylinder along its two samples. (C) The skeleton is visualized as a set of disconnected sections, where each is drawn as a single polyline. (D) For comparative studies, we implemented a similar method to neuroConstruct where the different sections are joint using uniform spheres (in yellow) (Gleeson et al., 2007). (E) The skeleton is visualized as a set of connected sections, where all the sections that belong to the same branch are drawn as a single polyline object. (F) The skeleton is visualized as a joint object where all the neurites are connected to the soma that is represented by a uniform sphere whose radius is set to the mean of the soma. (G) The soma is reconstructed on a physically plausible basis and connected to all the arbors, and the entire morphological skeleton is integrated into a single object. In (B–G), the soma, basal dendrites and axon are colored in orange, red and light blue, respectively. 
   </figcaption>
 </p>
 
@@ -162,10 +162,10 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=disconnected-sections
 
 ## Disconnected Sections
 
-The morphology skeleton is drawn as a list of sections, where each section is an independent object that is disconnected from the neighboring sections. The section object is a polyline composed of the section samples.  
+The morphology skeleton is drawn as a list of sections, where each section is an independent object that is disconnected from the neighboring sections. The section object is a polyline composed of a list of samples.  
 
 <p align="center">
-  <img src="images/modules/morphology/disconnected-sections.jpeg" width=800>
+  <img src="images/modules/morphology/disconnected_sections.jpeg" width=800>
 </p>
 
 This mode can be set in the configuration file as follows:
@@ -250,7 +250,7 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=samples
 This mode draw a three-dimensional dendrogram of the morphology. 
 
 <p align="center">
-  <img src="images/modules/morphology/dendrogram.jpeg" width=300>
+  <img src="images/modules/morphology/neuron_dendrogram.jpeg" width=800>
 </p>
 
 ```python
