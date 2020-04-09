@@ -203,7 +203,7 @@ Users can assign multipl shaders or materials to the different compartments of t
 + __Apical Dendrite Color__
 + __Spines Color__ (optional if the spines are generated)
 
-All available shaders in _NeuroMorphoVis_ are demonstrated in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Colors-&-Materials).
+All available shaders in _NeuroMorphoVis_ are demonstrated in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Colors-&-Shading).
 
 <p align="center">
   <img src="images/modules/meshes/mesh_rendering.jpeg" width=800>

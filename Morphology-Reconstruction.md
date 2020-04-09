@@ -591,7 +591,10 @@ Users can select to draw the soma as a seprate object in the scene using one of 
 + SoftBody 
 
 <p align="center">
-  <img src="images/modules/morphology/soma_types.jpeg" width=800>
+  <img src="images/modules/morphology/soma_types.jpeg" width=800><br>
+  <figcaption>
+  <center> From left to right: Ignore, Sphere, MetaBalls and SoftBody.
+  </figcaption>
 </p>
 
 ### Ignore
@@ -625,35 +628,66 @@ Note that the parameters of the soma can be adjusted from the __Soma Reconstruct
 </p>
 
 ## Maximum Branching Order (per type)
+Users can also remove (or hide) certain branches from the visualization based on their type. We added a three checkboxes to hide/view the different components of the morphology. 
+
 + Build Axon 
 + Build Apical Dendrite 
 + Build Basal Dendrites 
 
 <p align="center">
-  <img src="images/modules/morphology/arbors-selectivity.jpeg" width=800>
+  <img src="images/modules/morphology/arbors-selectivity.jpeg" width=800><br>
+  <figcaption>
+  <center> Arbors selectivity. From left to right: axon, apical dendrite and basal dendrites are set invisible respectively.
+  </figcaption>
 </p>
+
+This options allows also the user to manually set the maximum branching order per arbor in the morphology. It is quite useful when you want to visualize the arbors till certain branching order only and ignore the rest. 
 
 <p align="center">
-  <img src="images/modules/morphology/branching-orders.jpeg" width=800>
+  <img src="images/modules/morphology/branching-orders.jpeg" width=800><br>
+  <figcaption>
+  <center> Arbors maximum branching order. From left to right: maximum branching order is set to 2, 3 and 4 respectively..
+  </figcaption>
 </p>
 
-### Colors and Materials 
+# Colors and Materials Options 
+Users can assign multipl shaders or materials to the different compartments of the morphologies. This includes:
 
-### Morphology Rendering  
++ __Soma Color__
++ __Axon Color__
++ __Basal Dendrites Color__
++ __Apical Dendrite Color__
 
-## View 
-Users can render the following view of the morphology:
-+ Wide Shot
-+ Mid Shot
-+ Close Up
+All available shaders in _NeuroMorphoVis_ are demonstrated in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Colors-&-Shading).
+
+<p align="center">
+  <img src="images/modules/meshes/mesh_rendering.jpeg" width=800>
+</p>
+
+# Morphology Rendering  
++ __Wide Shot__
++ __Mid Shot__
++ __Close Up__
+
+To understand the difference between the different shots in general, you can refer to this [artlcie](https://www.bhphotovideo.com/explora/video/tips-and-solutions/filmmaking-101-camera-shot-types). 
 
 ### Wide Shot
+
+The spatial extent of a wide shot image spans that of the entire morphology, even if we limit the branching order to certain level. To render a wide shot view of the mesh, the option _Wide Shot_ must be selected before clicking on any rendering button.
+
 <p align="center">
-  <img src="images/modules/morphology/rendering-wide-shot-all.jpeg" width=800>
+  <img src="images/modules/rendering/wide_shot_all.jpeg" width=800><br />
+  <figcaption><center>
+  Rendering of a reconstructed mesh from a morphology   
+  </figcaption>
 </p>
 
 <p align="center">
-  <img src="images/modules/morphology/rendering-wide-shot-part.jpeg" width=800>
+  <img src="images/modules/rendering/wide_shots.jpeg" width=800>
+  <br />
+  <figcaption><center>
+  The maximum branching order of the axon is set to two and the basal dendrites is varied: two, three and four. Note that the light blue background represents the extent of the image.    
+  </figcaption>
 </p>
 
 This option can be set in the configuration file as follows:
@@ -662,19 +696,30 @@ This option can be set in the configuration file as follows:
 RENDERING_VIEW=wide-shot
 ```
 
-### Mid Shot 
+### Mid Shot
+
+The spatial extent of a mid shot image is limited to the bounding box of _only_ the arbors reconstructed at a specific branching order. To render a mid shot view of the mesh, the option _Mid Shot_ must be selected before clicking on any rendering button. 
 
 <p align="center">
-  <img src="images/modules/morphology/rendering-mid-shot-1.jpeg" width=800>
+  <img src="images/modules/rendering/wide_mid_views.jpeg" width=800><br />
+  <figcaption><center>
+  </figcaption>
 </p>
 
 <p align="center">
-  <img src="images/modules/morphology/rendering-mid-shot-2.jpeg" width=800>
+  <img src="images/modules/rendering/mid_shots.jpeg" width=800><br>
+  <figcaption><center>
+  Three Mid Shot renderings of a reconstructed mesh from the soma morphology at different maximum branching orders. From left to right, the maximum branching order of the basal dendrites is set to two, three and four. All the images have the same base resolution of 2048. 
+  </figcaption>
 </p>
 
 <p align="center">
-  <img src="images/modules/morphology/rendering-mid-shot-3.jpeg" width=800>
+  <img src="images/modules/rendering/wide_mid_shots.jpeg" width=800><br>
+  <figcaption><center>
+  The image on the left is created with the Mid Shot option and that on the right is created with the Wide Shot option. The two images are exactly the same becuase the neuron mesh is generated for a morphology at the maximum branching orders of all the branches.      
+  </figcaption>
 </p>
+
 
 This option can be set in the configuration file as follows:
 ```python 
@@ -683,49 +728,58 @@ RENDERING_VIEW=mid-shot
 ```
 
 ### Close Up
+If you select to render a closeup view of the mesh (around the soma) by clicking on the _Close Up_ button, then you can set the size of the closeup shot in the _Close Up Size_ field.
 
 <p align="center">
-  <img src="images/modules/morphology/rendering-close-ups.jpeg" width=800>
+  <img src="images/modules/rendering/closeups.jpeg" width=600><br />
+  <figcaption><center>Rendering three close-ups around the soma with Close Up Size of 10, 30 and 50 microns from top to bottom respectively. 
+  </figcaption>
 </p>
 
 This option can be set in the configuration file as follows:
 ```python 
-#Rendering view 
+# Rendering view 
 RENDERING_VIEW=close-up
 
 # Close up view dimensions (in microns)
 CLOSE_UP_VIEW_DIMENSIONS=20
 ```
 
+## Rendering Resolution
+_NeuroMorphoVis_ has support to set the resolution of the rendered images either to a _fixed_ resolution or based on the _dimensions of the morphology skeleton_. The later option is mandatory for images required for scientific articles. It allows users to render images _to scale_ and overlay a scale bar on the top of the image. 
 
-## Resolution 
-+ Fixed Resolution 
-Frame Resolution
-+ To Scale 
-Frame Scale 
+### Fixed
+The resolution of the image is defined by two parameters (width and height) in pixels, however, _NeuroMorphoVis_ forces the users to define the resolution of the image using a single parameter to avoid rendering an image with distrorted aspect ratio.  
+ 
+
+This option can be set in the configuration file as follows:
+```python 
+# Renders a frame to scale 
+RENDER_TO_SCALE=no
+
+
+# Frame resolution, only used if RENDER_TO_SCALE is set to no 
+FULL_VIEW_FRAME_RESOLUTION=4000
+```
+
+### To Scale 
+Before rendering the reconstructed mesh into an image, the three-dimensional bounding box (width, height and depth) of the mesh is automatically computed and the resolution of the image is defined based on _1) the bounding box of the mesh_ and _2) the rendering view_. For example if the bounding box of the mesh is 100 x 200 x 300 and a front view is rendered, then the resolution of the image will be set automatically set to 100 x 200. If the side view of the mesh is rendered, then the resolution of the image will be set to 200 x 300 and finally if the top view is rendered, then the resolution of the image will be set to 300 x 100. If the user wants to render an image to scale, then option __To Scale__ must be selected. In this case, each pixel will correspond in the image to 1 micron, and the resolution of the image is limited to the dimensions of the morphology. To render higher resolution images, however to scale, we have addedd support to scale the resolution of the image using a scale factor that is defined by the user. When the user select the __To Scale__ option, the __Scale Factor__ slider appears below to give the user the control to select the most approriate scale factor that fits the objective ultimate objectives of the image. By default, the scale factor is set to 1. Note that increasing the scale factor will make the rendering process taking longer _O(NXM)_. A convenient range for the scale factor is 3-5.
 
 <p align="center">
-  <img src="images/modules/morphology/rendering-scale-factor.jpeg" width=800>
+  <img src="images/modules/rendering/scale_factors.jpeg" width=800><br />
+  <figcaption><center>Rendering the same mesh __to scale__ with multiple scale factors. From left to right: 1.0, 2.0, 4.0 and 8.0. Users can easily overlay a correct scale bar on top of the image. 
+  </figcaption>
 </p>
 
+This option can be set in the configuration file as follows:
+```python 
+# Renders a frame to scale 
+RENDER_TO_SCALE=yes
 
-## Image Format
-Users can export the rendered images in the following file formats:
+# Frame scale factor (only in case of RENDER_TO_SCALE is set to yes), default 1.0
+FULL_VIEW_SCALE_FACTOR=10.0
+```
 
-+ PNG (default)
-+ TIFF
-+ OpenEXR 
-+ JPEG 
-+ BMP 
-
-We recommend using TIFF or OpenEXR for high quality scientific figures or post-processing. For quick preview images, users are advised to use PNG, JPEG or BMP formats. 
-
-> NOTE: This option is not implemented for the configuration file. By default, all the images rendered from running _NeuroMorphoVis_ in the background mode will be PNGs. 
-
-## Background 
-Users can select to render morphology images with transparent or opaque backgrounds. If the __Transparent Background__ checkbox is selected, the morphology will be rendered with a transparent background. Otherwise, the option __Background Color__ will appear to set the RGB color of the background.  
-
-> NOTE: This option is only available from the GUI and cannot be set in the configuration file. 
 
 ## Camera View 
 Users can render the following camera views of the morphology:
