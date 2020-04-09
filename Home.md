@@ -1,7 +1,7 @@
 # Introduction 
 
 <p align="center">
-  <img src="images/logos/neuromorphovis-logo.png" width=700>
+  <img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/logos/neuromorphovis-logo.png" width=700>
 </p>
 
 ## Features
@@ -50,7 +50,7 @@ The tool is also extensible via its powerful python API that can be imported in 
 To make it accessible to end users with minimal programming knowledge or even with no programming experience at all, the core functionality of _NeuroMorphoVis_ is exposed to users via a friendly graphical user interface that would allow them to navigate and adjust the parameters of the different toolboxes seamlessly. A detailed guide to use NeuroMorphoVis from its GUI is available in this [user guide](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Graphical-User-Interface).
 
 <figure align="center">
-<img src="images/modules/panels/interface-2.8.jpeg" width=800>
+<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/modules/panels/interface-2.8.jpeg" width=800>
 <figcaption><center>A screen shot of a neuronal morphology skeleton reconstructed by  NeuroMorphoVis and sketched in the 3D view port of Blender. Note that the neurites are tagged with different colors (green for apical dendrite, red for basal dendrites and blue for the axon) and the soma (in yellow) is reconstructed as a realistic three-dimensional profile not as a sphere.</figcaption>
 </figure>
 
@@ -65,25 +65,25 @@ Users can easily configure and use _NeuroMorphoVis_ via editable configuration f
 # Gallery 
 
 <p align="center">
-	<img src="images/renderings/dancing-neuron.jpeg" width=350>
-	<img src="images/renderings/scary-neuron.jpeg" width=350>
+	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/renderings/dancing-neuron.jpeg" width=350>
+	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/renderings/scary-neuron.jpeg" width=350>
 </p>
 
 <p align="center">
-	<img src="images/renderings/bumpy-shading.png" width=704>
+	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/renderings/bumpy-shading.png" width=704>
 </p>
 
 <p align="center">
-	<img src="images/renderings/somata-ncc.jpeg" width=704>
+	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/renderings/somata-ncc.jpeg" width=704>
 </p>
 
 <p align="center">
-	<img src="images/renderings/neuron-group.jpeg" width=704>
+	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/renderings/neuron-group.jpeg" width=704>
 </p>
 
 <p align="center">	
-	<img src="images/renderings/fluorescent-neuron.jpeg" width=350>	
-	<img src="images/renderings/golgi-staining-neuron.jpeg" width=350>	
+	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/renderings/fluorescent-neuron.jpeg" width=350>	
+	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/renderings/golgi-staining-neuron.jpeg" width=350>	
 </p>
 
 
@@ -229,5 +229,5 @@ Blue Brain Project
   + [Configuration File](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Configuration-File) 
 
 <p align="center">
-	<img src="images/logos/epfl-logo.jpg" width=200>
+	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/logos/epfl-logo.jpg" width=200>
 </p>
