@@ -145,26 +145,43 @@ We summarize the morphology bounding box by
 
 Note that the width, height, depth of the morphology bounds are computed along the X, Y and Z axes respectively.  
 
+### Front View
+This plot shows an orthographic projection of the front view (XY) of the neuron. 
+
 <p align="center">
 <img src="images/modules/analysis/front.png" width=550>
 </p>
+
+### Side View 
+
+This plot shows an orthographic projection of the side view (ZY) of the neuron. 
 
 <p align="center">
 <img src="images/modules/analysis/side.png" width=550>
 </p>
 
+
+### Top View 
+
+This plot shows an orthographic projection of the top view (XZ) of the neuron. 
+
 <p align="center">
 <img src="images/modules/analysis/top.png" width=550>
+</p>
+
+
+### Dendrogram 
+
+This plot shows the dendrogram of the neuron. The color codes reflect each arbor in the neuron as shown in the projections.
+
+<p align="center">
+<img src="images/modules/analysis/dendrogram.png" width=550>
 </p>
 
 ## General Kernels 
 
 ### Number of Samples 
-The total number of samples (or digitized points) in the morphology or per arbor. The following neuron has 65 samples. 
-
-<p align="center">
-  <img src="images/modules/analysis/samples.jpeg" width=600>
-</p>
+The total number of samples (or digitized points) in the morphology or per arbor. 
 
 <p align="center">
   <img src="images/modules/analysis_kernels/samples_per_arbor.jpeg" width=700>
@@ -179,10 +196,6 @@ The total number of segments (or strands) in the morphology or per arbor. The nu
 
 ### Number of Sections 
 The total number of sections (or branches) in the morphology or per arbor. The following neuron has seven sections. 
-
-<p align="center">
-  <img src="images/modules/analysis/sections.jpeg" width=600>
-</p>
 
 <p align="center">
   <img src="images/modules/analysis_kernels/sections_per_arbor.jpeg" width=700>
