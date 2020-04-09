@@ -277,7 +277,7 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=dendrogram
 <p align="center">
   <img src="images/modules/morphology/skeleton_modes.jpeg" width=800><br>
   <figcaption><center>
-  Left: Original. Top-left: Tapered. Top-right: Zigzag. Bottom-left: Tapered-zigzag. Bottom-right: Stright.
+  Left: Original. Top-left: Tapered. Top-right: Zigzag. Bottom-left: Tapered-zigzag. Bottom-right: Straight.
   </figcaption>
 </p>
 
@@ -347,14 +347,35 @@ SKELETON=straight
 ```
 
 ## Branching Method
+When the __Connected Sections__ method is used to draw the skeleton, a parent section will get connected one of the child sections starting from the root section till the leaf one. The selection of this child section can be done based on the angles between the parent and the children or the their radii. 
+
+The following branchig methods are implements:
 + Angles 
 + Radii 
 
+<p align="center">
+  <img src="images/modules/morphology/branching.jpeg" width=800><br>
+  <figcaption><center>
+  Left: Radius-based branching. Right: Angle-based branching. Note that this is only available for the ConnectedSections method.
+  </figcaption>
+</p>
+
 ### Angles 
-Make the branching based on the angles at branching points
+
+Make the branching based on the angles at branching points. The parent is connected to the child with the largest angle to yield a smooth connection. 
+
+<p align="center">
+  <img src="images/modules/morphology/radii.jpeg" width=300>
+</p>
+
 
 ### Radii 
-Make the branching based on the radii of the children at the branching points.
+
+Make the branching based on the radii of the children at the branching points. The parent is connected to the child whose first sample radius is comparable.
+
+<p align="center">
+  <img src="images/modules/morphology/angles.jpeg" width=300>
+</p>
 
 ## Arbors to Soma
 This option defines how the arbors of the morphology will be connected to the soma when drawin the morphology. 
@@ -372,8 +393,6 @@ All the arbors of morphology will be extended to the origin of the soma.
 
 ### All Disconnected 
 All the arbors of the morphology will only be drawn starting from their the first sample of their initial segments. 
-
-
 
 ## Resampling 
 + None
