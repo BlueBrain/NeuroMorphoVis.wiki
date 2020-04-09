@@ -274,6 +274,13 @@ MORPHOLOGY_RECONSTRUCTION_ALGORITHM=dendrogram
 + __Tapered Zigzag__
 + __Straight__ 
 
+<p align="center">
+  <img src="images/modules/morphology/skeleton_modes.jpeg" width=800><br>
+  <figcaption><center>
+  Left: Original. Top-left: Tapered. Top-right: Zigzag. Bottom-left: Tapered-zigzag. Bottom-right: Stright.
+  </figcaption>
+</p>
+
 ### Original
 The morphology skeleton is drawn as loaded from the original file and no changes will be applied to it. 
 
