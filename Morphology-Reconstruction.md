@@ -483,6 +483,16 @@ MORPHOLOGY_RESAMPLING_SETP=1.0
 
 ## Arbor Quality 
 
+This option adjusts the number of sides of the bevel object used to interpolate the polylines of the morphology. By default this option is set to 16. Acceptable range for this parameter is between four and 64. 
+
+<p align="center">
+  <img src="images/modules/morphology/arbor_quality.jpeg" width=800><br>
+  <figcaption>
+  <center>Arbor quality. Top-left: 4. Top-right: 8. Bottom-left: 16. Bottom-right: 32.
+  </figcaption>
+</p>
+
+
 ## Radii 
 + Original 
 + Unified 
