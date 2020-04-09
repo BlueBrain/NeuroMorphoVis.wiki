@@ -368,7 +368,6 @@ Make the branching based on the angles at branching points. The parent is connec
   <img src="images/modules/morphology/radii.jpeg" width=300>
 </p>
 
-
 ### Radii 
 
 Make the branching based on the radii of the children at the branching points. The parent is connected to the child whose first sample radius is comparable.
@@ -395,10 +394,20 @@ All the arbors of morphology will be extended to the origin of the soma.
 All the arbors of the morphology will only be drawn starting from their the first sample of their initial segments. 
 
 ## Resampling 
+
+The follwoing section resampling options are available:
+
 + None
 + Adaptive Relaxed 
 + Adaptive Packed 
 + Fixed Step 
+
+<p align="center">
+  <img src="images/modules/morphology/resampling.jpeg" width=800><br>
+  <figcaption><center>
+  Resampling options. From left to right: None, Adaptive Packed, Adaptive Relaxed and Fixed Step.
+  </figcaption>
+</p>
 
 The resampling method can be set in the configuration file in the ```MORPHOLOGY/SOMA SKELETON PARAMETERS``` as follows: 
 
