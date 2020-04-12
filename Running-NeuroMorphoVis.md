@@ -1,5 +1,5 @@
 ## Table of Contents 
-- [Linux](#linux-&-windows)
+- [Linux & Windows](#linux-&-windows)
 - [macOSX](#macosx)
 - [Navigation](#navigation)
 
