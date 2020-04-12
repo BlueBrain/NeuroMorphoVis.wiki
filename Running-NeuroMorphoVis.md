@@ -6,7 +6,7 @@
 # Linux & Windows
 
 > **NOTE:** The following steps are tested on __Ubuntu__ and __RedHat__ only.  
-> **NOTE:** The following steps are aslo valid for Windows 10.  
+> **NOTE:** The following steps are also valid for Windows 10.  
 
 1. Open the directory where you downloaded and extracted your package.
 <p align="center">
