@@ -1,11 +1,11 @@
 ## Table of Contents 
-- [Linux](#linux)
+- [Linux & Windows](#linux--windows)
 - [macOSX](#macosx)
 - [Navigation](#navigation)
 
-# Linux 
+# Linux & Windows
 
-> **NOTE:** The following steps are tested on __Ubuntu__ and __RedHat__ only.  
+> **NOTE:** The following steps are tested on Windows 10, __Ubuntu__ and __RedHat__ only.
 
 1. Open the directory where you downloaded and extracted your package.
 <p align="center">

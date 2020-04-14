@@ -28,6 +28,7 @@ The current version of _NeuroMorphoVis_ is compatible with the following Blender
 + [Blender 2.79](http://download.blender.org/release/Blender2.79/)
 + [Blender 2.80](http://download.blender.org/release/Blender2.80/)
 + [Blender 2.81](http://download.blender.org/release/Blender2.81/)
++ [Blender 2.82](http://download.blender.org/release/Blender2.82/)
 
 _NeuroMorphoVis_ can be downloaded as a __binary archive bundled within Blender__ that can be easily extracted and used [out-of-the-box](https://en.wikipedia.org/wiki/Out_of_the_box_(feature)). The optional dependencies are already shiped within this archive using [pip](https://pypi.org/project/pip/) on each respective platform. This package (released every minor version update of the software) is recommended for __Windows users__ or those who cannot use the [__Terminal__](https://en.wikipedia.org/wiki/Unix_shell). Otherwise, users can just download an installation script that will automatically install the entire package to a user-specified directory. This script __does not__ require __sudo__ permissions. 
 
@@ -134,14 +135,14 @@ The mesh generation algorithm with skin modifiers is described in this paper [Ge
 
 ```
 @inproceedings{abdellah2019generating,
-booktitle={Computer Graphics and Visual Computing (CGVC)},
-editor={Vidal, Franck P. and Tam, Gary K. L. and Roberts, Jonathan C.},
-title={Generating High Fidelity Surface Meshes of Neocortical Neurons using Skin Modifiers},
-author={Abdellah, Marwan and Favreau, Cyrille and Hernando, Juan and Lapere, Samuel and Schürmann, Felix},
-year={2019},
-publisher={The Eurographics Association},
-isbn={978-3-03868-096-3},
-doi={10.2312/cgvc.20191257}
+  booktitle={Computer Graphics and Visual Computing (CGVC)},
+  editor={Vidal, Franck P. and Tam, Gary K. L. and Roberts, Jonathan C.},
+  title={Generating High Fidelity Surface Meshes of Neocortical Neurons using Skin Modifiers},
+  author={Abdellah, Marwan and Favreau, Cyrille and Hernando, Juan and Lapere, Samuel and Schürmann, Felix},
+  year={2019},
+  publisher={The Eurographics Association},
+  isbn={978-3-03868-096-3},
+  doi={10.2312/cgvc.20191257}
 }
 ```
 
