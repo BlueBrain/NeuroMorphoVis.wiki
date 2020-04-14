@@ -71,7 +71,7 @@ Users can easily configure and use _NeuroMorphoVis_ via editable configuration f
 </p>
 
 <p align="center">
-	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/renderings/bumpy-shading.png" width=704>
+	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/renderings/bumpy-shading.png" width=704>
 </p>
 
 <p align="center">
