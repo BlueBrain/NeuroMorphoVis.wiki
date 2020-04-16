@@ -31,7 +31,7 @@ _NeuroMorphoVis_ can be installed on __Linux__ and __macOSX__ as follows:
 
 > On __macOSX__, this script can be downloaded from the terminal as follows
 >```bash
-> curl https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/setup.py
+> curl https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/setup.py >setup.py .
 >```
 
 2. Change access permissions of the ```setup.py``` script to be able to execute it as follows 
