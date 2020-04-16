@@ -82,7 +82,7 @@ cd VALID_DIRECTORY/blender-neuromorphovis
 
 # Sample Morphologies 
 
-To test the package, a set of sample morphology files (in SWC and H5 formats) are available to download from this [link](https://github.com/BlueBrain/NeuroMorphoVis/releases/download/v1.0.0/sample-morphologies.zip). Other SWC morphologies are available from [NeuroMorpho.org](http://neuromorpho.org/).
+To test the package, a set of sample morphology files (in SWC and H5 formats) are available to download from this [link](https://github.com/BlueBrain/NeuroMorphoVis/wiki/data/morphologies.zip). Other SWC morphologies are available from [NeuroMorpho.org](http://neuromorpho.org/).
 
 > __Note__ NeuroMorphoVis is mainly used to visuailze __neuronal morphologies__. Although it can be used to visualize astrocytes, the results might be incomplete.  
 
