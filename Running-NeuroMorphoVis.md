@@ -61,7 +61,8 @@
 	<img src="images/installation/mac/install-mac-1.jpg" width=800>
 </p>
 
-2. Normally, you can run Blender by double clicking on the **Blender.app** file. But this approach might not be valid due to macOSX security restrictions.  
+2. Normally, you can run Blender by double clicking on the **Blender.app** file. But this approach might not be valid due to macOSX security restrictions. If this approach doesn't work, we recommend to proceed to the alternative step in 3.
+
 <p align="center">
 	<img src="images/installation/mac/install-mac-2.jpg" width=800>
 </p>
