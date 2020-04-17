@@ -61,12 +61,15 @@
 	<img src="images/installation/mac/install-mac-1.jpg" width=800>
 </p>
 
-2. Double click on the **Blender.app** file. 
+2. Normally, you can run Blender by double clicking on the **Blender.app** file. But this approach might not be valid due to macOSX security restrictions.  
 <p align="center">
 	<img src="images/installation/mac/install-mac-2.jpg" width=800>
 </p>
 
-3. If the Blender application does not start, you can run Blender from your terminal. 
+3. If the Blender application does not start, you can run Blender from your terminal. We have added a shell script that you can execute as follows 
+```
+./run-blender-neuromorphovis.sh
+```
 
 4. The user interface of Blender will pop up on your screen.
 <p align="center">
