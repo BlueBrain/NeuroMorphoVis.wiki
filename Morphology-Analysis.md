@@ -19,7 +19,7 @@
 
 ## Opening the Morphology Analysis Panel
 
-Once a new morphology is loaded, the analysis module is invoked and all the analysis kernels are performed. The analysis results are stored into a simplified structure that is mapped to show a fact sheet (per arbor) in the GUI of Blender. All the analysis kernels implemented in this module are discussed in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Analysis-Kernels).
+Once a new morphology is loaded, the analysis module is invoked and all the analysis kernels are performed. The analysis results are stored into a simplified structure that is mapped to show a fact sheet (per arbor) in the GUI of Blender. All the analysis kernels implemented in this module are discussed in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Analysis).
 
 <p align="center">
 	<img src="images/modules/analysis/analysis-1.png" width=400>
