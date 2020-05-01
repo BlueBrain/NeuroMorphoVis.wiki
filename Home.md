@@ -75,10 +75,6 @@ Users can easily configure and use _NeuroMorphoVis_ via editable configuration f
 </p>
 
 <p align="center">
-	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/renderings/morphology-mesh-1.jpeg" width=704>
-</p>
-
-<p align="center">
 	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/renderings/morphology-mesh-2.jpeg" width=704>
 </p>
 
