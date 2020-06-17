@@ -48,23 +48,32 @@ The initial ico-sphere used to reconstruct the final soma profile can be scaled 
 	<img src="images/renderings/hippocampal_neuron.jpeg" width="600">
 </p>
 
-## From Model to Reality 
+
+## Single Cell Renderings 
+
+### From Model to Reality 
+
+__Flat__ shading is used to render the morphology skeleton (on the left) and the __Super Electron Light__ shading is used to render the reconstructed mesh (on the right). The surface of the mesh looks very realistic when we combine the __Curvy__ edges and __Rough__ surface parameters in the __Mesh Reconstruction__ toolbox. 
 
 <p align="center">
 	<img src="images/renderings/model_to_reality_1.jpeg" width="800">
 </p>
 
+Similar to the previous rendering, the __Toon__ shader is used to create nice sketches and illustrations for your paper. 
+
 <p align="center">
 	<img src="images/renderings/model_to_reality_3.jpeg" width="800">
 </p>
 
-## Flat Shading, Toon Shading and Was Shading 
+### Flat Shading, Toon Shading and Wax Shading 
+
+The same morphology is rendered with __Flat__, __Toon__ and __Wax__ shading to turn a raw morphology model into a photorealistic neuron rendering. 
 
 <p align="center">
 	<img src="images/renderings/model_to_reality_2.jpeg" width="800">
 </p>
 
-## Toon Shading for a Mesh with a Rough Surface  
+### Toon Shading for a Mesh with a Rough Surface  
 
 <p align="center">
 	<img src="images/renderings/toon_shading_mesh.jpeg" width="800">
