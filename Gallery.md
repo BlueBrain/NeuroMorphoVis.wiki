@@ -42,12 +42,6 @@ The initial ico-sphere used to reconstruct the final soma profile can be scaled 
 
 </center>
 
-## Hippocampal Neuron 
-
-<p align="center">
-	<img src="images/renderings/hippocampal_neuron.jpeg" width="600">
-</p>
-
 
 ## Single Cell Renderings 
 
@@ -79,43 +73,52 @@ The same morphology is rendered with __Flat__, __Toon__ and __Wax__ shading to t
 	<img src="images/renderings/toon_shading_mesh.jpeg" width="800">
 </p>
 
-## Dancing Neuron
+## Artistic Renderings 
+
+### Hippocampal Neuron 
+
+<p align="center">
+	<img src="images/renderings/hippocampal_neuron.jpeg" width="600">
+</p>
+
+
+
+### Dancing Neuron
 
 <p align="center">
 	<img src="images/renderings/dancing_neuron_2.jpeg" width="600">
 </p>
 
-## Apoptic Neuron
+### Apoptic Neuron
 
 <p align="center">
 	<img src="images/renderings/apoptic_neuron.jpeg" width="800">
 </p>
 
-## Realistic Subsurface Scattering
+### Realistic Subsurface Scattering
 
 <p align="center">
 	<img src="images/renderings/detail.jpeg" width="600">
 </p>
 
 
-## Scary Neuron
+### Scary Neuron
 
 <p align="center">
 	<img src="images/renderings/scary-neuron.jpeg" width="600">
 </p>
 
-## Plastic Shader
+### Plastic Shader
 
 <p align="center">
 	<img src="images/renderings/artistic-neuron.jpg" width="400">
 </p>
 
-## Skinning-based Mesh
+### Skinning-based Mesh
 
 <p align="center">
 	<img src="images/renderings/skinning_meshes.jpeg" width="800">
 </p>
-
 
 
 ## Blood Vessels
