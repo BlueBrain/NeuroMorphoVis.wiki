@@ -563,5 +563,5 @@ ANALYZE_MORPHOLOGY_SKELETON=yes
 </p>
 
 <p align="center">
-  <img src="images/logos/epfl-logo.jpg" width=200>
+  <img src="images/logos/epfl-logo.png" width=200>
 </p>

@@ -458,7 +458,7 @@ The total number of short sections (length is smaller than the sum of the radii 
 </p>
 
 <p align="center">
-  <img src="images/logos/epfl-logo.jpg" width=200>
+  <img src="images/logos/epfl-logo.png" width=200>
 </p>
 
 

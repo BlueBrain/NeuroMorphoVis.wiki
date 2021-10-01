@@ -95,5 +95,5 @@ From the __About__ panel as explained [here](https://github.com/BlueBrain/NeuroM
 </p>
 
 <p align="center">
-  <img src="images/logos/epfl-logo.jpg" width=200>
+  <img src="images/logos/epfl-logo.png" width=200>
 </p>

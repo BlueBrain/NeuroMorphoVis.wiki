@@ -916,5 +916,5 @@ To export the morphology into a .blend file, click on the __Blender Format (.ble
 </p>
 
 <p align="center">
-  <img src="images/logos/epfl-logo.jpg" width=200>
+  <img src="images/logos/epfl-logo.png" width=200>
 </p>

@@ -187,7 +187,7 @@ The same morphology is rendered with __Flat__, __Toon__ and __Wax__ shading to t
 </p>
 
 <p align="center">
-  <img src="images/logos/epfl-logo.jpg" width=200>
+  <img src="images/logos/epfl-logo.png" width=200>
 </p>
 
 

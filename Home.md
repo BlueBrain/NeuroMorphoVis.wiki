@@ -238,5 +238,5 @@ Blue Brain Project
   + [Configuration File](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Configuration-File) 
 
 <p align="center">
-	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/logos/epfl-logo.jpg" width=200>
+	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/logos/epfl-logo.png" width=200>
 </p>
