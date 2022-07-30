@@ -1,4 +1,4 @@
-# Publications Citing NeuroMorphoVis 
+# Publications Citing and/or Using NeuroMorphoVis 
 
 1. Ecker, András, Armando Romani, Sára Sáray, Szabolcs Káli, Michele Migliore, Joanne Falck, Sigrun Lange et al. "Data‐driven integration of hippocampal CA1 synaptic physiology in silico." Hippocampus 30, no. 11 (2020): 1129-1145.
 
