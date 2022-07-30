@@ -61,4 +61,5 @@
 
 30. Huang, Qing, Tingting Cao, Shaoqun Zeng, Anan Li, and Tingwei Quan. "Minimizing probability graph connectivity cost for discontinuous filamentary structures tracing in neuron image." IEEE Journal of Biomedical and Health Informatics (2022).
 
-31. Dong, Taiwei, Min Li, Feng Gao, Peifeng Wei, and Jian Wang. "神经血管单元模型的构建及影像学观察." 中国神经再生研究 (英文版) 17, no. 8 (2022): 1685.
+31. Dong, Taiwei, Min Li, Feng Gao, Peifeng Wei, and Jian Wang. "Construction and imaging of a neurovascular unit model." "神经血管单元模型的构建及影像学观察." 中国神经再生研究 (英文版) 17, no. 8 (2022): 1685.
+doi: [10.4103/1673-5374.332131](10.4103/1673-5374.332131)
