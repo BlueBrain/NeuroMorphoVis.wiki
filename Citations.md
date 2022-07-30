@@ -43,7 +43,7 @@
 
 21. Pastor, Luis, Sofia Bayona, Juan P. Brito, María Cuevas, Isabel Fernaud, Sergio Emilio Galindo, Juan José García-Cantero et al. "A Unified Framework for Neuroscience Morphological Data Visualization." Applied Sciences 11, no. 10 (2021): 4652.
 
-22. Little, Spencer, and Kathryn Davidson. "Capstone Proposal." (201
+22. Little, Spencer, and Kathryn Davidson. "Capstone Proposal." (2019).
 
 23. Zehtabian, Amin, Joachim Fuchs, Britta J. Eickholt, and Helge Ewers. "Automated Analysis of Neuronal Morphology through an Unsupervised Classification Model of Neurites." bioRxiv (2022).
 
