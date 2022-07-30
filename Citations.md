@@ -1,13 +1,16 @@
 # Publications Citing and/or Using NeuroMorphoVis 
 
 1. Ecker, András, Armando Romani, Sára Sáray, Szabolcs Káli, Michele Migliore, Joanne Falck, Sigrun Lange et al. "Data‐driven integration of hippocampal CA1 synaptic physiology in silico." Hippocampus 30, no. 11 (2020): 1129-1145.
+doi: [10.1002/hipo.23220](https://doi.org/10.1002/hipo.23220)
 
 2. Huang, Qing, Yijun Chen, Shijie Liu, Cheng Xu, Tingting Cao, Yongchao Xu, Xiaojun Wang et al. "Weakly supervised learning of 3d deep network for neuron reconstruction." Frontiers in Neuroanatomy 14 (2020): 38.
-
+doi: [10.3389/fnana.2020.00038](https://doi.org/10.3389/fnana.2020.00038)
 
 3. O'Leary, Liam Anuj, Claudia Belliveau, Maria Antonietta Davoli, Jie Christopher Ma, Arnaud Tanti, Gustavo Turecki, and Naguib Mechawar. "Widespread decrease of cerebral vimentin-immunoreactive astrocytes in depressed suicides." Frontiers in psychiatry 12 (2021): 640963.
+doi: [10.3389/fpsyt.2021.640963](https://doi.org/10.3389/fpsyt.2021.640963)
 
 4. Fulmer, Willis, Tahir Mahmood, Zhongyu Li, Shaoting Zhang, Jian Huang, and Aidong Lu. "ImWeb: Cross-platform immersive web browsing for online 3D neuron database exploration." In Proceedings of the 24th International Conference on Intelligent User Interfaces, pp. 367-378. 2019.
+doi: [10.1145/3301275.3302319](https://doi.org/10.1145/3301275.3302319)
 
 5. Iyengar, Raghu Sesha, Madhav Vinodh Pithapuram, Avinash Kumar Singh, and Mohan Raghavan. "Curated model development using NEUROiD: A web-based NEUROmotor integration and design platform." Frontiers in neuroinformatics 13 (2019): 56.
 
@@ -57,7 +60,7 @@
 
 28. Beyer, Johanna, Jakob Troidl, Saeed Boorboor, Markus Hadwiger, Arie Kaufman, and Hanspeter Pfister. "A Survey of Visualization and Analysis in High-Resolution Connectomics." STAR 41, no. 3 (2022).
 
-29. Grein, Stephan Matthias. A Novel Mesh Generator for the Numerical Simulation of Multi-Scale Physics in Neurons. Temple University, 2020. [Thesis](https://www.proquest.com/dissertations-theses/novel-mesh-generator-numerical-simulation-multi/docview/2488001837/se-2).
+29. Grein, Stephan Matthias. A Novel Mesh Generator for the Numerical Simulation of Multi-Scale Physics in Neurons. Temple University, 2020. [Thesis](https://www.proquest.com/dissertations-theses/novel-mesh-generator-numerical-simulation-multi/docview/2488001837/se-2)
 
 30. Huang, Qing, Tingting Cao, Shaoqun Zeng, Anan Li, and Tingwei Quan. "Minimizing probability graph connectivity cost for discontinuous filamentary structures tracing in neuron image." IEEE Journal of Biomedical and Health Informatics (2022).
 doi: [10.1109/JBHI.2022.3147512](https://doi.org/10.1109/JBHI.2022.3147512)
