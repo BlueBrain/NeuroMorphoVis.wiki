@@ -57,9 +57,10 @@
 
 28. Beyer, Johanna, Jakob Troidl, Saeed Boorboor, Markus Hadwiger, Arie Kaufman, and Hanspeter Pfister. "A Survey of Visualization and Analysis in High-Resolution Connectomics." STAR 41, no. 3 (2022).
 
-29. Grein, Stephan Matthias. A Novel Mesh Generator for the Numerical Simulation of Multi-Scale Physics in Neurons. Temple University, 2020.
+29. Grein, Stephan Matthias. A Novel Mesh Generator for the Numerical Simulation of Multi-Scale Physics in Neurons. Temple University, 2020. [Thesis](https://www.proquest.com/dissertations-theses/novel-mesh-generator-numerical-simulation-multi/docview/2488001837/se-2).
 
 30. Huang, Qing, Tingting Cao, Shaoqun Zeng, Anan Li, and Tingwei Quan. "Minimizing probability graph connectivity cost for discontinuous filamentary structures tracing in neuron image." IEEE Journal of Biomedical and Health Informatics (2022).
+doi: [10.1109/JBHI.2022.3147512](https://doi.org/10.1109/JBHI.2022.3147512)
 
 31. Dong, Taiwei, Min Li, Feng Gao, Peifeng Wei, and Jian Wang. "Construction and imaging of a neurovascular unit model." "神经血管单元模型的构建及影像学观察." 中国神经再生研究 (英文版) 17, no. 8 (2022): 1685.
-doi: [10.4103/1673-5374.332131](10.4103/1673-5374.332131)
+doi: [10.4103/1673-5374.332131](https://doi.org/10.4103/1673-5374.332131)
