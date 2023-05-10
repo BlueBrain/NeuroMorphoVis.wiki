@@ -61,57 +61,57 @@
 
 ## 2021
 + O'Leary, Liam Anuj, Claudia Belliveau, Maria Antonietta Davoli, Jie Christopher Ma, Arnaud Tanti, Gustavo Turecki, and Naguib Mechawar. "**Widespread decrease of cerebral vimentin-immunoreactive astrocytes in depressed suicides.**" Frontiers in psychiatry 12 (2021): 640963. 
-[DOI:]() 
+[DOI:10.3389/fpsyt.2021.640963](https://doi.org/10.3389/fpsyt.2021.640963) 
 
 + Abdellah, Marwan, Alessandro Foni, Eleftherios Zisis, Nadir Roman Guerrero, Samuel Lapere, Jay S. Coggan, Daniel Keller, Henry Markram, and Felix Schürmann. "**Metaball skinning of synthetic astroglial morphologies into realistic mesh models for in silico simulations and visual analytics.**" Bioinformatics 37, no. Supplement_1 (2021): i426-i433. 
-[DOI:]() 
+[DOI:10.1093/bioinformatics/btab280](https://doi.org/10.1093/bioinformatics/btab280) 
 
 + Bijari, Kayvan, Gema Valera, Hernán López-Schier, and Giorgio A. Ascoli. "**Quantitative neuronal morphometry by supervised and unsupervised learning.**" STAR protocols 2, no. 4 (2021): 100867. 
-[DOI:]() 
+[DOI:10.1016/j.xpro.2021.100867](https://doi.org/10.1016/j.xpro.2021.100867) 
 
 + Bingham, Clayton S., Martin Parent, and Cameron C. McIntyre. "**Histology-driven model of the macaque motor hyperdirect pathway.**" Brain Structure and Function 226, no. 7 (2021): 2087-2097. 
-[DOI:]() 
+[DOI:10.1007/s00429-021-02307-7](https://doi.org/10.1007/s00429-021-02307-7) 
 
 + Mousa, Mohamed H., and Sherif M. Elbasiouny. "**Estimating the effects of slicing on the electrophysiological properties of spinal motoneurons under normal and disease conditions.**" Journal of Neurophysiology 125, no. 4 (2021): 1450-1467. 
-[DOI:]() 
+[DOI:10.1152/jn.00543.2020](https://doi.org/10.1152/jn.00543.2020) 
 
 + Pastor, Luis, Sofia Bayona, Juan P. Brito, María Cuevas, Isabel Fernaud, Sergio Emilio Galindo, Juan José García-Cantero et al. "**A Unified Framework for Neuroscience Morphological Data Visualization.**" Applied Sciences 11, no. 10 (2021): 4652. 
-[DOI:]() 
+[DOI:10.3390/app11104652]( https://doi.org/10.3390/app11104652) 
 
 + Har-Gil, Hagai, Yoav Jacobson, Alvar Prönneke, Jochen F. Staiger, Omri Tomer, Dan Halperin, and Pablo Blinder. "**Neural Collision Detection: an open source library to study the three-dimensional interactions of neurons and other tree-like structures.**" bioRxiv (2021): 2021-07. 
-[DOI:]() 
+[DOI:10.1101/2021.07.20.452894](https://doi.org/10.1101/2021.07.20.452894) 
 
 + Mousa, Mohamed H., and Sherif M. Elbasiouny. "**Cellular and Molecular Properties of Neurons: Estimating the effects of slicing on the electrophysiological properties of spinal motoneurons under normal and disease conditions.**" Journal of Neurophysiology 125, no. 4 (2021): 1450. 
-[DOI:]() 
+[DOI:10.1152%2Fjn.00543.2020](https://doi.org/10.1152%2Fjn.00543.2020) 
 
 + Walter, Florian MJ. "**Advanced Embodied Learning." PhD diss., Technische Universität München, 2021. 
-[DOI:]() 
+[Link](https://mediatum.ub.tum.de/doc/1616775/ln730px9m4l1lwepugycjagj5.Florian_Walter_Advanced_Embodied_Learning.pdf) 
 
 + Döring, André, Maryam Afzali, Elena Kleban, Roland Kreis, and Derek K. Jones. "**Realistic simulations of diffusion MR spectroscopy: The effect of glial cell swelling on non-Gaussian and anomalous diffusion.**"
-[DOI:]() 
+[Link](https://www.ismrm.org/21/program-files/TeaserSlides/TeasersPresentations/3401-Teaser.html) 
 
 ## 2020
 
 + Huang, Qing, Yijun Chen, Shijie Liu, Cheng Xu, Tingting Cao, Yongchao Xu, Xiaojun Wang et al. "**Weakly supervised learning of 3D deep network for neuron reconstruction.**" Frontiers in Neuroanatomy 14 (2020): 38.
-[DOI:]() 
+[DOI:10.3389/fnana.2020.00038](https://doi.org/10.3389/fnana.2020.00038) 
 
 + Ecker, András, Armando Romani, Sára Sáray, Szabolcs Káli, Michele Migliore, Joanne Falck, Sigrun Lange et al. "**Data‐driven integration of hippocampal CA1 synaptic physiology in silico.**" Hippocampus 30, no. 11 (2020): 1129-1145. 
-[DOI:]() 
+[DOI:10.1002/hipo.23220](https://doi.org/10.1002/hipo.23220) 
 
 + Abdellah, Marwan, Nadir Roman Guerrero, Samuel Lapere, Jay S. Coggan, Daniel Keller, Benoit Coste, Snigdha Dagar, Jean-Denis Courcol, Henry Markram, and Felix Schürmann. "**Interactive visualization and analysis of morphological skeletons of brain vasculature networks with VessMorphoVis.**" Bioinformatics 36, no. Supplement_1 (2020): i534-i541. 
-[DOI:]() 
+[DOI:10.1093/bioinformatics/btaa461](https://doi.org/10.1093/bioinformatics/btaa461) 
 
 + Boges, Daniya, Marco Agus, Ronell Sicat, Pierre J. Magistretti, Markus Hadwiger, and Corrado Calì. "**Virtual reality framework for editing and exploring medial axis representations of nanometric scale neural structures.**" Computers & Graphics 91 (2020): 12-24. 
-[DOI:]() 
+[DOI:10.1016/j.cag.2020.05.024](https://doi.org/10.1016/j.cag.2020.05.024) 
 
 + Velasco, Ivan, Pablo Toharia, Ruth Benavides-Piccione, Isabel Fernaud-Espinosa, Juan P. Brito, Susana Mata, Javier DeFelipe, Luis Pastor, and Sofia Bayona. "**Neuronize v2: bridging the gap between existing proprietary tools to optimize neuroscientific workflows.**" Frontiers in Neuroanatomy 14 (2020): 585793. 
-[DOI:]() 
+[DOI:10.3389/fnana.2020.585793](https://doi.org/10.3389/fnana.2020.585793) 
 
 + Amsalem, Oren, James King, Michael Reimann, Srikanth Ramaswamy, Eilif Muller, Henry Markram, Israel Nelken, and Idan Segev. "**Dense computer replica of cortical microcircuits unravels cellular underpinnings of auditory surprise response.**" BioRxiv (2020): 2020-05. 
-[DOI:]() 
+[DOI:10.1101/2020.05.31.126466](https://doi.org/10.1101/2020.05.31.126466) 
 
 + Grein, Stephan Matthias. "**A Novel Mesh Generator for the Numerical Simulation of Multi-Scale Physics in Neurons.**" Temple University, 2020.
-[DOI:]() 
+[Link](http://hdl.handle.net/20.500.12613/4741) 
 
 ## 2019
 
