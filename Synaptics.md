@@ -31,7 +31,19 @@ Neurons are known to have large spatial extent and thin branches; axons are extr
 
 ## Visualizing Afferent Synapses (on the dendrites of the neuron)
 
-Set the **Use Case** option to **Afferent Synapses**. 
+This use case allows the user to visualize the afferent synapses on the dendrites of the loaded neuron as follows: 
+1. Set the **Use Case** option to **Afferent Synapses**.
+2. Select a color scheme to color the synapses. The following color schemes are available:  
+    - **Unified Color**, in which all the synapses will be colored with the same color. This color can be set from the _color_ parameter in the _Afferent Synapses_ option. 
+    - **Pre-synaptic Morphological Type**, in which the synapses will be color-coded based on the morphological type of the pre-synaptic neuron. It has to be noted that all the morphological types (mtypes) existing in the circuit will be retrieved upon loading the circuit given by the user in the **Circuit File** parameter in the Input / Outout Panel. 
+    - **Pre-synaptic Electrical Type**, in which the synapses will be color-coded based on the electrical type of the pre-synaptic neuron. It has to be noted that all the electrical types (etypes) existing in the circuit will be retrieved upon loading the circuit given by the user in the **Circuit File** parameter in the Input / Outout Panel. 
+3. Set the radius of the synapse in the **Synapse Radius** parameter. A convenient value can be between 1.5 - 4. If the spatial extent of the neuron is extremely large, the synapses might not appear in the final rendering, therefore, we recommend using a value of 5 microns to make it easy to see the distribution of the synapses in the scene, and also to make it visually appealing. 
+4. Users can select to visualize a random subset of all the synapses for convenience. This subset is randomly selected based on the value of the **Synapses Percentage** parameter. 
+5. Users can select to display the morphology of the neuron along with the synapses or to hide it, and even select the type of arbors that can be displayed. Particulary when the users are interested to visualize the afferent synapses, axons have might not be useful to include in the rendering. Therefore, we added the option to display the dendrites and axons of the neurons by checking or unchecking the **Dendrites** and **Axons** checkboxes.
+6. The colors of the arbors can also be updated from the corresponding color fields.
+7. Users can also select to display the arbors of the neuron using a unified radius or to use the actual radii from the loaded morphology by checking the **Unify Branches Radii** option. The unified value can be set by the **Neuron Radius** parameter.
+8. The user can then select the most convenient shader that would fit the requested rendering type. We recommend using the **Flat** shader. 
+9. After adjusting all the parameters, the scene is reconstructed by clikcing on the **Reconstruct Synaptics** button.          
 
 ## Visualizing Efferent Synapses (on the axons of the neuron)
 
