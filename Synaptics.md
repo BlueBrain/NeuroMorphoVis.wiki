@@ -29,32 +29,47 @@ Neurons are known to have large spatial extent and thin branches; axons are extr
 
 # Synaptics Use Cases 
 
-## Visualizing Afferent Synapses 
-TODO 
+## Visualizing Afferent Synapses (on the dendrites of the neuron)
 
-## Visualizing Efferent Synapses 
-TODO
+Set the **Use Case** option to **Afferent Synapses**. 
+
+## Visualizing Efferent Synapses (on the axons of the neuron)
+
+The afferent synapses are displayed on the axons of the neuron. 
+
+Set the **Use Case** option to **Efferent Synapses**.
 
 ## Visualizing Afferent and Efferent Synapses 
-TODO
+
+Set the **Use Case** option to **Afferent and Efferent Synapses**.
 
 ## Visualizing Excitatory Synapses 
-TODO
+
+Set the **Use Case** option to **Excitatory Synapses**.
 
 ## Visualizing Inhibitory Synapses 
-TODO
+
+Set the **Use Case** option to **Inhibitory Synapses**.
 
 ## Visualizing Excitatory and Inhibitory Synapses 
-TODO
+
+Set the **Use Case** option to **Excitatory and Inhibitory Synapses**.
+
 
 ## Visualizing Shared Synapses with a Pre-synaptic Neuron
-TODO
+
+Set the **Use Case** option to **Shared Synapses with a Pre-synaptic Neuron**.
+
 
 ## Visualizing Shared Synapses with a Post-synaptic Neuron
-TODO
+
+Set the **Use Case** option to **Shared Synapses with a Post-synaptic Neuron**.
+
 
 ## Visualizing A Customized Synapse List
-TODO
+
+Set the **Use Case** option to **Customized Synapse List**.
+
 
 
 # Navigation 
