@@ -118,7 +118,6 @@ Set the **Use Case** option to **Shared Synapses with a Post-synaptic Neuron**.
 Set the **Use Case** option to **Customized Synapse List**.
 
 
-
 # Navigation 
 
 + Starting 
@@ -154,3 +153,4 @@ Set the **Use Case** option to **Customized Synapse List**.
 <p align="center">
   <img src="images/logos/epfl-logo.png" width=200>
 </p>
+

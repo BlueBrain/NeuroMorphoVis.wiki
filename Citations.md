@@ -89,3 +89,40 @@ doi: [10.1109/JBHI.2022.3147512](https://doi.org/10.1109/JBHI.2022.3147512)
 
 31. Dong, Taiwei, Min Li, Feng Gao, Peifeng Wei, and Jian Wang. "Construction and imaging of a neurovascular unit model." "神经血管单元模型的构建及影像学观察." 中国神经再生研究 (英文版) 17, no. 8 (2022): 1685.
 doi: [10.4103/1673-5374.332131](https://doi.org/10.4103/1673-5374.332131)
+
+# Navigation 
+
++ Starting 
+  + [Home](https://github.com/BlueBrain/NeuroMorphoVis/wiki)
+  + [Downlading NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki#downloading-package)
+  + [Installing NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Installation)
+  + [Running NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Running-NeuroMorphoVis)
+  + [FAQs](https://github.com/BlueBrain/NeuroMorphoVis/wiki/FAQs)
+
++ Panels 
+
+  + [Input / Output](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Input-&-Output)
+  + [Morphology Analysis](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Analysis)
+  + [Morphology Editing](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Editing)
+  + [Soma Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Soma-Reconstruction)
+  + [Morphology Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Reconstruction)
+  + [Synaptics](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Synaptics)
+  + [Mesh Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Mesh-Reconstruction)
+  + [About NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki/About)
+
++ Other Links 
+
+  + [Analysis Kernels](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Analysis)
+  + [Colors & Shading](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Colors-&-Shading)
+  + [Configuration File](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Configuration-File)
+
+--- 
+
+<p align="center">
+  <img src="images/logos/neuromorphovis-logo.png" width=500>
+</p>
+
+<p align="center">
+  <img src="images/logos/epfl-logo.png" width=200>
+</p>
+

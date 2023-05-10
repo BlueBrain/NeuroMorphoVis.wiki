@@ -631,6 +631,7 @@ EXPORT_INDIVIDUALS=no
   + [Morphology Editing](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Editing)
   + [Soma Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Soma-Reconstruction)
   + [Morphology Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Reconstruction)
+  + [Synaptics](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Synaptics)
   + [Mesh Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Mesh-Reconstruction)
   + [About NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki/About)
 
@@ -649,3 +650,4 @@ EXPORT_INDIVIDUALS=no
 <p align="center">
   <img src="images/logos/epfl-logo.png" width=200>
 </p>
+

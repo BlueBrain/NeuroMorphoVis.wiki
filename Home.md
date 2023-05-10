@@ -228,6 +228,7 @@ Blue Brain Project
   + [Morphology Editing](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Editing)
   + [Soma Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Soma-Reconstruction)
   + [Morphology Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Morphology-Reconstruction)
+  + [Synaptics](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Synaptics)
   + [Mesh Reconstruction](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Mesh-Reconstruction)
   + [About NeuroMorphoVis](https://github.com/BlueBrain/NeuroMorphoVis/wiki/About)
 
@@ -235,8 +236,15 @@ Blue Brain Project
 
   + [Analysis Kernels](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Analysis)
   + [Colors & Shading](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Colors-&-Shading)
-  + [Configuration File](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Configuration-File) 
+  + [Configuration File](https://github.com/BlueBrain/NeuroMorphoVis/wiki/Configuration-File)
+
+--- 
 
 <p align="center">
-	<img src="https://github.com/BlueBrain/NeuroMorphoVis/wiki/images/logos/epfl-logo.png" width=200>
+  <img src="images/logos/neuromorphovis-logo.png" width=500>
 </p>
+
+<p align="center">
+  <img src="images/logos/epfl-logo.png" width=200>
+</p>
+
