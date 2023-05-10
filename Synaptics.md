@@ -63,9 +63,10 @@ This use case allows the user to visualize the efferent synapses on the axon of 
 
 ## Visualizing Afferent and Efferent Synapses 
 
-Set the **Use Case** option to **Afferent and Efferent Synapses**.
+This use case (**Afferent and Efferent Synapses**) combines the two previous ones. It allows the user to visualize the two sets of synapses _afferent_ and _efferent_ in the same rendering and setting a specific color to every set, but it only supports the **Unified Color** scheme.
 
 ## Visualizing Excitatory Synapses 
+
 
 Set the **Use Case** option to **Excitatory Synapses**.
 
