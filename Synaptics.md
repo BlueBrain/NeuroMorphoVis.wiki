@@ -43,7 +43,8 @@ This use case allows the user to visualize the afferent synapses on the dendrite
 6. The colors of the arbors can also be updated from the corresponding color fields.
 7. Users can also select to display the arbors of the neuron using a unified radius or to use the actual radii from the loaded morphology by checking the **Unify Branches Radii** option. The unified value can be set by the **Neuron Radius** parameter.
 8. The user can then select the most convenient shader that would fit the requested rendering type. We recommend using the **Flat** shader. 
-9. After adjusting all the parameters, the scene is reconstructed by clikcing on the **Reconstruct Synaptics** button.          
+9. After adjusting all the parameters, the scene is reconstructed by clikcing on the **Reconstruct Synaptics** button.   
+10. After the reconstruction, the synapse count (number of afferent synapses) will be displayed next to the color field.        
 
 ## Visualizing Efferent Synapses (on the axons of the neuron)
 
@@ -60,6 +61,7 @@ This use case allows the user to visualize the efferent synapses on the axon of 
 7. Users can also select to display the arbors of the neuron using a unified radius or to use the actual radii from the loaded morphology by checking the **Unify Branches Radii** option. The unified value can be set by the **Neuron Radius** parameter.
 8. The user can then select the most convenient shader that would fit the requested rendering type. We recommend using the **Flat** shader, particularly if the arbors are displayed using their actual radii. 
 9. After adjusting all the parameters, the scene is reconstructed by clikcing on the **Reconstruct Synaptics** button.   
+10. After the reconstruction, the synapse count (number of efferent synapses) will be displayed next to the color field.    
 
 ## Visualizing Afferent and Efferent Synapses 
 
@@ -67,12 +69,36 @@ This use case (**Afferent and Efferent Synapses**) combines the two previous one
 
 ## Visualizing Excitatory Synapses 
 
+This use case allows the user to visualize the distribution of the excitatory synapses on the loaded neuron as follows:  
 
-Set the **Use Case** option to **Excitatory Synapses**.
+1. Set the **Use Case** option to **Excitatory Synapses**. 
+2. Set the radius of the synapse in the **Synapse Radius** parameter. A convenient value can be between 1.5 - 4. If the spatial extent of the neuron is extremely large, the synapses might not appear in the final rendering, therefore, we recommend using a value of 5 microns to make it easy to see the distribution of the synapses in the scene, and also to make it visually appealing. 
+3. Users can select to visualize a random subset of all the synapses for convenience. This subset is randomly selected based on the value of the **Synapses Percentage** parameter. 
+4. Users can select to display the morphology of the neuron along with the synapses or to hide it, and even select the type of arbors that can be displayed. Efferent synapses will be displayed on the axon, so the user has the freedom to visualize the dendrites as well or not. Therefore, we added the option to display the dendrites and axons of the neurons by checking or unchecking the **Dendrites** and **Axons** checkboxes.
+5. The colors of the arbors can also be updated from the corresponding color fields.
+6. Users can also select to display the arbors of the neuron using a unified radius or to use the actual radii from the loaded morphology by checking the **Unify Branches Radii** option. The unified value can be set by the **Neuron Radius** parameter.
+7. The user can then select the most convenient shader that would fit the requested rendering type. We recommend using the **Flat** shader, particularly if the arbors are displayed using their actual radii. 
+8. After adjusting all the parameters, the scene is reconstructed by clikcing on the **Reconstruct Synaptics** button.   
+9. After the reconstruction, the synapse count (number of efferent synapses) will be displayed next to the color field. 
+
+> Note: The default color of the excitatory synapses is **red**.
 
 ## Visualizing Inhibitory Synapses 
 
-Set the **Use Case** option to **Inhibitory Synapses**.
+This use case allows the user to visualize the distribution of the excitatory synapses on the loaded neuron as follows:  
+
+1. Set the **Use Case** option to **Inhibitory Synapses**. 
+2. Set the radius of the synapse in the **Synapse Radius** parameter. A convenient value can be between 1.5 - 4. If the spatial extent of the neuron is extremely large, the synapses might not appear in the final rendering, therefore, we recommend using a value of 5 microns to make it easy to see the distribution of the synapses in the scene, and also to make it visually appealing. 
+3. Users can select to visualize a random subset of all the synapses for convenience. This subset is randomly selected based on the value of the **Synapses Percentage** parameter. 
+4. Users can select to display the morphology of the neuron along with the synapses or to hide it, and even select the type of arbors that can be displayed. Efferent synapses will be displayed on the axon, so the user has the freedom to visualize the dendrites as well or not. Therefore, we added the option to display the dendrites and axons of the neurons by checking or unchecking the **Dendrites** and **Axons** checkboxes.
+5. The colors of the arbors can also be updated from the corresponding color fields.
+6. Users can also select to display the arbors of the neuron using a unified radius or to use the actual radii from the loaded morphology by checking the **Unify Branches Radii** option. The unified value can be set by the **Neuron Radius** parameter.
+7. The user can then select the most convenient shader that would fit the requested rendering type. We recommend using the **Flat** shader, particularly if the arbors are displayed using their actual radii. 
+8. After adjusting all the parameters, the scene is reconstructed by clikcing on the **Reconstruct Synaptics** button.   
+9. After the reconstruction, the synapse count (number of efferent synapses) will be displayed next to the color field. 
+
+> Note: The default color of the excitatory synapses is **blue**.
+
 
 ## Visualizing Excitatory and Inhibitory Synapses 
 
