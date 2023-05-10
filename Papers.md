@@ -1,7 +1,24 @@
 # NeuroMorphoVis Methods Papers 
 
-## Core Paper 
-+ Abdellah, Marwan, Juan Hernando, Stefan Eilemann, Samuel Lapere, Nicolas Antille, Henry Markram, and Felix Schürmann. "**NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology skeletons reconstructed from microscopy stacks.**" Bioinformatics 34, no. 13 (2018): i574-i582.
+## Core Papers
++ Abdellah, Marwan, Juan Hernando, Stefan Eilemann, Samuel Lapere, Nicolas Antille, Henry Markram, and Felix Schürmann. "**[NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology skeletons reconstructed from microscopy stacks]((https://academic.oup.com/bioinformatics/article/34/13/i574/5045775)).**" Bioinformatics 34, no. 13 (2018): i574-i582.
+
+> If you use _NeuroMorphoVis_ for your research, media design or other purposes, please cite this paper using the following entry:
+
+```
+@article{abdellah2018neuromorphovis,
+  title={NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology 
+  skeletons reconstructed from microscopy stacks},
+  author={Abdellah, Marwan and Hernando, Juan and Eilemann, Stefan and Lapere, Samuel and Antille, 
+  Nicolas and Markram, Henry and Sch{\"u}rmann, Felix},
+  journal={Bioinformatics},
+  volume={34},
+  number={13},
+  pages={i574--i582},
+  year={2018},
+  publisher={Oxford University Press}
+}
+```
 
 ## Meshing Papers
 + Abdellah, Marwan, Juan José García Cantero, Alessandro Foni, Nadir Román Guerrero, Elvis Boci, and Felix Schürmann. "**Meshing of Spiny Neuronal Morphologies using Union Operators.**" Computer Graphics and Visual Computing (CGVC) 2022, The Eurographics Association (2022).
