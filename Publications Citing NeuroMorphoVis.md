@@ -15,50 +15,124 @@
 ## 2022
 
 + Dong, Taiwei, Min Li, Feng Gao, Peifeng Wei, and Jian Wang. "**Construction and imaging of a neurovascular unit model.**" Neural Regeneration Research 17, no. 8 (2022): 1685. 
+[DOI:10.4103%2F1673-5374.332131](https://doi.org/10.4103%2F1673-5374.332131) 
+
 + Beyer, Johanna, Jakob Troidl, Saeed Boorboor, Markus Hadwiger, Arie Kaufman, and Hanspeter Pfister. "**A Survey of Visualization and Analysis in High‐Resolution Connectomics.**" In Computer Graphics Forum, vol. 41, no. 3, pp. 573-607. 2022. 
+[DOI:10.1111/cgf.14574](https://doi.org/10.1111/cgf.14574) 
+
 + Chindemi, Giuseppe, Marwan Abdellah, Oren Amsalem, Ruth Benavides-Piccione, Vincent Delattre, Michael Doron, András Ecker et al. "**A calcium-based plasticity model for predicting long-term potentiation and depression in the neocortex.**" Nature Communications 13, no. 1 (2022): 3038. 
+[DOI:10.1038/s41467-022-30214-w](https://doi.org/10.1038/s41467-022-30214-w) 
+
 + Huang, Qing, Tingting Cao, Shaoqun Zeng, Anan Li, and Tingwei Quan. "**Minimizing Probability Graph Connectivity Cost for Discontinuous Filamentary Structures Tracing in Neuron Image.**" IEEE Journal of Biomedical and Health Informatics 26, no. 7 (2022): 3092-3103. 
+[DOI:10.1109/JBHI.2022.3147512](https://doi.org/10.1109/JBHI.2022.3147512) 
+
 + Iavarone, Elisabetta, Jane Simko, Ying Shi, Marine Bertschy, María García-Amado, Polina Litvak, Anna-Kristin Kaufmann et al. "**Thalamic control of sensory enhancement and sleep spindle properties in a biophysical model of thalamoreticular microcircuitry.**" bioRxiv (2022): 2022-02. 
+[DOI:10.1101/2022.02.28.482273](https://doi.org/10.1101/2022.02.28.482273) 
+
 + Zhu, Xiaoqiang, Xiaomei Liu, Sihu Liu, Yalan Shen, Lihua You, and Yimin Wang. "**Robust quasi-uniform surface meshing of neuronal morphology using line skeleton-based progressive convolution approximation.**" Frontiers in Neuroinformatics 16 (2022). 
+[DOI:10.3389/fninf.2022.953930](https://doi.org/10.3389/fninf.2022.953930) 
+
 + Walker, Logan A., Jennifer S. Williams, Ye Li, Douglas H. Roossien, Wei Jie Lee, Nigel S. Michki, and Dawen Cai. "**nGauge: Integrated and extensible neuron morphology analysis in Python.**" Neuroinformatics 20, no. 3 (2022): 755-764. 
+[DOI:10.1007/s12021-022-09573-8](10.1007/s12021-022-09573-8) 
+
 + Jiang, Jiaxiang, Michael Goebel, Cezar Borba, William Smith, and B. S. Manjunath. "**3D Neuron Morphology Analysis.**" arXiv preprint arXiv:2212.07044 (2022). 
+[DOI:10.48550/arXiv.2212.07044](https://doi.org/10.48550/arXiv.2212.07044) 
+
 + Reimann, Michael W., Sirio Bolaños Puchet, Daniela Egas Santander, Jean-Denis Courcol, Alexis Arnaudon, Benoît Coste, Thomas Delemontex et al. "**Modeling and Simulation of Rat Non-Barrel Somatosensory Cortex. Part I: Modeling Anatomy.**" bioRxiv (2022): 2022-08. 
+[DOI:10.1101/2022.08.11.503144](https://doi.org/10.1101/2022.08.11.503144) 
+
 + Zehtabian, Amin, Joachim Fuchs, Britta J. Eickholt, and Helge Ewers. "**Automated Analysis of Neuronal Morphology through an Unsupervised Classification Model of Neurites.**" bioRxiv (2022): 2022-03. 
+[DOI:10.1101/2022.03.01.482454](https://doi.org/10.1101/2022.03.01.482454) 
+
 + Shen, Yalan, and Jun Fan. "**Neurite mesh generation based on pre-processing.**" In CIBDA 2022; 3rd International Conference on Computer Information and Big Data Applications, pp. 1-4. VDE, 2022. 
+[IEEE](https://ieeexplore.ieee.org/document/9899020) 
+
 + Shen, Yalan, and Jun Fan. "**Mesh generation of neuron cell body.**" In CIBDA 2022; 3rd International Conference on Computer Information and Big Data Applications, pp. 1-5. VDE, 2022. 
+[IEEE](https://ieeexplore.ieee.org/document/9899038) 
+
 + Abdellah, Marwan, Juan José García Cantero, Alessandro Foni, Nadir Román Guerrero, Elvis Boci, and Felix Schürmann. "**Meshing of Spiny Neuronal Morphologies using Union Operators.**" (2022). 
-+ Bijari, Kayvan. "**Enhanced Semi-Automated Metadata Extraction, Acquisition, and Management Via Web Technologies and Machine Learning Models for NeuroMorpho.
-+ Org.**" PhD diss., George Mason University, 2022. 
+[DOI:10.2312/cgvc.20221168](https://doi.org/10.2312/cgvc.20221168) 
+
++ Bijari, Kayvan. "**Enhanced Semi-Automated Metadata Extraction, Acquisition, and Management Via Web Technologies and Machine Learning Models for NeuroMorpho.Org.**" PhD diss., George Mason University, 2022. 
+[Link](https://www.proquest.com/openview/59f48b10ad0b24d01af90e89f8f3ed4f/1?pq-origsite=gscholar&cbl=18750&diss=y) 
+
 + Lin, Jinwei. "**3D Human Movement Pose Generation Based on Pre-trained AI Model with Skeleton Constraint Analysis and Intelligent Prediction.**" In 2022 IEEE 22nd International Conference on Communication Technology (ICCT), pp. 1582-1589. IEEE, 2022.
+[DOI:10.1109/ICCT56141.2022.10072686](https://doi.org/10.1109/ICCT56141.2022.10072686) 
 
 ## 2021
 + O'Leary, Liam Anuj, Claudia Belliveau, Maria Antonietta Davoli, Jie Christopher Ma, Arnaud Tanti, Gustavo Turecki, and Naguib Mechawar. "**Widespread decrease of cerebral vimentin-immunoreactive astrocytes in depressed suicides.**" Frontiers in psychiatry 12 (2021): 640963. 
+[DOI:]() 
+
 + Abdellah, Marwan, Alessandro Foni, Eleftherios Zisis, Nadir Roman Guerrero, Samuel Lapere, Jay S. Coggan, Daniel Keller, Henry Markram, and Felix Schürmann. "**Metaball skinning of synthetic astroglial morphologies into realistic mesh models for in silico simulations and visual analytics.**" Bioinformatics 37, no. Supplement_1 (2021): i426-i433. 
+[DOI:]() 
+
 + Bijari, Kayvan, Gema Valera, Hernán López-Schier, and Giorgio A. Ascoli. "**Quantitative neuronal morphometry by supervised and unsupervised learning.**" STAR protocols 2, no. 4 (2021): 100867. 
+[DOI:]() 
+
 + Bingham, Clayton S., Martin Parent, and Cameron C. McIntyre. "**Histology-driven model of the macaque motor hyperdirect pathway.**" Brain Structure and Function 226, no. 7 (2021): 2087-2097. 
+[DOI:]() 
+
 + Mousa, Mohamed H., and Sherif M. Elbasiouny. "**Estimating the effects of slicing on the electrophysiological properties of spinal motoneurons under normal and disease conditions.**" Journal of Neurophysiology 125, no. 4 (2021): 1450-1467. 
+[DOI:]() 
+
 + Pastor, Luis, Sofia Bayona, Juan P. Brito, María Cuevas, Isabel Fernaud, Sergio Emilio Galindo, Juan José García-Cantero et al. "**A Unified Framework for Neuroscience Morphological Data Visualization.**" Applied Sciences 11, no. 10 (2021): 4652. 
+[DOI:]() 
+
 + Har-Gil, Hagai, Yoav Jacobson, Alvar Prönneke, Jochen F. Staiger, Omri Tomer, Dan Halperin, and Pablo Blinder. "**Neural Collision Detection: an open source library to study the three-dimensional interactions of neurons and other tree-like structures.**" bioRxiv (2021): 2021-07. 
+[DOI:]() 
+
 + Mousa, Mohamed H., and Sherif M. Elbasiouny. "**Cellular and Molecular Properties of Neurons: Estimating the effects of slicing on the electrophysiological properties of spinal motoneurons under normal and disease conditions.**" Journal of Neurophysiology 125, no. 4 (2021): 1450. 
+[DOI:]() 
+
 + Walter, Florian MJ. "**Advanced Embodied Learning." PhD diss., Technische Universität München, 2021. 
+[DOI:]() 
+
 + Döring, André, Maryam Afzali, Elena Kleban, Roland Kreis, and Derek K. Jones. "**Realistic simulations of diffusion MR spectroscopy: The effect of glial cell swelling on non-Gaussian and anomalous diffusion.**"
+[DOI:]() 
 
 ## 2020
 
 + Huang, Qing, Yijun Chen, Shijie Liu, Cheng Xu, Tingting Cao, Yongchao Xu, Xiaojun Wang et al. "**Weakly supervised learning of 3D deep network for neuron reconstruction.**" Frontiers in Neuroanatomy 14 (2020): 38.
+[DOI:]() 
+
 + Ecker, András, Armando Romani, Sára Sáray, Szabolcs Káli, Michele Migliore, Joanne Falck, Sigrun Lange et al. "**Data‐driven integration of hippocampal CA1 synaptic physiology in silico.**" Hippocampus 30, no. 11 (2020): 1129-1145. 
+[DOI:]() 
+
 + Abdellah, Marwan, Nadir Roman Guerrero, Samuel Lapere, Jay S. Coggan, Daniel Keller, Benoit Coste, Snigdha Dagar, Jean-Denis Courcol, Henry Markram, and Felix Schürmann. "**Interactive visualization and analysis of morphological skeletons of brain vasculature networks with VessMorphoVis.**" Bioinformatics 36, no. Supplement_1 (2020): i534-i541. 
+[DOI:]() 
+
 + Boges, Daniya, Marco Agus, Ronell Sicat, Pierre J. Magistretti, Markus Hadwiger, and Corrado Calì. "**Virtual reality framework for editing and exploring medial axis representations of nanometric scale neural structures.**" Computers & Graphics 91 (2020): 12-24. 
+[DOI:]() 
+
 + Velasco, Ivan, Pablo Toharia, Ruth Benavides-Piccione, Isabel Fernaud-Espinosa, Juan P. Brito, Susana Mata, Javier DeFelipe, Luis Pastor, and Sofia Bayona. "**Neuronize v2: bridging the gap between existing proprietary tools to optimize neuroscientific workflows.**" Frontiers in Neuroanatomy 14 (2020): 585793. 
+[DOI:]() 
+
 + Amsalem, Oren, James King, Michael Reimann, Srikanth Ramaswamy, Eilif Muller, Henry Markram, Israel Nelken, and Idan Segev. "**Dense computer replica of cortical microcircuits unravels cellular underpinnings of auditory surprise response.**" BioRxiv (2020): 2020-05. 
+[DOI:]() 
+
 + Grein, Stephan Matthias. "**A Novel Mesh Generator for the Numerical Simulation of Multi-Scale Physics in Neurons.**" Temple University, 2020.
+[DOI:]() 
 
 ## 2019
 
 + Iyengar, Raghu Sesha, Madhav Vinodh Pithapuram, Avinash Kumar Singh, and Mohan Raghavan. "**Curated model development using NEUROiD: A web-based NEUROmotor integration and design platform.**" Frontiers in Neuroinformatics 13 (2019): 56. 
+[DOI:]() 
+
 + Fulmer, Willis, Tahir Mahmood, Zhongyu Li, Shaoting Zhang, Jian Huang, and Aidong Lu. "**ImWeb: Cross-platform immersive web browsing for online 3D neuron database exploration.**" In Proceedings of the 24th International Conference on Intelligent User Interfaces, pp. 367-378. 2019. 
+[DOI:]() 
+
 + Cinelli, Ilaria, Michel Destrade, Peter McHugh, Antonia Trotta, Michael Gilchrist, and Maeve Duffy. "**Head-to-nerve analysis of electromechanical impairments of diffuse axonal injury.**" Biomechanics and Modeling in Mechanobiology 18, no. 2 (2019): 361-374. 
+[DOI:]() 
+
 + Karlsson, Jonas, Marwan Abdellah, Sebastien Speierer, Alessandro Foni, Samuel Lapere, and Felix Schürmann. "**High fidelity visualization of large scale digitally reconstructed brain circuitry with signed distance functions.**" In 2019 Ieee Visualization Conference (Vis), pp. 176-180. IEEE, 2019. 
+[DOI:]() 
+
+
 + Boges, Daniya, Corrado Calì, Pierre J. Magistretti, Markus Hadwiger, Ronell Barrera Sicat, and Marco Agus. "**Immersive environment for creating, proofreading, and exploring skeletons of nanometric scale neural structures.**" (2019). 
+[DOI:]() 
+
+
 + Zhong, Zhicheng, and Hongqin Li. "**Analysis and Simulation of Morphology Algorithm for Fiber Optic Hydrophone Array in Marine Seismic Exploration.**" Journal of Coastal Research 94, no. SI (2019): 145-148. 
+[DOI:]() 
+
 + Little, Spencer, and Kathryn Davidson. "**Capstone Proposal.**" (2019).
