@@ -116,23 +116,23 @@
 ## 2019
 
 + Iyengar, Raghu Sesha, Madhav Vinodh Pithapuram, Avinash Kumar Singh, and Mohan Raghavan. "**Curated model development using NEUROiD: A web-based NEUROmotor integration and design platform.**" Frontiers in Neuroinformatics 13 (2019): 56. 
-[DOI:]() 
+[DOI:10.3389/fninf.2019.00056](https://doi.org/10.3389/fninf.2019.00056) 
 
 + Fulmer, Willis, Tahir Mahmood, Zhongyu Li, Shaoting Zhang, Jian Huang, and Aidong Lu. "**ImWeb: Cross-platform immersive web browsing for online 3D neuron database exploration.**" In Proceedings of the 24th International Conference on Intelligent User Interfaces, pp. 367-378. 2019. 
-[DOI:]() 
+[DOI:10.1145/3301275.3302319](https://doi.org/10.1145/3301275.3302319) 
 
 + Cinelli, Ilaria, Michel Destrade, Peter McHugh, Antonia Trotta, Michael Gilchrist, and Maeve Duffy. "**Head-to-nerve analysis of electromechanical impairments of diffuse axonal injury.**" Biomechanics and Modeling in Mechanobiology 18, no. 2 (2019): 361-374. 
-[DOI:]() 
+[DOI:10.1007/s10237-018-1086-8](https://doi.org/10.1007/s10237-018-1086-8) 
 
 + Karlsson, Jonas, Marwan Abdellah, Sebastien Speierer, Alessandro Foni, Samuel Lapere, and Felix Schürmann. "**High fidelity visualization of large scale digitally reconstructed brain circuitry with signed distance functions.**" In 2019 Ieee Visualization Conference (Vis), pp. 176-180. IEEE, 2019. 
-[DOI:]() 
+[DOI:10.1109/VISUAL.2019.8933693](https://doi.org/10.1109/VISUAL.2019.8933693) 
 
 
 + Boges, Daniya, Corrado Calì, Pierre J. Magistretti, Markus Hadwiger, Ronell Barrera Sicat, and Marco Agus. "**Immersive environment for creating, proofreading, and exploring skeletons of nanometric scale neural structures.**" (2019). 
-[DOI:]() 
+[DOI:10.2312/stag.20191360](https://doi.org/10.2312/stag.20191360) 
 
 
 + Zhong, Zhicheng, and Hongqin Li. "**Analysis and Simulation of Morphology Algorithm for Fiber Optic Hydrophone Array in Marine Seismic Exploration.**" Journal of Coastal Research 94, no. SI (2019): 145-148. 
-[DOI:]() 
+[DOI:10.2112/SI94-029.1](https://doi.org/10.2112/SI94-029.1) 
 
 + Little, Spencer, and Kathryn Davidson. "**Capstone Proposal.**" (2019).
