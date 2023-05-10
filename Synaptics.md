@@ -5,7 +5,56 @@ This panel gives access to the __Synaptics__ toolbox. This toolbox is used eithe
 ## Panel Description 
 In several cases, neuroscientists are interested to visualize the distributions of the synapses on a specific neuron in a digitally reconstructed circuit. We therefore implemented a light synapses visualization utility in _NeuroMorphoVis_ to load (i) all the synapses of an individual neuron specified by its GID in the circuit and (ii) the shared synapses between a pre- and post-synaptic neurons. The loaded synapses can then color coded based according to the selected use case that matches the requirements of the user. After the reconstruction of the synaptics scene, the user can change colors, display/hide specific branches, for example the axons of the post-synaptic cell, change the size of the synapses, and finally render the scene to high resolution transparent images that can be used for their scientific publications.   
 
+The current version of _NeuroMorphoVis_ supports the following use cases: 
 
+1. Visualizing the _afferent synapses_
+2. Visualizaing the _efferent synapses_ 
+3. Visualizing the _afferent_ and _efferent synapses_
+4. Visualizing the _excitatory synapses_ 
+5. Visualizing the _inhibitory synapses_ 
+6. Visualizing the _excitatory_ and _inhibitory synapses_ 
+7. Visualizing the _shared synapses with a pre-synaptic neuron_
+8. Visualizing the _shared synapses with a post-synaptic neuron_ 
+9. Visualizing a _customized synapse list_
+
+In the following part of this page, we provide detailed description of every use case. 
+
+## Visualization Utilities
+
+The panel has several visualization utilities that would make it easy for the end user to create customized renderings matching their requirements. For example, users can select to visualze the dendrites and axons with the synapses in the same rendering or hide a specific type of arbors. 
+
+### Branches Radii 
+
+Neurons are known to have large spatial extent and thin branches; axons are extremely thin and could reach sub-micron resolution. Therefore, we added a feature to allow the user to use a unifying radius for all the arbors.  
+
+# Synaptics Use Cases 
+
+## Visualizing Afferent Synapses 
+TODO 
+
+## Visualizing Efferent Synapses 
+TODO
+
+## Visualizing Afferent and Efferent Synapses 
+TODO
+
+## Visualizing Excitatory Synapses 
+TODO
+
+## Visualizing Inhibitory Synapses 
+TODO
+
+## Visualizing Excitatory and Inhibitory Synapses 
+TODO
+
+## Visualizing Shared Synapses with a Pre-synaptic Neuron
+TODO
+
+## Visualizing Shared Synapses with a Post-synaptic Neuron
+TODO
+
+## Visualizing A Customized Synapse List
+TODO
 
 
 # Navigation 
