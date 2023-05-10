@@ -99,11 +99,9 @@ This use case allows the user to visualize the distribution of the excitatory sy
 
 > Note: The default color of the excitatory synapses is **blue**.
 
-
 ## Visualizing Excitatory and Inhibitory Synapses 
 
-Set the **Use Case** option to **Excitatory and Inhibitory Synapses**.
-
+This use case (**Excitatory and Inhibitory Synapses**) combines the two previous ones. It allows the user to visualize the two sets of synapses _excitatory_ and _inhibitory_ in the same rendering and setting a specific color to every set.
 
 ## Visualizing Shared Synapses with a Pre-synaptic Neuron
 
