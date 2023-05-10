@@ -40,7 +40,7 @@ _NeuroMorphoVis_ can be installed on __Linux__ and __macOSX__ as follows:
 chmod +x setup.py 
 ```
 
-3. Run the ```setup.py``` script and provide a valida or existing directory where the artifacts will be downloaded and installed. 
+3. Run the ```setup.py``` script and provide a valid or existing directory where the artifacts will be downloaded and installed. 
 ```bash
 ./setup.py --prefix=VALID_DIRECTORY  --verbose
 ```
@@ -49,7 +49,7 @@ Users can select the version of Blender using the ```--blender-version``` option
 
 ```sh
 --blender-version BLENDER_VERSION
-                    Blender version. 2.79, 2.80, or 2.81. By default it is 2.80.
+                    Blender version. 2.79, 2.80, 3.0 or 3.5. By default it is 3.5.
 ```
 
 4. Once done, change directory to this ```VALID_DIRECTORY``` as follows 

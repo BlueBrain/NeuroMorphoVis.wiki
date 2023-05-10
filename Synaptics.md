@@ -6,6 +6,8 @@ This panel gives access to the __Synaptics__ toolbox. This toolbox is used eithe
 In several cases, neuroscientists are interested to visualize the distributions of the synapses on a specific neuron in a digitally reconstructed circuit. We therefore implemented a light synapses visualization utility in _NeuroMorphoVis_ to load (i) all the synapses of an individual neuron specified by its GID in the circuit and (ii) the shared synapses between a pre- and post-synaptic neurons. The loaded synapses can then color coded based according to the selected use case that matches the requirements of the user. After the reconstruction of the synaptics scene, the user can change colors, display/hide specific branches, for example the axons of the post-synaptic cell, change the size of the synapses, and finally render the scene to high resolution transparent images that can be used for their scientific publications.   
 
 
+
+
 # Navigation 
 
 + Starting 
