@@ -2,7 +2,9 @@
 
 ## 2023
 
-+ Iavarone, Elisabetta, Jane Simko, Ying Shi, Marine Bertschy, María García-Amado, Polina Litvak, Anna-Kristin Kaufmann et al. "**Thalamic control of sensory processing and spindles in a biophysical somatosensory thalamoreticular circuit model of wakefulness and sleep.**" Cell Reports 42, no. 3 (2023). 
++ Iavarone, Elisabetta, Jane Simko, Ying Shi, Marine Bertschy, María García-Amado, Polina Litvak, Anna-Kristin Kaufmann et al. "**Thalamic control of sensory processing and spindles in a biophysical somatosensory thalamoreticular circuit model of wakefulness and sleep.**" Cell Reports 42, no. 3 (2023).
+[DOI:10.1016/j.celrep.2023.112200](10.1016/j.celrep.2023.112200) 
+
 + Keto, Laura, and Tiina Manninen. "**CellRemorph: A Toolkit for Transforming, Selecting, and Slicing 3D Cell Structures on the Road to Morphologically Detailed Astrocyte Simulations.**" Neuroinformatics (2023): 1-18. 
 + Abdellah, Marwan, Juan José García Cantero, Nadir Román Guerrero, Alessandro Foni, Jay S. Coggan, Corrado Calì, Marco Agus et al. "**Ultraliser: a framework for creating multiscale, high-fidelity and geometrically realistic 3D models for in silico neuroscience.**" Briefings in Bioinformatics 24, no. 1 (2023): bbac491.
 
