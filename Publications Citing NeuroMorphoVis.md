@@ -1,5 +1,7 @@
 # Publications Using or Mentioning NeuroMorphoVis
 
+_* This list is last updated on May 2023_
+
 ## 2023
 
 + Iavarone, Elisabetta, Jane Simko, Ying Shi, Marine Bertschy, María García-Amado, Polina Litvak, Anna-Kristin Kaufmann et al. "**Thalamic control of sensory processing and spindles in a biophysical somatosensory thalamoreticular circuit model of wakefulness and sleep.**" Cell Reports 42, no. 3 (2023).
