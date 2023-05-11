@@ -69,6 +69,7 @@ The current version of _NeuroMorphoVis_ implements four different meshing algori
 2. Skinning-based Meshing 
 3. Union-operator-based Meshing 
 4. MetaBalls Meshing   
+5. Voxelization-based Remeshing 
 
 <p align="center">
   <img src="images/modules/meshes/meshing_comparison.jpeg" width=800><br \>
@@ -188,6 +189,16 @@ Normally, meshes created with the __MetaBalls__ algorithm have high polygon coun
   </figcaption>
 </p>
 
+## Voxelization-based Remeshing
+
+In the recent versions of Blender (3.0 and above), voxelization-based remeshing modifiers were integrated. We therefore built upon this integration and implemented a voxelization-based remeshing modifier that can create watertight meshes of any input morphologies irrespective their geometric complexity. The implementation uses either the piecewise-watertight meshing or the articulated sections morphology builder to reconstruct proxy geometries that can be used with the remeshing modifier to create the final watertight mesh. Note that the surface of the resulting mesh will have a single color.   
+
+This technique can be set in the configuration file as follows:
+```python
+# Meshing technique
+MESHING_TECHNIQUE=voxelization
+```
+
 # Colors and Materials Options 
 Users can assign multipl shaders or materials to the different compartments of the mesh. This includes:
 
@@ -228,7 +239,7 @@ APICAL_DENDRITE_COLOR='0.0_1.0_0.0'
 SPINES_COLOR='1.0_1.0_0.5'
 ```
 
-If the __MetaBalls__ technique is selected, users can only assign a single color to the entire mesh from the __Membrane Color__ field.
+If the __Union__, __MetaBalls__ and __Voxelization__ techniques are selected, users can only assign a single color to the entire mesh from the __Membrane Color__ field.
 
 In this case, this unique color can be set in the configuration file from the ```SOMA_COLOR``` as follows:
 ```python 
