@@ -16,11 +16,12 @@ TBD
 
 | Feature 	|  Executed from GUI	| Executed from CLI 	| Notes 	|  
 |---|:---:|:---:|---|
-| Piecewise Watertight Meshing | <li>[x] </li> | <li> [X] </li>  | |  	
-| Voxelization-based Meshing | <li>[x] </li> | <li> [ ] </li>  | |  	
-| Union-operator-based Meshing | <li>[x] </li> | <li> [X] </li>  | |  	
-| Skinning Modifier Meshing | <li>[x] </li> | <li> [X] </li>  | |  	
-| MetaBalls Meshing | <li>[x]</li> | <li> [X] </li>  | |  	
+| Piecewise Watertight Meshing | <li> [x] </li> | <li> [x] </li>  | |  	
+| Voxelization-based Meshing | <li> [x] </li> | <li> [x] </li>  | |  	
+| Union-operator-based Meshing | <li> [x] </li> | <li> [x] </li>  | |  	
+| Skinning Modifier Meshing | <li> [x] </li> | <li> [x] </li>  | |  	
+| MetaBalls Meshing | <li> [x] </li> | <li> [x] </li>  | |  
+
 
 # Navigation 
 
