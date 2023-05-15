@@ -14,13 +14,13 @@ TBD
 
 ## Meshing Toolbox
 
-| Feature 	|  Executed from GUI	| Executed from CLI 	| Notes 	|  
+| Feature | Executed from GUI | Executed from CLI | Notes (or Argument) |  
 |---|:---:|:---:|---|
-| Piecewise Watertight Meshing | <li> [x] </li> | <li> [x] </li>  | |  	
-| Voxelization-based Meshing | <li> [x] </li> | <li> [x] </li>  | |  	
-| Union-operator-based Meshing | <li> [x] </li> | <li> [x] </li>  | |  	
-| Skinning Modifier Meshing | <li> [x] </li> | <li> [x] </li>  | |  	
-| MetaBalls Meshing | <li> [x] </li> | <li> [x] </li>  | |  
+| Piecewise Watertight Meshing | <li> [x] </li> | <li> [x] </li>  | ```piecewise-watertight```|  	
+| Voxelization-based Meshing | <li> [x] </li> | <li> [x] </li>  | ```voxelization```|  	
+| Union-operator-based Meshing | <li> [x] </li> | <li> [x] </li>  | ```union```|  	
+| Skinning Modifier Meshing | <li> [x] </li> | <li> [x] </li>  | ```skinning```|  	
+| MetaBalls Meshing | <li> [x] </li> | <li> [x] </li>  | ```meta-balls```|  
 
 
 # Navigation 
