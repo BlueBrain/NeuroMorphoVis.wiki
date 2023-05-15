@@ -16,20 +16,8 @@ TBD
 
 | Feature 	|  Executed from GUI	| Executed from CLI 	| Notes 	|  
 |---	| ---	| ---	|---	|
-| Piecewise Watertight 	Meshing| - [x] Venus | 1 	| 1 	|  	
+| Piecewise Watertight 	Meshing| - <ul><li>- [x] item1</li> | 1 	| 1 	|  	
 
-
-### Solar System Exploration, 1950s – 1960s
-
-- [ ] Mercury
-- [x] Venus
-- [x] Earth (Orbit/Moon)
-- [x] Mars
-- [ ] Jupiter
-- [ ] Saturn
-- [ ] Uranus
-- [ ] Neptune
-- [ ] Comet Haley
 
 # Navigation 
 
