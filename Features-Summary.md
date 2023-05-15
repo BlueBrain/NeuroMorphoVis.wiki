@@ -16,7 +16,7 @@ TBD
 
 | Feature 	|  Executed from GUI	| Executed from CLI 	| Notes 	|  
 |---	| ---	| ---	|---	|
-| Piecewise Watertight 	Meshing| <li>[x] item1</li> | 1 	| 1 	|  	
+| Piecewise Watertight 	Meshing | <li> [x] </li> | 1 	| 1 	|  	
 
 
 # Navigation 
