@@ -196,6 +196,14 @@ Normally, meshes created with the __MetaBalls__ algorithm have high polygon coun
 
 In the recent versions of Blender (3.0 and above), voxelization-based remeshing modifiers were integrated. We therefore built upon this integration and implemented a voxelization-based remeshing modifier that can create watertight meshes of any input morphologies irrespective their geometric complexity. The implementation uses either the piecewise-watertight meshing or the articulated sections morphology builder to reconstruct proxy geometries that can be used with the remeshing modifier to create the final watertight mesh. Note that the surface of the resulting mesh will have a single color.   
 
+
+<p align="center">
+  <img src="images/modules/meshes/voxelization_remeshing.jpeg" width=800><br \>
+  <figcaption><center> A comparison between a mesh reconstructed using the Voxelization-based remeshing and all the other techniques implemented in NeuroMorphoVis. From top to bottom: piecewise watertight meshing, skinning-based meshing, union-operator-based meshing and meta-balls meshing. Notice the differences at the branching points and along the soma connection with the branches.  
+  </figcaption>
+</p>
+
+
 This technique can be set in the configuration file as follows:
 ```python
 # Meshing technique
