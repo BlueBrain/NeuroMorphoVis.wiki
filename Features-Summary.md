@@ -16,7 +16,7 @@ TBD
 
 | Feature 	|  Executed from GUI	| Executed from CLI 	| Notes 	|  
 |---	| ---	| ---	|---	|
-| Piecewise Watertight 	Meshing| - [x] | 1 	| 1 	|  	
+| Piecewise Watertight 	Meshing| - [x] Venus | 1 	| 1 	|  	
 
 
 ### Solar System Exploration, 1950s – 1960s
