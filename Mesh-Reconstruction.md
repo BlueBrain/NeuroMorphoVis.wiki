@@ -210,6 +210,9 @@ This technique can be set in the configuration file as follows:
 MESHING_TECHNIQUE=voxelization
 ```
 
+### Mesh Optimization
+Resulting meshes can be optimized based on the OMesh library. Further instructions on this library can be found in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/OMesh).   
+
 # Colors and Materials Options 
 Users can assign multipl shaders or materials to the different compartments of the mesh. This includes:
 
