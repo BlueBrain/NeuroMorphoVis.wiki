@@ -1,11 +1,46 @@
 # Publications Using or Mentioning NeuroMorphoVis
 
-_* This list is last updated on May 2023._
+_* This list is last updated on August 2024._
+
+## 2024
+
+
++ Reimer, Marike L., Sierra D. Kauer, Curtis A. Benson, Jared F. King, Siraj Patwa, Sarah Feng, Maile A. Estacion, Lakshmi Bangalore, Stephen G. Waxman, and Andrew M. Tan. "**A FAIR, open-source virtual reality platform for dendritic spine analysis.**" Patterns (2024).
+
++ Zehtabian, Amin, Joachim Fuchs, Britta J. Eickholt, and Helge Ewers. "**Automated Analysis of Neuronal Morphology in 2D Fluorescence Micrographs through an Unsupervised Semantic Segmentation of Neurons.**" Neuroscience (2024).
+
++ Leite, Jéssica, Fabiano Nhoatto, Antonio Jacob Jr, Roberto Santana, and Fábio Lobato. "**Computational Tools for Neuronal Morphometric Analysis: A Systematic Search and Review.**" Neuroinformatics (2024): 1-25.
+
++ Habbal, Osama, Ahmad Farhat, Reem Khalil, and Christopher Pannier. "**Application of fused filament fabrication 3D printing and molding to produce flexible, scaled neuron morphology models.**" Rapid Prototyping Journal 30, no. 11 (2024): 192-204.
+
++ Velasco, Ivan, Juan J. Garcia-Cantero, Juan P. Brito, Sofia Bayona, Luis Pastor, and Susana Mata. "**NeuroEditor: a tool to edit and visualize neuronal morphologies.**" Frontiers in Neuroanatomy 18 (2024): 1342762.
+
++ Groden, Moritz, Hannah M. Moessinger, Barbara Schaffran, Javier DeFelipe, Ruth Benavides-Piccione, Hermann Cuntz, and Peter Jedlicka. "**A biologically inspired repair mechanism for neuronal reconstructions with a focus on human dendrites.**" PLOS Computational Biology 20, no. 2 (2024): e1011267.
+
+
++ Abdellah, Marwan, Alessandro Foni, Juan José García Cantero, Nadir Román Guerrero, Elvis Boci, Adrien Fleury, Jay S. Coggan et al. "**Synthesis of geometrically realistic and watertight neuronal ultrastructure manifolds for in silico modeling.**" bioRxiv (2024): 2024-03.
+
++ Chen, Jie, and Lonxin Le. "**Neuronal visualization with Bézier curves SDF rendering and accelerated volume rendering.**" In International Conference on Image, Signal Processing, and Pattern Recognition (ISPP 2024), vol. 13180, pp. 1796-1801. SPIE, 2024.
+
 
 ## 2023
 
++ Jiang, Jiaxiang, Michael Goebel, Cezar Borba, William Smith, and B. S. Manjunath. "*3D Neuron Morphology Analysis.*" Research Square (2023).
+
++ Jiang, Jiaxiang, Michael Goebel, Cezar Borba, William Smith, and B. S. Manjunath. "**A robust approach to 3D neuron shape representation for quantification and classification.**" BMC bioinformatics 24, no. 1 (2023): 366.
+
++ Ecker, András, Daniela Egas Santander, Marwan Abdellah, Jorge Blanco Alonso, Sirio Bolaños-Puchet, Giuseppe Chindemi, Dhuruva Priyan Gowri Mariyappan et al. "*Assemblies, synapse clustering and network topology interact with plasticity to explain structure-function relationships of the cortical connectome.*" bioRxiv (2023): 2023-08.
+
++ Isbister, James B., András Ecker, Christoph Pokorny, Sirio Bolaños-Puchet, Daniela Egas Santander, Alexis Arnaudon, Omar Awile et al. "**Modeling and simulation of neocortical micro-and mesocircuitry. Part II**: Physiology and experimentation." bioRxiv (2023): 2023-05.
+
++ Leite, Jéssica, Fabiano Nhoatto, Antonio Jacob Jr, Roberto Santana, and Fábio Lobato. "**Computational Tools for Neuronal Morphometric Analysis: A Systematic Search and Review.**" Neuroinformatics (2024): 1-25.
+
++ Romani, Armando, Alberto Antonietti, Davide Bella, Julian Budd, Elisabetta Giacalone, Kerem Kurban, Sára Sáray et al. "**Community-based Reconstruction and Simulation of a Full-scale Model of Region CA1 of Rat Hippocampus.**" bioRxiv (2023): 2023-05.
+
 + Iavarone, Elisabetta, Jane Simko, Ying Shi, Marine Bertschy, María García-Amado, Polina Litvak, Anna-Kristin Kaufmann et al. "**Thalamic control of sensory processing and spindles in a biophysical somatosensory thalamoreticular circuit model of wakefulness and sleep.**" Cell Reports 42, no. 3 (2023).
 [doi:10.1016/j.celrep.2023.112200](https://doi.org/10.1016/j.celrep.2023.112200) 
+
++ Velasco González, Iván. "*Técnicas de visualización interactiva para la exploración y análisis de datos complejos. Aplicación en el ámbito médico.*" (2023).
 
 + Keto, Laura, and Tiina Manninen. "**CellRemorph: A Toolkit for Transforming, Selecting, and Slicing 3D Cell Structures on the Road to Morphologically Detailed Astrocyte Simulations.**" Neuroinformatics (2023): 1-18. 
 [doi:10.1007/s12021-023-09627-5](https://doi.org/10.1007/s12021-023-09627-5) 
