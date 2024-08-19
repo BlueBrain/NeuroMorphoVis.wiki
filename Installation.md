@@ -1,7 +1,8 @@
 ## Table of Contents 
 
 - [Prerequisites](#prerequisites)
-- [Installation Procedure](#installation-procedure)
+- [Installation on Linux and Mac Operating Systems](#installation-on-linux-and-mac-operating-systems)
+- [Installation Procedure on Windows](#installation-on-windows-operating-systems )
 - [Sample Morphologies](#sample-morphologies)
 - [Navigation](#navigation)
 
