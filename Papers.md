@@ -21,6 +21,9 @@
 ```
 
 ## Meshing Papers
+
++ Marwan Abdellah, Alessandro Foni, Juan José García Cantero, Nadir Román Guerrero, Elvis Boci, Adrien Fleury, Jay S Coggan, Daniel Keller, Judit Planas, Jean-Denis Courcol, Georges Khazen. "**Synthesis of geometrically realistic and watertight neuronal ultrastructure manifolds for in silico modeling .**" Briefings in Bioinformatics, Volume 25, Issue 5, September 2024, bbae393,.
+
 + Abdellah, Marwan, Juan José García Cantero, Alessandro Foni, Nadir Román Guerrero, Elvis Boci, and Felix Schürmann. "**Meshing of Spiny Neuronal Morphologies using Union Operators.**" Computer Graphics and Visual Computing (CGVC) 2022, The Eurographics Association (2022).
 + Abdellah, Marwan, Cyrille Favreau, Juan Hernando, Samuel Lapere, and Felix Schürmann. "**Generating high fidelity surface meshes of neocortical neurons using skin modifiers.**" Computer Graphics and Visual Computing (CGVC) 2019, The Eurographics Association (2019).
 
