@@ -12,7 +12,7 @@ To run the installation script, the following tools must be installed on your sy
 + [Git](https://git-scm.com/) 
 + [Python 3](https://www.python.org/download/releases/3.0/)
 
-# Installation Procedure 
+# Installation on Linux and Mac Operating Systems  
 
 _NeuroMorphoVis_ can be installed on __Linux__ and __macOSX__ as follows:
 
@@ -79,6 +79,51 @@ cd VALID_DIRECTORY/blender-neuromorphovis
 	<img src="images/installation/script/loading.png" width=350>
 </p>
 
+# Installation on Windows Operating Systems 
+
+To facilitate downloading and installing NeuroMorphoVis on Windows, we have added a list of downloadable batch scripts that can automate the installation process of NeuroMorphoVis and its integration in Blender. 
+
+1. Download a batch file corresponding to a specific version of Blender to a specific directory (we can call it the installation directory). 
+For example, one of the following batch files can be selected: 
++ [setup-windows-blender-3.0.bat](https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/setup/setup-windows-blender-3.0.bat)
++ [setup-windows-blender-3.5.bat](https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/setup/setup-windows-blender-3.5.bat)
++ [setup-windows-blender-4.0.bat](https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/setup/setup-windows-blender-4.0.bat)
++ [setup-windows-blender-4.2.bat](https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/setup/setup-windows-blender-4.2.bat)
+ 
+2. Download the dependencies file [deps.txt](https://raw.githubusercontent.com/BlueBrain/NeuroMorphoVis/master/setup/deps.txt) to the same directory. 
+
+3. Ensure that the batch files have the extension **.bat** to be able to execute them. If these files are stored as **.txt files**, you then need to convert them to **.bat files**. 
+
+4. Double click on the downloaded batch file and let the magic happen! 
+
+> For security reasons, Windows will display a warning message "Windows Protected your PC". Ignore this message and click on **Run Anyway** to execute the batch script.  
+
+<p align="center">
+	<img src="images/installation/windows/install-windows-warning.png" width=350>
+</p>
+
+
+5. After the installation is done, load the NeuroMorphoVis add-on in the GUI of Blender.
+
+6. From the __Edit__ panel, open __Preferences__.
+<p align="center">
+	<img src="images/installation/script/preferences.png" width=600>
+</p>
+
+7. Go to the __Add-ons__ panel and load _NeuroMorphoVis_ from the list by checking the box: __3D View: NeuroMorphoVis__.
+<p align="center">
+	<img src="images/installation/script/add-ons.png" width=600>
+</p>
+
+8. Once loaded without errors, close the __Blender Pereferences__ window. 
+
+9. If you click __N__, _NeuroMorphoVis_ panel will appear on the right side of Blender (in Blender 2.8). In Blender 2.79 or earlier, this panel will appear on the left side of Blender. 
+<p align="center">
+	<img src="images/installation/script/loading.png" width=350>
+</p>
+
+
+> Windows installation has been tested on Windows 10 and 11 only. 
 
 # Sample Morphologies 
 
