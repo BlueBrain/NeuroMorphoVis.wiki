@@ -6,36 +6,52 @@ _* This list is last updated on August 2024._
 
 
 + Reimer, Marike L., Sierra D. Kauer, Curtis A. Benson, Jared F. King, Siraj Patwa, Sarah Feng, Maile A. Estacion, Lakshmi Bangalore, Stephen G. Waxman, and Andrew M. Tan. "**A FAIR, open-source virtual reality platform for dendritic spine analysis.**" Patterns (2024).
+[doi:10.1016/j.patter.2024.101041](https://doi.org/10.1016/j.patter.2024.101041) 
 
 + Zehtabian, Amin, Joachim Fuchs, Britta J. Eickholt, and Helge Ewers. "**Automated Analysis of Neuronal Morphology in 2D Fluorescence Micrographs through an Unsupervised Semantic Segmentation of Neurons.**" Neuroscience (2024).
+[doi:10.1016/j.neuroscience.2024.05.024](https://doi.org/10.1016/j.neuroscience.2024.05.024) 
+
 
 + Leite, Jéssica, Fabiano Nhoatto, Antonio Jacob Jr, Roberto Santana, and Fábio Lobato. "**Computational Tools for Neuronal Morphometric Analysis: A Systematic Search and Review.**" Neuroinformatics (2024): 1-25.
+[doi:10.1007/s12021-024-09674-6](https://doi.org/10.1007/s12021-024-09674-6) 
 
 + Habbal, Osama, Ahmad Farhat, Reem Khalil, and Christopher Pannier. "**Application of fused filament fabrication 3D printing and molding to produce flexible, scaled neuron morphology models.**" Rapid Prototyping Journal 30, no. 11 (2024): 192-204.
+[doi:10.1108/RPJ-10-2023-0378](https://doi.org/10.1108/RPJ-10-2023-0378) 
 
 + Velasco, Ivan, Juan J. Garcia-Cantero, Juan P. Brito, Sofia Bayona, Luis Pastor, and Susana Mata. "**NeuroEditor: a tool to edit and visualize neuronal morphologies.**" Frontiers in Neuroanatomy 18 (2024): 1342762.
+[doi:10.3389/fnana.2024.1342762](https://doi.org/10.3389/fnana.2024.1342762) 
 
 + Groden, Moritz, Hannah M. Moessinger, Barbara Schaffran, Javier DeFelipe, Ruth Benavides-Piccione, Hermann Cuntz, and Peter Jedlicka. "**A biologically inspired repair mechanism for neuronal reconstructions with a focus on human dendrites.**" PLOS Computational Biology 20, no. 2 (2024): e1011267.
+[doi:10.1371/journal.pcbi.1011267](https://doi.org/10.1371/journal.pcbi.1011267) 
 
 
-+ Abdellah, Marwan, Alessandro Foni, Juan José García Cantero, Nadir Román Guerrero, Elvis Boci, Adrien Fleury, Jay S. Coggan et al. "**Synthesis of geometrically realistic and watertight neuronal ultrastructure manifolds for in silico modeling.**" bioRxiv (2024): 2024-03.
++ Abdellah, Marwan, Alessandro Foni, Juan José García Cantero, Nadir Román Guerrero, Elvis Boci, Adrien Fleury, Jay S. Coggan et al. "**Synthesis of geometrically realistic and watertight neuronal ultrastructure manifolds for in silico modeling.**" bioRxiv (2024): 2024-03. 
 
 + Chen, Jie, and Lonxin Le. "**Neuronal visualization with Bézier curves SDF rendering and accelerated volume rendering.**" In International Conference on Image, Signal Processing, and Pattern Recognition (ISPP 2024), vol. 13180, pp. 1796-1801. SPIE, 2024.
+Synthesis of geometrically realistic and watertight neuronal ultrastructure manifolds for in silico modeling
+[doi:10.1117/12.3034069](https://doi.org/10.1117/12.3034069)
 
 
 ## 2023
 
 + Jiang, Jiaxiang, Michael Goebel, Cezar Borba, William Smith, and B. S. Manjunath. "*3D Neuron Morphology Analysis.*" Research Square (2023).
+[doi:10.21203/rs.3.rs-2698751/v1](https://doi.org/10.21203/rs.3.rs-2698751/v1)
 
 + Jiang, Jiaxiang, Michael Goebel, Cezar Borba, William Smith, and B. S. Manjunath. "**A robust approach to 3D neuron shape representation for quantification and classification.**" BMC bioinformatics 24, no. 1 (2023): 366.
+[doi:10.1186/s12859-023-05482-y](https://doi.org/10.1186/s12859-023-05482-y)
 
 + Ecker, András, Daniela Egas Santander, Marwan Abdellah, Jorge Blanco Alonso, Sirio Bolaños-Puchet, Giuseppe Chindemi, Dhuruva Priyan Gowri Mariyappan et al. "*Assemblies, synapse clustering and network topology interact with plasticity to explain structure-function relationships of the cortical connectome.*" bioRxiv (2023): 2023-08.
+[doi:10.1101/2023.08.07.552264](https://doi.org/10.1101/2023.08.07.552264)
 
 + Isbister, James B., András Ecker, Christoph Pokorny, Sirio Bolaños-Puchet, Daniela Egas Santander, Alexis Arnaudon, Omar Awile et al. "**Modeling and simulation of neocortical micro-and mesocircuitry. Part II**: Physiology and experimentation." bioRxiv (2023): 2023-05.
+[doi:10.1101/2023.05.17.541168](https://doi.org/10.1101/2023.05.17.541168)
 
 + Leite, Jéssica, Fabiano Nhoatto, Antonio Jacob Jr, Roberto Santana, and Fábio Lobato. "**Computational Tools for Neuronal Morphometric Analysis: A Systematic Search and Review.**" Neuroinformatics (2024): 1-25.
+[doi:10.1007/s12021-024-09674-6](https://doi.org/10.1007/s12021-024-09674-6)
 
 + Romani, Armando, Alberto Antonietti, Davide Bella, Julian Budd, Elisabetta Giacalone, Kerem Kurban, Sára Sáray et al. "**Community-based Reconstruction and Simulation of a Full-scale Model of Region CA1 of Rat Hippocampus.**" bioRxiv (2023): 2023-05.
+[doi:10.1101/2023.05.17.541167](doi: https://doi.org/10.1101/2023.05.17.541167
+)
 
 + Iavarone, Elisabetta, Jane Simko, Ying Shi, Marine Bertschy, María García-Amado, Polina Litvak, Anna-Kristin Kaufmann et al. "**Thalamic control of sensory processing and spindles in a biophysical somatosensory thalamoreticular circuit model of wakefulness and sleep.**" Cell Reports 42, no. 3 (2023).
 [doi:10.1016/j.celrep.2023.112200](https://doi.org/10.1016/j.celrep.2023.112200) 
